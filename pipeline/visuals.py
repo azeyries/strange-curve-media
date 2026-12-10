@@ -31,6 +31,8 @@ from .config import CACHE
 UA = "StrangeCurveMedia/1.0 (https://github.com/azeyries/strange-curve-media; automated documentary pipeline)"
 ALLOWED_LICENSES = re.compile(r"^(public domain|pd|pd-[\w-]+|cc0( 1\.0)?|cc by( \d\.\d)?|cc-by-\d\.\d|pexels license|apache-2\.0 model output|nasa media \(no copyright\)|original procedural)$", re.I)
 ASSETS = CACHE / "assets"
+# NASA's library also hosts third-party images (e.g. "Image courtesy of X Lab"): those are NOT public domain.
+THIRD_PARTY = re.compile(r"courtesy of (?!nasa)|©|copyright|getty|ap photo|reuters|used with permission", re.I)
 
 
 def _get(url: str, headers: dict | None = None, data: bytes | None = None, timeout=60) -> bytes:
@@ -80,9 +82,10 @@ def nasa(shot: dict) -> dict:
     else:
         q = urllib.parse.quote(shot["q"])
         d = json.loads(_get(f"https://images-api.nasa.gov/search?q={q}&media_type={media}"))
-        items = d["collection"]["items"]
+        items = [i for i in d["collection"]["items"] if not THIRD_PARTY.search(
+            " ".join(str(i["data"][0].get(k, "")) for k in ("description", "secondary_creator", "photographer", "title")))]
         if not items:
-            raise LookupError(f"NASA: no results for {shot['q']}")
+            raise LookupError(f"NASA: no usable (non third-party) results for {shot['q']}")
         it = items[min(shot.get("pick", 0), len(items) - 1)]
         nid = it["data"][0]["nasa_id"]
         title = it["data"][0].get("title", nid)

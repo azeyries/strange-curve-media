@@ -40,3 +40,14 @@ Each run:
    Fix errors. Commit `content/scripts/SC-XXXX.json` with message `editor: SC-XXXX <title>`
    and push. Use the next free SC number.
 9. If anything is blocked (validation, push), write the reason to `logs/editor_errors.md` and push that.
+
+## Image curation (mandatory)
+Before committing, download every chosen real image (NASA / Commons) and look at it. Reject
+multi-panel scientific figures, labelled diagrams, images with burnt-in text, watermarks,
+logos, identifiable private people, or anything that misrepresents the story. NASA items that
+say "Image courtesy of <non-NASA>" are third-party and not allowed (the fetcher also blocks them).
+Pin good finds with `"file"` (Commons) or `"nasa_id"` (NASA) so renders are reproducible.
+At most 2 procedural (`proc`) shots per video; the owner rejected graphics-heavy videos as boring.
+
+## Learned
+- (weekly analyst appends here)

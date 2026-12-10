@@ -32,22 +32,23 @@
         {
           "src": "commons",
           "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
-          "q": "SEM Milnesium tardigradum",
-          "move": "punch",
-          "shake": true,
-          "fit": true,
           "proc": {
             "kind": "micro"
-          }
+          },
+          "move": "punch",
+          "shake": true,
+          "focusX": 0.45,
+          "focusY": 0.5
         },
         {
           "src": "nasa",
           "q": "orbital sunrise",
           "pick": 1,
-          "move": "zoom_in",
           "proc": {
             "kind": "orbit"
-          }
+          },
+          "move": "zoom_in",
+          "illustrative": true
         }
       ],
       "headline": "THEY SURVIVED *SPACE*",
@@ -64,27 +65,33 @@
       "shots": [
         {
           "src": "nasa",
-          "q": "earth limb orbit night",
+          "q": "earth limb night",
           "pick": 0,
-          "move": "pan_left",
           "proc": {
             "kind": "orbit"
           },
+          "move": "pan_left",
           "illustrative": true
         },
         {
-          "src": "proc",
-          "kind": "orbit",
-          "w": 1.2
+          "src": "nasa",
+          "q": "aurora from space station",
+          "pick": 0,
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "illustrative": true
         },
         {
           "src": "nasa",
           "q": "orbital sunrise",
           "pick": 4,
-          "move": "zoom_out",
           "proc": {
             "kind": "orbit"
-          }
+          },
+          "move": "zoom_out",
+          "illustrative": true
         }
       ]
     },
@@ -93,17 +100,24 @@
       "shots": [
         {
           "src": "commons",
-          "file": "File:Eremobiotus alicatai in The Lights on tardigrade biodiversity.webp",
-          "q": "Eremobiotus alicatai",
-          "move": "zoom_in",
+          "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
           "proc": {
             "kind": "micro"
-          }
+          },
+          "move": "zoom_in",
+          "focusX": 0.35,
+          "focusY": 0.45
         },
         {
-          "src": "proc",
-          "kind": "micro",
-          "scale_label": "≈ 0.5 mm"
+          "src": "commons",
+          "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "pan_right",
+          "focusX": 0.7,
+          "focusY": 0.6,
+          "transition": "zoom"
         }
       ]
     },
@@ -112,32 +126,34 @@
       "source_label": "CORDIS / European Commission summary (2008)",
       "shots": [
         {
-          "src": "proc",
-          "kind": "orbit",
-          "sun": true,
-          "radius": 420,
-          "cy": 1650
+          "src": "nasa",
+          "q": "SDO sun extreme ultraviolet",
+          "pick": 1,
+          "proc": {
+            "kind": "orbit",
+            "sun": true
+          },
+          "move": "zoom_in"
         },
         {
           "src": "nasa",
           "q": "SDO sun extreme ultraviolet",
           "pick": 0,
-          "move": "zoom_in",
           "proc": {
             "kind": "orbit",
             "sun": true
           },
-          "w": 1.4
+          "move": "zoom_in"
         },
         {
           "src": "nasa",
           "q": "solar flare SDO",
           "pick": 2,
-          "move": "punch",
           "proc": {
             "kind": "orbit",
             "sun": true
-          }
+          },
+          "move": "punch"
         }
       ],
       "stat": {
@@ -151,19 +167,24 @@
       "narration": "Back on Earth, rehydrated, survivors went on to lay eggs that hatched.",
       "shots": [
         {
-          "src": "proc",
-          "kind": "micro",
-          "state": "eggs"
+          "src": "nasa",
+          "q": "earth from orbit ocean",
+          "pick": 0,
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "illustrative": true
         },
         {
           "src": "commons",
-          "file": "File:Tardigrade zenuw.jpg",
-          "q": "tardigrade nervous system",
-          "move": "zoom_out",
-          "fit": true,
+          "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
           "proc": {
             "kind": "micro"
-          }
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5
         }
       ]
     },
@@ -171,19 +192,6 @@
       "narration": "The study, led by K. Ingemar Jönsson, was published in Current Biology in 2008. It was the first time any animal was shown to survive open space.",
       "source_label": "Jönsson et al., Current Biology 18(17), 2008",
       "shots": [
-        {
-          "src": "proc",
-          "kind": "paper"
-        },
-        {
-          "src": "nasa",
-          "q": "earth from space blue marble",
-          "pick": 0,
-          "move": "zoom_in",
-          "proc": {
-            "kind": "orbit"
-          }
-        },
         {
           "src": "proc",
           "kind": "timeline",
@@ -201,6 +209,15 @@
               "sub": "published"
             }
           ]
+        },
+        {
+          "src": "nasa",
+          "q": "earth from space blue marble",
+          "pick": 0,
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
         }
       ]
     },
@@ -208,19 +225,24 @@
       "narration": "Their trick? Shutting down almost completely, into a dried-out state called a tun, and waiting.",
       "shots": [
         {
-          "src": "proc",
-          "kind": "micro",
-          "state": "tun",
-          "w": 1.6
+          "src": "nasa",
+          "q": "earth night lights from space station",
+          "pick": 0,
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "illustrative": true
         },
         {
           "src": "commons",
           "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
-          "move": "zoom_out",
-          "fit": true,
           "proc": {
             "kind": "micro"
-          }
+          },
+          "move": "zoom_in",
+          "focusX": 0.3,
+          "focusY": 0.5
         }
       ]
     },
