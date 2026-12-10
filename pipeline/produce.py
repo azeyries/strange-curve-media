@@ -27,7 +27,7 @@ def pick_next() -> Path | None:
     produced = sorted([d for d in done if d.get("status") in ("produced", "published")], key=lambda d: d.get("produced_at", ""))
     last = produced[-1]["pillar"] if produced else rot[-1]
     order = rot[rot.index(last) + 1:] + rot[: rot.index(last) + 1]
-    ready = [d for d in done if d.get("status") == "approved"]
+    ready = [d for d in done if d.get("status") == "approved" and not d.get("test")]
     for pillar in order:
         cands = sorted([d for d in ready if d["pillar"] == pillar], key=lambda d: d["id"])
         if cands:
