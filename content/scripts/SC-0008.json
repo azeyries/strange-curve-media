@@ -1,0 +1,281 @@
+{
+  "id": "SC-0008",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "tardigrades-survive-open-space-foton-m3",
+  "title": "The animal that survived 10 days in open space",
+  "hook": "Scientists left tiny animals outside a spacecraft. Some came back alive.",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "emphasis": [
+    "alive",
+    "2007",
+    "ten",
+    "days",
+    "tardigrades",
+    "half",
+    "millimeter",
+    "vacuum",
+    "ultraviolet",
+    "thousand",
+    "hatched",
+    "first",
+    "tun",
+    "waiting"
+  ],
+  "scenes": [
+    {
+      "narration": "Scientists left tiny animals outside a spacecraft. Some came back alive.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
+          "q": "SEM Milnesium tardigradum",
+          "move": "punch",
+          "shake": true,
+          "fit": true,
+          "proc": {
+            "kind": "micro"
+          }
+        },
+        {
+          "src": "nasa",
+          "q": "orbital sunrise",
+          "pick": 1,
+          "move": "zoom_in",
+          "proc": {
+            "kind": "orbit"
+          }
+        }
+      ],
+      "headline": "THEY SURVIVED *SPACE*",
+      "headline_hold": 2.4
+    },
+    {
+      "narration": "In 2007, an experiment aboard the FOTON-M3 satellite carried dried-out tardigrades into low Earth orbit, and exposed them to open space for about ten days.",
+      "source_label": "Jönsson et al., Current Biology (2008)",
+      "stat": {
+        "value": 10,
+        "label": "days in open space",
+        "at_word": "ten"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "q": "earth limb orbit night",
+          "pick": 0,
+          "move": "pan_left",
+          "proc": {
+            "kind": "orbit"
+          },
+          "illustrative": true
+        },
+        {
+          "src": "proc",
+          "kind": "orbit",
+          "w": 1.2
+        },
+        {
+          "src": "nasa",
+          "q": "orbital sunrise",
+          "pick": 4,
+          "move": "zoom_out",
+          "proc": {
+            "kind": "orbit"
+          }
+        }
+      ]
+    },
+    {
+      "narration": "Tardigrades are animals about half a millimeter long, sometimes called water bears.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Eremobiotus alicatai in The Lights on tardigrade biodiversity.webp",
+          "q": "Eremobiotus alicatai",
+          "move": "zoom_in",
+          "proc": {
+            "kind": "micro"
+          }
+        },
+        {
+          "src": "proc",
+          "kind": "micro",
+          "scale_label": "≈ 0.5 mm"
+        }
+      ]
+    },
+    {
+      "narration": "They survived the vacuum. Some even survived vacuum plus the Sun's unfiltered ultraviolet light, about a thousand times stronger than at Earth's surface.",
+      "source_label": "CORDIS / European Commission summary (2008)",
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "orbit",
+          "sun": true,
+          "radius": 420,
+          "cy": 1650
+        },
+        {
+          "src": "nasa",
+          "q": "SDO sun extreme ultraviolet",
+          "pick": 0,
+          "move": "zoom_in",
+          "proc": {
+            "kind": "orbit",
+            "sun": true
+          },
+          "w": 1.4
+        },
+        {
+          "src": "nasa",
+          "q": "solar flare SDO",
+          "pick": 2,
+          "move": "punch",
+          "proc": {
+            "kind": "orbit",
+            "sun": true
+          }
+        }
+      ],
+      "stat": {
+        "value": 1000,
+        "suffix": "×",
+        "label": "more UV than at the surface",
+        "at_word": "thousand"
+      }
+    },
+    {
+      "narration": "Back on Earth, rehydrated, survivors went on to lay eggs that hatched.",
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "micro",
+          "state": "eggs"
+        },
+        {
+          "src": "commons",
+          "file": "File:Tardigrade zenuw.jpg",
+          "q": "tardigrade nervous system",
+          "move": "zoom_out",
+          "fit": true,
+          "proc": {
+            "kind": "micro"
+          }
+        }
+      ]
+    },
+    {
+      "narration": "The study, led by K. Ingemar Jönsson, was published in Current Biology in 2008. It was the first time any animal was shown to survive open space.",
+      "source_label": "Jönsson et al., Current Biology 18(17), 2008",
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "paper"
+        },
+        {
+          "src": "nasa",
+          "q": "earth from space blue marble",
+          "pick": 0,
+          "move": "zoom_in",
+          "proc": {
+            "kind": "orbit"
+          }
+        },
+        {
+          "src": "proc",
+          "kind": "timeline",
+          "events": [
+            {
+              "label": "2007",
+              "sub": "launch"
+            },
+            {
+              "label": "10 DAYS",
+              "sub": "in space"
+            },
+            {
+              "label": "2008",
+              "sub": "published"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "narration": "Their trick? Shutting down almost completely, into a dried-out state called a tun, and waiting.",
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "micro",
+          "state": "tun",
+          "w": 1.6
+        },
+        {
+          "src": "commons",
+          "file": "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png",
+          "move": "zoom_out",
+          "fit": true,
+          "proc": {
+            "kind": "micro"
+          }
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "FOTON-M3 2007, ~10 days exposure in low Earth orbit; survival in vacuum; some survived vacuum + solar UV; survivors reproduced",
+      "citation": "Jönsson KI, Rabbow E, Schill RO, Harms-Ringdahl M, Rettberg P. Tardigrades survive exposure to space in low Earth orbit. Current Biology 18(17):R729-R731, 2008",
+      "url": "https://doi.org/10.1016/j.cub.2008.06.048"
+    },
+    {
+      "claim": "UV about 1,000 times higher than at Earth's surface; no animal previously exposed to these conditions",
+      "citation": "CORDIS (European Commission), 'Water bears survive space environment, study shows', 2008",
+      "url": "https://cordis.europa.eu/article/id/29839-water-bears-survive-space-environment-study-shows"
+    },
+    {
+      "claim": "First animals shown to survive the vacuum of space",
+      "citation": "National Geographic, 'Tardigrades become first animals to survive vacuum of space', 2008",
+      "url": "https://www.nationalgeographic.com/science/phenomena/2008/09/08/tardigrades-become-first-animals-to-survive-vacuum-of-space/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "The animal that survived 10 days in open space #shorts",
+      "description": "In 2007, dried-out tardigrades rode the FOTON-M3 satellite into low Earth orbit and spent about 10 days exposed to open space. Most survived the vacuum, and some survived the Sun's unfiltered UV too.\n\nSources:\n- Jönsson et al. (2008), Current Biology: https://doi.org/10.1016/j.cub.2008.06.048\n- CORDIS, European Commission: https://cordis.europa.eu/article/id/29839-water-bears-survive-space-environment-study-shows",
+      "tags": [
+        "tardigrades",
+        "water bears",
+        "space",
+        "science",
+        "biology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Tiny animals were left outside a spacecraft for 10 days. Some came back alive. Source: Jönsson et al., Current Biology 2008 #science #space #tardigrade #waterbear #biology"
+    },
+    "instagram": {
+      "caption": "Tiny animals spent 10 days exposed to open space. Some came back alive.\n\nSource: Jönsson et al. (2008), Current Biology. Imagery: NASA, Wikimedia Commons (credits in comments/description).\n\n#science #space #tardigrade #waterbear #biology #strangecurve"
+    },
+    "facebook": {
+      "caption": "Tiny animals spent 10 days exposed to open space. Some came back alive. Source: Jönsson et al. (2008), Current Biology."
+    }
+  },
+  "created_by": "launch batch (owner-approved 10 Dec 2026), narration revised for accuracy by pipeline thread",
+  "notes": "Phase 3 test video. Do not publish."
+}

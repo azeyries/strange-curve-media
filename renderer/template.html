@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="lib/gsap.min.js"></script>
+    <style>
+      :root { --ink: #0e0e12; --paper: #f4f1ea; --accent: __ACCENT__; --accent2: #3dbe6b; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      .layer { position: absolute; inset: 0; }
+      video.shotvid { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; visibility: hidden; }
+      #cv { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+      /* Safe zones: platform UI covers top ~8% and bottom ~20%, right ~120px. */
+      #bug { position: absolute; top: 176px; left: 64px; display: flex; align-items: center; gap: 14px;
+             font: 700 30px 'Oswald', sans-serif; letter-spacing: .12em; color: var(--paper); text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+      #bug svg { width: 58px; height: 34px; }
+      #src { position: absolute; top: 232px; left: 64px; right: 160px; font: 500 24px 'JetBrains Mono', monospace;
+             color: var(--paper); text-shadow: 0 2px 8px rgba(0,0,0,.9); }
+      #disc { position: absolute; top: 270px; left: 64px; font: 600 24px 'JetBrains Mono', monospace; color: var(--accent);
+              text-shadow: 0 2px 8px rgba(0,0,0,.9); opacity: 0; }
+      #cap { position: absolute; left: 50%; top: 1130px; width: 900px; text-align: center; transform: translate(-50%,-50%);
+             font: 900 98px/1.04 'Montserrat', 'Inter', sans-serif; text-transform: uppercase; letter-spacing: -0.01em; color: #fff;
+             -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 0 10px 30px rgba(0,0,0,.55); }
+      #cap .cw { display: inline-block; opacity: .0; transition: none; }
+      #cap .cw.on { opacity: 1; }
+      #cap .cw.em { color: var(--accent); }
+      .scene-ov { position: absolute; inset: 0; display: none; }
+      .headline { position: absolute; left: 70px; right: 140px; top: 360px; font: 400 150px/0.92 'League Gothic', 'Oswald', sans-serif;
+                  text-transform: uppercase; color: #fff; -webkit-text-stroke: 10px #000; paint-order: stroke fill;
+                  text-shadow: 0 12px 40px rgba(0,0,0,.6); }
+      .headline.mid { top: 700px; }
+      .headline .hw { display: inline-block; }
+      .headline em { font-style: normal; color: var(--accent); }
+      .stat { position: absolute; left: 0; right: 0; top: 520px; text-align: center; }
+      .stat-num { font: 400 300px/1 'League Gothic', 'Oswald', sans-serif; color: var(--accent); -webkit-text-stroke: 12px #000; paint-order: stroke fill;
+                  text-shadow: 0 16px 50px rgba(0,0,0,.7); }
+      .stat-label { font: 700 52px 'Oswald', sans-serif; letter-spacing: .06em; color: #fff; text-transform: uppercase; -webkit-text-stroke: 6px #000; paint-order: stroke fill; }
+      .chips { position: absolute; left: 64px; top: 1300px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+      .chip { font: 600 34px 'JetBrains Mono', monospace; color: #000; background: var(--accent); padding: 10px 18px; border-radius: 6px; }
+      .endcard { position: absolute; left: 0; right: 0; top: 1330px; text-align: center; color: var(--paper); }
+      .ec-name { font: 400 132px/1 'League Gothic', 'Oswald', sans-serif; letter-spacing: .04em; }
+      .ec-tag { font: 500 36px 'Inter', sans-serif; opacity: .85; margin-top: 10px; }
+      .ec-handle { font: 600 40px 'JetBrains Mono', monospace; color: var(--accent); margin-top: 22px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-width="1080" data-height="1920">
+__VIDEOS__
+      <canvas id="cv" class="clip" data-start="0" data-duration="__DURATION__"></canvas>
+      <div id="flash"></div>
+      <div id="ov" class="layer"></div>
+      <div id="bug"><svg viewBox="0 0 58 34"><path d="M2 30 C 16 30, 20 4, 29 4 S 42 30, 56 30" stroke="#f4f1ea" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="9" r="5" fill="__ACCENT__"/></svg>STRANGE CURVE</div>
+      <div id="src"></div>
+      <div id="disc">Research, not financial advice.</div>
+      <div id="cap"></div>
+__AUDIO__
+    </div>
+    <script src="lib/land.js"></script>
+    <script src="data.js"></script>
+    <script src="lib/engine.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.to({}, { duration: __DURATION__ }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

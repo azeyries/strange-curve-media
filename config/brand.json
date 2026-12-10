@@ -1,0 +1,13 @@
+{
+  "name": "Strange Curve",
+  "handle": "@strangecurve",
+  "tagline": "Stories that make you stop scrolling.",
+  "colors": {"ink": "#0e0e12", "paper": "#f4f1ea", "yellow": "#f2c230", "green": "#3dbe6b"},
+  "voice": {"id": "af_heart", "speed": 1.05, "engine": "Kokoro-82M v1.0 (Apache 2.0) via kokoro-onnx"},
+  "pillars": {
+    "mysteries": {"label": "Mysteries & Curiosities", "accent": "#f2c230", "music": "mysteries"},
+    "science": {"label": "Science & Human Biology", "accent": "#5ee0a0", "music": "science"},
+    "money": {"label": "Money & Human Behavior", "accent": "#f2c230", "music": "money"}
+  },
+  "visual_style": "Fast-cut documentary short: real public-domain or licensed imagery and AI stills (FLUX schnell) full-bleed with Ken Burns moves, a cut every ~2 s, bold centred captions with key words in the accent colour, flash/zoom cuts with whooshes, short motion-graphic inserts (stats, maps, timelines). Captions and text stay out of the top 8% and bottom 20% safe zones."
+}

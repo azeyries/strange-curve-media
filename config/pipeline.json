@@ -1,0 +1,22 @@
+{
+  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 35, "max_seconds": 62, "max_mb": 95},
+  "audio": {"target_lufs": -14, "lufs_tolerance": 1.5, "true_peak_max": -1.0},
+  "daily": {"videos_per_day": 1, "min_queue_days": 3},
+  "budget": {
+    "actions_minutes_month_cap": 1500,
+    "note": "Private repo free plan includes 2,000 Actions minutes/month. With no payment method on the GitHub account, jobs stop at the limit instead of billing. The pipeline also refuses to start a render when logged usage this month exceeds actions_minutes_month_cap.",
+    "cloudflare_neurons_day_cap": 8000,
+    "pexels_requests_hour_cap": 150
+  },
+  "publishing": {
+    "auto_publish": false,
+    "require_owner_approval_count": 5,
+    "platforms": ["youtube", "facebook", "instagram", "tiktok"],
+    "post_time_utc_default": "17:00"
+  },
+  "editorial": {
+    "rotation": ["science", "mysteries", "money"],
+    "banned_phrases": ["you should invest", "guaranteed returns", "financial advice:", "cures ", "will cure", "miracle", "doctors hate", "100% proven"],
+    "money_disclaimer": "Research, not financial advice."
+  }
+}

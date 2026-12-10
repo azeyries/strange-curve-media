@@ -1,0 +1,48 @@
+"""Validate every script file (schema + editorial checks). Used by CI and by the daily
+Claude editor task before it commits a new script."""
+from __future__ import annotations
+
+import sys
+
+from .config import SCRIPTS, load_json
+from .qc import check_script
+
+REQUIRED = ["id", "status", "pillar", "topic_key", "title", "scenes", "sources", "platform_copy"]
+STATUSES = {"draft", "approved", "produced", "published", "rejected"}
+SRC = {"nasa", "commons", "ai", "pexels", "proc"}
+
+
+def validate(d: dict) -> list[str]:
+    errs = [f"missing {k}" for k in REQUIRED if k not in d]
+    if errs:
+        return errs
+    if d["status"] not in STATUSES:
+        errs.append(f"bad status {d['status']}")
+    if not d["scenes"] or not d["scenes"][-1].get("endcard"):
+        errs.append("last scene must be the endcard")
+    for i, sc in enumerate(d["scenes"]):
+        if not sc.get("narration"):
+            errs.append(f"scene {i} has no narration")
+        for sh in sc.get("shots", []):
+            if sh.get("src", "proc") not in SRC:
+                errs.append(f"scene {i}: unknown shot src {sh.get('src')}")
+            if sh.get("src") == "ai" and not sh.get("prompt"):
+                errs.append(f"scene {i}: ai shot needs prompt")
+    if d["status"] in ("approved", "produced", "published"):
+        errs += [f"{r['check']}: {r['detail']}" for r in check_script(d) if r["status"] == "fail"]
+    return errs
+
+
+def main() -> int:
+    bad = 0
+    for p in sorted(SCRIPTS.glob("SC-*.json")):
+        e = validate(load_json(p))
+        if e:
+            bad += 1
+            print(f"{p.name}: " + "; ".join(e))
+    print(f"validated scripts, {bad} with errors")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

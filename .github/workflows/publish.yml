@@ -1,0 +1,75 @@
+name: publish
+# Publishes a produced video when the owner adds the label "approved" to its review issue,
+# or (later) automatically when auto_publish is enabled in config/pipeline.json.
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      script_id:
+        required: true
+      dry_run:
+        type: boolean
+        default: true
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || (github.event.label.name == 'approved' && startsWith(github.event.issue.title, 'Review SC-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Resolve id
+        id: ids
+        run: |
+          if [ "${{ github.event_name }}" = "issues" ]; then
+            echo "id=$(echo '${{ github.event.issue.title }}' | grep -o 'SC-[0-9]\+')" >> "$GITHUB_OUTPUT"
+            echo "approved=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "id=${{ inputs.script_id }}" >> "$GITHUB_OUTPUT"
+            echo "approved=0" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fetch video from draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/${{ steps.ids.outputs.id }}
+          gh release download "video-${{ steps.ids.outputs.id }}" -D build/${{ steps.ids.outputs.id }} -p "*.mp4" -p "report.json"
+      - name: Record owner approval
+        if: steps.ids.outputs.approved == '1'
+        run: python3 scripts/mark_approved.py "${{ steps.ids.outputs.id }}"
+      - name: Publish
+        env:
+          APPROVED: ${{ steps.ids.outputs.approved }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+        run: |
+          id=${{ steps.ids.outputs.id }}
+          extra=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then extra="--dry-run"; fi
+          python -m pipeline.publish.run --id "$id" --video "build/$id/$id.mp4" --report "build/$id/report.json" $extra
+      - name: Commit publish log
+        if: always()
+        run: |
+          git config user.name "strange-curve-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add logs content/scripts || true
+          git diff --cached --quiet || (git commit -m "publish: ${{ steps.ids.outputs.id }} [skip ci]" && git pull --rebase && git push)

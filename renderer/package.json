@@ -1,0 +1,8 @@
+{
+  "name": "strange-curve-renderer",
+  "private": true,
+  "description": "HyperFrames renderer for Strange Curve shorts",
+  "dependencies": {
+    "hyperframes": "0.10.30"
+  }
+}

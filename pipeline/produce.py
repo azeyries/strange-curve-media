@@ -1,0 +1,109 @@
+"""Produce one video end to end: script -> narration -> visuals -> mix -> render -> QC.
+
+Usage:
+  python -m pipeline.produce --id SC-0008
+  python -m pipeline.produce --next          # next approved script in rotation order
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import sys
+import time
+from pathlib import Path
+
+from . import audio, compose, qc, render, tts, visuals
+from .config import BUILD, LOGS, SCRIPTS, brand, load_json, pipeline_config, save_json
+
+STYLE = ("cinematic documentary photograph, dramatic lighting, shallow depth of field, rich colour grade, "
+         "vertical composition, highly detailed, no text, no watermark, no logos")
+
+
+def pick_next() -> Path | None:
+    cfg = pipeline_config()
+    rot = cfg["editorial"]["rotation"]
+    done = [load_json(p) for p in SCRIPTS.glob("SC-*.json")]
+    produced = sorted([d for d in done if d.get("status") in ("produced", "published")], key=lambda d: d.get("produced_at", ""))
+    last = produced[-1]["pillar"] if produced else rot[-1]
+    order = rot[rot.index(last) + 1:] + rot[: rot.index(last) + 1]
+    ready = [d for d in done if d.get("status") == "approved"]
+    for pillar in order:
+        cands = sorted([d for d in ready if d["pillar"] == pillar], key=lambda d: d["id"])
+        if cands:
+            return SCRIPTS / f"{cands[0]['id']}.json"
+    return None
+
+
+def produce(script_path: Path, out_root: Path = BUILD) -> dict:
+    t0 = time.time()
+    script = load_json(script_path)
+    b = brand()
+    sid = script["id"]
+    work = out_root / sid
+    work.mkdir(parents=True, exist_ok=True)
+    pre = qc.check_script(script)
+    if any(r["status"] == "fail" for r in pre):
+        raise SystemExit(f"[produce] {sid} failed editorial checks: {[r for r in pre if r['status'] == 'fail']}")
+    voice = script.get("voice", b["voice"])
+    print(f"[produce] {sid}: narration ({voice['id']} @ {voice['speed']})")
+    timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav")
+    save_json(work / "timing.json", timing)
+    print(f"[produce] narration {timing['duration']}s; resolving visuals")
+    assets = [[visuals.resolve(s, STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]
+    save_json(work / "assets.json", assets)
+    shots = compose.build_shots(script, timing, assets)
+    cuts = [s["start"] for s in shots[1:]]
+    stats = []
+    for i, sc in enumerate(script["scenes"]):
+        if sc.get("stat"):
+            tgt = str(sc["stat"].get("at_word", "")).lower()
+            hit = [w["s"] for w in timing["words"] if w["scene"] == i and w["w"].lower().strip(".,!?;:") == tgt]
+            stats.append(hit[0] if hit else timing["scenes"][i]["start"] + 0.15)
+    audio.mix(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], cuts, stats,
+              seed=int(sid.split("-")[1]))
+    proj = compose.write_project(script, timing, shots, assets, work / "mix.wav", work / "project", b)
+    final = work / f"{sid}.mp4"
+    render.render(proj, work / "mix.wav", final)
+    results = pre + qc.check_video(final, script, timing, assets)
+    summary = qc.summarise(results)
+    render.contact_sheet(final, work / f"{sid}_contact.jpg")
+    credits = sorted({a["credit"] for g in assets for a in g if a.get("credit") and a["type"] != "proc"})
+    report = {
+        "id": sid, "title": script["title"], "pillar": script["pillar"],
+        "produced_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "duration": timing["duration"], "seconds_to_produce": round(time.time() - t0, 1),
+        "qc": summary, "asset_credits": credits,
+        "assets": [{k: a.get(k) for k in ("type", "license", "credit", "source_url", "title")} for g in assets for a in g],
+    }
+    save_json(work / "report.json", report)
+    LOGS.mkdir(exist_ok=True)
+    with open(LOGS / "production_log.jsonl", "a", encoding="utf-8") as f:
+        f.write(json.dumps({k: report[k] for k in ("id", "title", "pillar", "produced_at", "duration", "seconds_to_produce")}
+                           | {"qc_passed": summary["passed"], "fails": summary["fails"], "warnings": summary["warnings"]}) + "\n")
+    print(json.dumps({"id": sid, "qc_passed": summary["passed"], "fails": [r for r in results if r["status"] == "fail"],
+                      "warnings": [r for r in results if r["status"] == "warn"]}, indent=1, ensure_ascii=False))
+    return report
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--id")
+    ap.add_argument("--next", action="store_true")
+    ap.add_argument("--mark", action="store_true", help="set script status to produced on QC pass")
+    a = ap.parse_args(argv)
+    path = SCRIPTS / f"{a.id}.json" if a.id else pick_next()
+    if not path or not path.exists():
+        print("[produce] nothing to produce: queue empty")
+        return 0
+    rep = produce(path)
+    if a.mark and rep["qc"]["passed"]:
+        s = load_json(path)
+        s["status"] = "produced"
+        s["produced_at"] = rep["produced_at"]
+        save_json(path, s)
+    return 0 if rep["qc"]["passed"] else 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

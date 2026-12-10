@@ -1,0 +1,5 @@
+{
+  "updated": "2026-12-10",
+  "pillar_weights": {"science": 0.34, "mysteries": 0.33, "money": 0.33},
+  "note": "Even split for the first 3 weeks; updated weekly by pipeline.analytics.weekly."
+}

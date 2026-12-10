@@ -1,0 +1,190 @@
+"""Narration with Kokoro-82M (Apache 2.0) via kokoro-onnx, plus word timings.
+
+Kokoro-onnx returns audio only, so word timings are derived:
+  1. each sentence is synthesised separately (exact sentence boundaries),
+  2. inside a sentence, internal pauses (commas, dashes) are matched to the
+     longest silent gaps found in the audio,
+  3. words inside each pause-free span are timed by phoneme-length weights.
+Optionally refined with faster-whisper word timestamps when available (CI).
+"""
+from __future__ import annotations
+
+import re
+import urllib.request
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+
+from .config import MODELS
+
+SR = 24000
+MODEL_URLS = {
+    "kokoro-v1.0.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx",
+    "voices-v1.0.bin": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+}
+
+
+def ensure_models() -> tuple[Path, Path]:
+    MODELS.mkdir(parents=True, exist_ok=True)
+    for name, url in MODEL_URLS.items():
+        dst = MODELS / name
+        if not dst.exists() or dst.stat().st_size < 1_000_000:
+            print(f"[tts] downloading {name}")
+            tmp = dst.with_suffix(".part")
+            urllib.request.urlretrieve(url, tmp)
+            tmp.replace(dst)
+    return MODELS / "kokoro-v1.0.onnx", MODELS / "voices-v1.0.bin"
+
+
+_kokoro = None
+
+
+def engine():
+    global _kokoro
+    if _kokoro is None:
+        from kokoro_onnx import Kokoro
+
+        m, v = ensure_models()
+        _kokoro = Kokoro(str(m), str(v))
+    return _kokoro
+
+
+SENT_RE = re.compile(r"(?<=[.!?])\s+")
+
+
+def split_sentences(text: str) -> list[str]:
+    return [s.strip() for s in SENT_RE.split(text.strip()) if s.strip()]
+
+
+def speakable(text: str) -> str:
+    """Normalise text for TTS only (captions keep the original words)."""
+    t = text.replace("—", ", ").replace("–", ", ")
+    t = re.sub(r"\bK\. ", "K ", t)
+    return t
+
+
+def _weights(words: list[str]) -> np.ndarray:
+    w = []
+    for x in words:
+        core = re.sub(r"[^A-Za-z0-9]", "", x)
+        if re.fullmatch(r"\d+", core):
+            n = len(core) * 3.0 + 2  # numbers are spoken long
+        else:
+            n = max(1.0, len(core) * 0.9 + sum(core.lower().count(v) for v in "aeiouy") * 0.6)
+        w.append(n)
+    return np.array(w, dtype=float)
+
+
+def _silences(y: np.ndarray, min_len=0.07, thresh_db=-38.0) -> list[tuple[float, float]]:
+    hop = int(0.01 * SR)
+    frames = len(y) // hop
+    if frames == 0:
+        return []
+    e = np.array([np.sqrt(np.mean(y[i * hop:(i + 1) * hop] ** 2) + 1e-12) for i in range(frames)])
+    db = 20 * np.log10(e / (np.max(e) + 1e-9))
+    quiet = db < thresh_db
+    out, start = [], None
+    for i, q in enumerate(quiet):
+        if q and start is None:
+            start = i
+        if (not q or i == frames - 1) and start is not None:
+            end = i
+            if (end - start) * 0.01 >= min_len:
+                out.append((start * 0.01, end * 0.01))
+            start = None
+    return out
+
+
+def _trim(y: np.ndarray, thresh=0.01) -> np.ndarray:
+    idx = np.where(np.abs(y) > thresh)[0]
+    if len(idx) == 0:
+        return y
+    a = max(0, idx[0] - int(0.02 * SR))
+    b = min(len(y), idx[-1] + int(0.06 * SR))
+    return y[a:b]
+
+
+def synth_sentence(text: str, voice: str, speed: float) -> tuple[np.ndarray, list[dict]]:
+    y, sr = engine().create(speakable(text), voice=voice, speed=speed, lang="en-us")
+    assert sr == SR
+    y = _trim(np.asarray(y, dtype=np.float32))
+    dur = len(y) / SR
+    words = text.split()
+    # internal pause points: words ending with , ; : or followed by a dash
+    pause_after = [i for i, w in enumerate(words[:-1]) if re.search(r"[,;:—–]$", w)]
+    sil = [s for s in _silences(y) if 0.15 < s[0] < dur - 0.15]
+    sil = sorted(sorted(sil, key=lambda s: s[1] - s[0], reverse=True)[: len(pause_after)])
+    anchors = []  # (word_index_after_which_pause, t_start, t_end)
+    if len(sil) == len(pause_after):
+        anchors = [(pause_after[i], sil[i][0], sil[i][1]) for i in range(len(sil))]
+    # spans between anchors
+    spans, w0, t0 = [], 0, 0.0
+    for wi, ps, pe in anchors:
+        spans.append((w0, wi + 1, t0, ps))
+        w0, t0 = wi + 1, pe
+    spans.append((w0, len(words), t0, dur))
+    timed = []
+    for a, b, ta, tb in spans:
+        ws = words[a:b]
+        if not ws:
+            continue
+        wt = _weights(ws)
+        edges = ta + np.concatenate([[0], np.cumsum(wt)]) / wt.sum() * (tb - ta)
+        for k, w in enumerate(ws):
+            timed.append({"w": w, "s": float(edges[k]), "e": float(edges[k + 1])})
+    return y, timed
+
+
+def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
+            sentence_gap=0.22, scene_gap=0.30, lead_in=0.12) -> dict:
+    """Synthesise all scenes; returns timings for scenes and words."""
+    chunks, words, scene_t = [], [], []
+    t = lead_in
+    chunks.append(np.zeros(int(lead_in * SR), dtype=np.float32))
+    for si, sc in enumerate(scenes):
+        start = t
+        sents = split_sentences(sc["narration"])
+        for k, s in enumerate(sents):
+            y, timed = synth_sentence(s, voice, speed)
+            for w in timed:
+                words.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3), "scene": si})
+            chunks.append(y)
+            t += len(y) / SR
+            gap = sentence_gap if k < len(sents) - 1 else (scene_gap if si < len(scenes) - 1 else 0.6)
+            chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
+            t += gap
+        scene_t.append({"start": round(start, 3), "end": round(t, 3)})
+    audio = np.concatenate(chunks)
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    sf.write(out_wav, audio, SR)
+    refine_with_whisper(out_wav, words)
+    return {"duration": round(len(audio) / SR, 3), "scenes": scene_t, "words": words}
+
+
+def refine_with_whisper(wav: Path, words: list[dict]) -> None:
+    """If faster-whisper is installed, snap word times to its timestamps."""
+    try:
+        from faster_whisper import WhisperModel  # type: ignore
+    except Exception:
+        return
+    import difflib
+
+    try:
+        model = WhisperModel("base.en", device="cpu", compute_type="int8")
+        segs, _ = model.transcribe(str(wav), word_timestamps=True, language="en")
+        hw = [w for s in segs for w in (s.words or [])]
+    except Exception as e:  # network or model problems: keep heuristic timings
+        print(f"[tts] whisper refinement skipped: {e}")
+        return
+    norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    a = [norm(w["w"]) for w in words]
+    b = [norm(w.word) for w in hw]
+    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    n = 0
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            ww, hh = words[blk.a + k], hw[blk.b + k]
+            ww["s"], ww["e"] = round(hh.start, 3), round(hh.end, 3)
+            n += 1
+    print(f"[tts] whisper aligned {n}/{len(words)} words")
