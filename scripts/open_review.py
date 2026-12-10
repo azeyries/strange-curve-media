@@ -6,14 +6,18 @@ import sys
 from pathlib import Path
 
 sid, code = sys.argv[1], sys.argv[2]
+mode = sys.argv[3] if len(sys.argv) > 3 else "review"
 b = Path("build") / sid
 rep = json.loads((b / "report.json").read_text())
 script = json.loads(Path(f"content/scripts/{sid}.json").read_text())
-tag = f"video-{sid}"
+tag = f"video-{sid}" if mode == "review" else f"test-{sid}"
 files = [str(p) for p in [b / f"{sid}.mp4", b / f"{sid}_contact.jpg", b / "report.json"] if p.exists()]
 subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag"], capture_output=True)
 subprocess.run(["gh", "release", "create", tag, *files, "--prerelease", "--title", f"{sid} {script['title']}",
                 "--notes", "Rendered by the produce workflow. Not published anywhere until approved."], check=True)
+if mode != "review":
+    print(f"test render: release {tag} only, no review issue")
+    sys.exit(0)
 qc = rep["qc"]
 lines = [f"**{script['title']}** · pillar: {script['pillar']} · {rep['duration']:.1f}s",
          "", f"QC: {'PASSED' if qc['passed'] else 'FAILED'} ({qc['fails']} fails, {qc['warnings']} warnings)", ""]

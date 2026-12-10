@@ -1,13 +1,13 @@
 {
   "id": "SC-0008",
-  "status": "produced",
+  "status": "approved",
   "pillar": "science",
   "topic_key": "tardigrades-survive-open-space-foton-m3",
   "title": "The animal that survived 10 days in open space",
   "hook": "Scientists left tiny animals outside a spacecraft. Some came back alive.",
   "voice": {
     "id": "af_heart",
-    "speed": 1.05
+    "speed": 1.12
   },
   "emphasis": [
     "alive",

@@ -27,7 +27,7 @@ def render(project: Path, mix_wav: Path, out_mp4: Path, timeout=1800) -> Path:
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(mix_wav),
         "-map", "0:v:0", "-map", "1:a:0",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-r", "30",
         "-vf", "scale=1080:1920:flags=lanczos,setsar=1",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
         "-movflags", "+faststart", "-shortest", str(out_mp4)], check=True)

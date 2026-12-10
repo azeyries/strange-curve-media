@@ -469,11 +469,13 @@
       c.save(); c.shadowColor = "rgba(0,0,0,0.6)"; c.shadowBlur = 40;
       c.drawImage(im, fx, fy, iw * sf, ih * sf); c.restore();
     } else {
+      c.filter = "contrast(1.08) saturate(1.12)";
       const s = Math.max(W / iw, H / ih) * z;
       const fx = p.params.focusX == null ? 0.5 : p.params.focusX, fy = p.params.focusY == null ? 0.5 : p.params.focusY;
       const w = iw * s, h = ih * s;
       const x = clamp(W / 2 - w * fx, W - w, 0) + dx, y = clamp(H / 2 - h * fy, H - h, 0) + dy;
       c.drawImage(im, x, y, w, h);
+      c.filter = "none";
     }
     // grade
     const g = c.createLinearGradient(0, 0, 0, H);

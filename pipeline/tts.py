@@ -137,7 +137,7 @@ def synth_sentence(text: str, voice: str, speed: float) -> tuple[np.ndarray, lis
 
 
 def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
-            sentence_gap=0.22, scene_gap=0.30, lead_in=0.12) -> dict:
+            sentence_gap=0.28, scene_gap=0.34, lead_in=0.12) -> dict:
     """Synthesise all scenes; returns timings for scenes and words."""
     chunks, words, scene_t = [], [], []
     t = lead_in
@@ -164,15 +164,21 @@ def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
 
 def refine_with_whisper(wav: Path, words: list[dict]) -> None:
     """If faster-whisper is installed, snap word times to its timestamps."""
+    import os
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
     try:
         from faster_whisper import WhisperModel  # type: ignore
-    except Exception:
+    except Exception as e:
+        print(f"[tts] faster-whisper unavailable ({e}); using heuristic timings")
         return
     import difflib
 
     try:
         model = WhisperModel("base.en", device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(str(wav), word_timestamps=True, language="en")
+        import subprocess, tempfile
+        tmp = Path(tempfile.mkdtemp()) / "a16k.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-ar", "16000", "-ac", "1", str(tmp)], check=True)
+        segs, _ = model.transcribe(str(tmp), word_timestamps=True, language="en")
         hw = [w for s in segs for w in (s.words or [])]
     except Exception as e:  # network or model problems: keep heuristic timings
         print(f"[tts] whisper refinement skipped: {e}")

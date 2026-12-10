@@ -89,10 +89,10 @@ jobs:
           retention-days: 30
 
       - name: Draft release + review issue
-        if: steps.produce.outputs.id != '' && inputs.test != true
+        if: steps.produce.outputs.id != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/open_review.py "${{ steps.produce.outputs.id }}" "${{ steps.produce.outputs.code }}"
+        run: python3 scripts/open_review.py "${{ steps.produce.outputs.id }}" "${{ steps.produce.outputs.code }}" "${{ inputs.test == true && 'test' || 'review' }}"
 
       - name: Commit logs and status
         if: always()
