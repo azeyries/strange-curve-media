@@ -1,0 +1,301 @@
+{
+  "id": "SC-0007",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "open-label-placebo-ibs-kaptchuk-2010",
+  "title": "Patients knew the pills were fake. They still helped.",
+  "hook": "Doctors told patients: this pill is fake. It still worked.",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.12
+  },
+  "emphasis": [
+    "fake",
+    "worked",
+    "2010",
+    "placebo",
+    "truth",
+    "sugar",
+    "eighty",
+    "three",
+    "59",
+    "35",
+    "small",
+    "principle",
+    "cancel"
+  ],
+  "scenes": [
+    {
+      "narration": "Doctors told patients: this pill is fake. It still worked.",
+      "headline": "THE PILL WAS *FAKE*",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a single plain white pill on a dark wooden table, dramatic side light, shallow depth of field",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 2010, a Harvard team gave people with irritable bowel syndrome a bottle labeled placebo pills.",
+      "source_label": "Kaptchuk et al., PLoS ONE (2010)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:HarvardMed1.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.2,
+          "focusY": 0.5,
+          "illustrative": true,
+          "transition": "zoom"
+        },
+        {
+          "src": "ai",
+          "prompt": "a plain unlabeled glass pill bottle with white capsules on a clinic desk, cinematic soft light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Patients were told the truth: inert pills, like sugar pills. They were also told placebos had shown mind-body effects in clinical testing.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "an open hand holding two small white pills, seen from above, no face, warm cinematic light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "sugar cubes and white tablets side by side on a black surface, macro, moody light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "pan_left",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Eighty patients were split in two. One group took two pills twice a day for three weeks. The other got no treatment.",
+      "stat": {
+        "value": 3,
+        "label": "weeks",
+        "at_word": "three"
+      },
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "dots",
+          "n": 80,
+          "highlight": 37,
+          "cols": 10
+        },
+        {
+          "src": "ai",
+          "prompt": "a quiet empty clinic waiting room with two rows of chairs, early morning light, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a wall calendar with days crossed off, blurred, soft window light, no readable text",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "At the end, 59 percent of the pill group reported adequate relief, versus 35 percent with no treatment.",
+      "source_label": "Kaptchuk et al., PLoS ONE 5(12): e15591",
+      "stat": {
+        "value": 59,
+        "suffix": "%",
+        "label": "reported adequate relief",
+        "at_word": "59"
+      },
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "PLACEBO",
+              "value": 59,
+              "display": "59%",
+              "highlight": true
+            },
+            {
+              "label": "NO PILLS",
+              "value": 35,
+              "display": "35%"
+            }
+          ],
+          "note": "adequate relief, day 21"
+        },
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.8,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The catch: the trial was small, short, and relied on self-reports. The authors called it a proof of principle.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:HarvardMed1.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.35,
+          "focusY": 0.5
+        },
+        {
+          "src": "ai",
+          "prompt": "an empty hospital corridor at night, soft fluorescent light, long perspective, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Still, in this trial, knowing it was fake didn't cancel the effect.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a single white pill casting a long shadow, dark background, spotlight, cinematic",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "80 IBS patients randomized (37 open-label placebo, 43 no-treatment), 3 weeks; pills described as inert like sugar pills and as shown in clinical testing to produce mind-body self-healing processes; bottle labeled 'placebo pills', 2 pills twice daily; adequate relief 59% vs 35% (p=.03); authors call it a small proof-of-principle pilot with self-report limitations",
+      "citation": "Kaptchuk TJ, Friedlander E, Kelley JM, et al. Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome. PLoS ONE 5(12): e15591, 2010",
+      "url": "https://doi.org/10.1371/journal.pone.0015591"
+    },
+    {
+      "claim": "Study led at Beth Israel Deaconess Medical Center / Harvard Medical School",
+      "citation": "Harvard Gazette, 'Placebos work - even without deception', Dec 2010",
+      "url": "https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Patients knew the pills were fake. They still helped. #shorts",
+      "description": "In a 2010 Harvard-led trial, 80 people with irritable bowel syndrome were split in two. One group took pills openly labeled as placebo for three weeks. 59% of them reported adequate relief, versus 35% with no treatment. The trial was small, short and self-reported; the authors called it a proof of principle. Not medical advice.\n\nSources:\n- Kaptchuk et al. (2010), PLoS ONE: https://doi.org/10.1371/journal.pone.0015591\n- Harvard Gazette: https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception",
+      "tags": [
+        "placebo",
+        "open label placebo",
+        "science",
+        "psychology",
+        "IBS",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "They were told the pills were fake. 59% still reported relief vs 35% with nothing. Small 3-week trial. Source: Kaptchuk et al., PLoS ONE 2010 #science #placebo #psychology #brain #health"
+    },
+    "instagram": {
+      "caption": "Patients were told the pills were fake. They still reported relief.\n\n59% vs 35% after three weeks, in a small trial the authors called a proof of principle. Not medical advice.\n\nSource: Kaptchuk et al. (2010), PLoS ONE. Imagery: Wikimedia Commons (credits in description).\n\n#science #placebo #psychology #mindbody #strangecurve"
+    },
+    "facebook": {
+      "caption": "Patients were told the pills were fake. 59% still reported adequate relief, versus 35% with no treatment, in a small three-week trial. Source: Kaptchuk et al. (2010), PLoS ONE."
+    }
+  },
+  "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+  "notes": "Figures re-verified against PMC3008733 on 11 Dec 2026. Commons pins inspected: Cebocap.jpg (PD, real 1960s placebo bottles, illustrative), HarvardMed1.JPG (PD). Rejected: Medicine Drug Pills on Plate (watermark), Pills counting (brand label), BIDMC East Campus (sign/logo). AI shots fall back to proc until CF secrets are set."
+}
