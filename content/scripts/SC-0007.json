@@ -1,6 +1,6 @@
 {
   "id": "SC-0007",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "open-label-placebo-ibs-kaptchuk-2010",
   "title": "Patients knew the pills were fake. They still helped.",
@@ -297,5 +297,6 @@
     }
   },
   "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
-  "notes": "Figures re-verified against PMC3008733 on 11 Dec 2026. Commons pins inspected: Cebocap.jpg (PD, real 1960s placebo bottles, illustrative), HarvardMed1.JPG (PD). Rejected: Medicine Drug Pills on Plate (watermark), Pills counting (brand label), BIDMC East Campus (sign/logo). AI shots fall back to proc until CF secrets are set."
+  "notes": "Figures re-verified against PMC3008733 on 11 Dec 2026. Commons pins inspected: Cebocap.jpg (PD, real 1960s placebo bottles, illustrative), HarvardMed1.JPG (PD). Rejected: Medicine Drug Pills on Plate (watermark), Pills counting (brand label), BIDMC East Campus (sign/logo). AI shots fall back to proc until CF secrets are set.",
+  "produced_at": "2026-12-11T11:03:56+00:00"
 }
