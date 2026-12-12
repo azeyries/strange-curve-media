@@ -1,0 +1,328 @@
+{
+  "id": "SC-0004",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "db-cooper-ransom-money-tena-bar-1980",
+  "title": "A boy found the hijacker's cash buried on a riverbank",
+  "hook": "A boy dug rotting cash out of a riverbank. Whose was it?",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "emphasis": [
+    "rotting",
+    "cash",
+    "1980",
+    "packets",
+    "rubber",
+    "serial",
+    "ransom",
+    "1971",
+    "Cooper",
+    "parachutes",
+    "night",
+    "never",
+    "trace",
+    "settled",
+    "2016"
+  ],
+  "scenes": [
+    {
+      "narration": "A boy dug rotting cash out of a riverbank. Whose was it?",
+      "headline": "BURIED *CASH*",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.3,
+          "focusY": 0.3,
+          "shake": true
+        },
+        {
+          "src": "ai",
+          "prompt": "an empty sandy riverbank at dusk with driftwood and low mist over wide grey water, cinematic, no people",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "February 1980. Eight-year-old Brian Ingram was digging in the sand at Tena Bar, on the Washington side of the Columbia River.",
+      "source_label": "HistoryLink.org essay 23059",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sunrise at Columbia River in Vancouver, WA.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.6
+        },
+        {
+          "src": "proc",
+          "kind": "map",
+          "lon": -122.76,
+          "lat": 45.75,
+          "zoomFrom": 1.2,
+          "zoomTo": 40,
+          "place": "Columbia River, WA"
+        },
+        {
+          "src": "ai",
+          "prompt": "wet river sand with small pebbles and footprints, overcast light, macro, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "He found three packets of twenty-dollar bills, still bound by rubber bands. Five thousand eight hundred dollars.",
+      "stat": {
+        "value": 5800,
+        "prefix": "$",
+        "label": "found in the sand",
+        "at_word": "thousand"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "transition": "zoom"
+        },
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.15,
+          "focusY": 0.7
+        },
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.85,
+          "focusY": 0.3
+        }
+      ]
+    },
+    {
+      "narration": "The FBI checked the serial numbers. They matched a ransom paid in 1971.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.3,
+          "focusY": 0.7
+        },
+        {
+          "src": "ai",
+          "prompt": "a magnifying glass resting on old banknote paper under a desk lamp, no readable text, film noir lighting",
+          "proc": {
+            "kind": "micro"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "That November, a man calling himself Dan Cooper hijacked a flight from Portland to Seattle. He got two hundred thousand dollars in twenties and four parachutes, then jumped into the night.",
+      "source_label": "FBI case history",
+      "stat": {
+        "value": 200000,
+        "prefix": "$",
+        "label": "ransom in $20 bills",
+        "at_word": "thousand"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:D.B. Cooper Composite Sketch B.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.25,
+          "focusY": 0.45
+        },
+        {
+          "src": "ai",
+          "prompt": "silhouette of a 1970s passenger jet flying above dark rain clouds at night, moonlight, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "He was never identified. Apart from what he left on the plane, this cash is the only trace of him ever recovered.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:D.B. Cooper Composite Sketch B.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.75,
+          "focusY": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "focusY": 0.7
+        }
+      ]
+    },
+    {
+      "narration": "How it got to that beach has never been settled. In 2016, the FBI stopped actively investigating.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sunrise at Columbia River in Vancouver, WA.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.75,
+          "focusY": 0.6
+        },
+        {
+          "src": "ai",
+          "prompt": "a lone cardboard evidence box on a shelf in a dim archive room, dust in the light, no labels",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "10 Feb 1980: Brian Ingram (8) dug up $5,800 in three deteriorating packets of $20 bills still bound by rubber bands at Tena Bar, Washington side of the Columbia River ~10 miles NW of Vancouver; FBI matched serial numbers recorded by Seattle First National Bank before the ransom was handed over; FBI ended active investigation July 2016",
+      "citation": "HistoryLink.org Essay 23059 (Brian Ingram finds D. B. Cooper ransom money)",
+      "url": "https://www.historylink.org/file/23059"
+    },
+    {
+      "claim": "24 Nov 1971: man using the name Dan Cooper bought a ticket Portland to Seattle on Northwest Orient, demanded $200,000 in $20 bills and four parachutes, jumped a little after 8 p.m.",
+      "citation": "FBI History, 'D.B. Cooper Plane Ticket'",
+      "url": "https://www.fbi.gov/history/artifacts/d-b-cooper-plane-ticket"
+    },
+    {
+      "claim": "Boy found $20 bills ($5,800) matching ransom serial numbers in 1980; Cooper's fate remains a mystery",
+      "citation": "FBI, 'A Byte Out of History: D.B. Cooper' (2006)",
+      "url": "https://archives.fbi.gov/archives/news/stories/2006/november/dbcooper_112406"
+    },
+    {
+      "claim": "Investigators still sought to trace how the $5,800 reached the river (open question in 2007)",
+      "citation": "FBI, 'D.B. Cooper Redux' (2007)",
+      "url": "https://archives.fbi.gov/archives/news/stories/2007/december/dbcooper_123107"
+    },
+    {
+      "claim": "FBI redirected resources away from the case on 8 July 2016; no definitive identification of the hijacker",
+      "citation": "FBI Seattle press release, 'Update on Investigation of 1971 Hijacking by D.B. Cooper' (2016)",
+      "url": "https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper"
+    },
+    {
+      "claim": "The 1980 money is the only material evidence recovered apart from items Cooper left on the plane",
+      "citation": "History.com, 'Who Was D.B. Cooper?'",
+      "url": "https://www.history.com/articles/who-was-d-b-cooper"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "A boy found the hijacker's cash buried on a riverbank #shorts",
+      "description": "In February 1980, an 8-year-old digging at Tena Bar on the Columbia River found $5,800 in rotting $20 bills. The serial numbers matched the $200,000 ransom from the November 1971 D.B. Cooper hijacking. The hijacker was never identified, and how the money reached that beach has never been settled. The FBI stopped actively investigating in 2016.\n\nSources:\n- HistoryLink.org: https://www.historylink.org/file/23059\n- FBI, D.B. Cooper Plane Ticket: https://www.fbi.gov/history/artifacts/d-b-cooper-plane-ticket\n- FBI, A Byte Out of History (2006): https://archives.fbi.gov/archives/news/stories/2006/november/dbcooper_112406\n- FBI Seattle, 2016 update: https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper\n- History.com: https://www.history.com/articles/who-was-d-b-cooper\n\nImages: FBI (public domain) via Wikimedia Commons; Columbia River sunrise by Jeff Hollett (public domain). AI images are illustrative.",
+      "tags": [
+        "db cooper",
+        "unsolved mystery",
+        "true crime",
+        "hijacking",
+        "history",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "An 8-year-old dug $5,800 out of a Columbia River sandbar in 1980. The serial numbers matched D.B. Cooper's ransom. Sources: FBI, HistoryLink #dbcooper #unsolvedmysteries #history #truecrime #mystery"
+    },
+    "instagram": {
+      "caption": "A boy dug rotting cash out of a riverbank. It was D.B. Cooper's ransom.\n\n$5,800 in $20 bills, found at Tena Bar in 1980, matched the serial numbers of the 1971 hijacking ransom. The hijacker was never identified.\n\nSources: FBI; HistoryLink.org. Images: FBI (public domain) via Wikimedia Commons.\n\n#dbcooper #unsolvedmysteries #history #truecrime #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1980, an 8-year-old dug $5,800 in rotting $20 bills out of a Columbia River sandbar. The serial numbers matched D.B. Cooper's 1971 ransom. How it got there has never been settled. Sources: FBI, HistoryLink.org."
+    }
+  },
+  "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+  "notes": "Facts re-verified 12 Dec 2026 against HistoryLink 23059, FBI history/artifacts, FBI 2006/2007 stories, FBI Seattle 2016 release, History.com. Hook uses 'rotting' per FBI 2006 ('rotting package'). Commons pins inspected: Money stolen by D. B. Cooper.jpg (FBI, PD, the actual 1980 bills), July 2016 D.B. Cooper Plane Ticket (FBI, PD, the actual ticket), D.B. Cooper Composite Sketch B.jpg (FBI, PD, two-panel sketch at 444x303, low-res, use focus crops), Sunrise at Columbia River in Vancouver, WA.jpg (PD, illustrative). Rejected: Northwest Orient 727 photos (CC BY-SA/GFDL), wanted poster (burnt-in text), flight crew photo (identifiable private people), 1900s Columbia River glass plate (border, handwritten numbers). Brian Ingram is named in public coverage (HistoryLink, History.com, NPR). AI shots fall back to proc until CF secrets are set."
+}
