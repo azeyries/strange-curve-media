@@ -1,0 +1,305 @@
+{
+  "id": "SC-0002",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "credit-card-premium-celtics-auction-prelec-simester-2001",
+  "title": "Paying by card, they bid more than double",
+  "hook": "Why would people bid double for the exact same tickets?",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "emphasis": [
+    "double",
+    "same",
+    "Celtics",
+    "cash",
+    "credit",
+    "card",
+    "29",
+    "61",
+    "fifty",
+    "pain",
+    "small",
+    "2001"
+  ],
+  "scenes": [
+    {
+      "narration": "Why would people bid double for the exact same tickets?",
+      "headline": "SAME TICKETS. *DOUBLE* THE BID",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "an empty basketball arena at night, rows of seats under dramatic spotlights, no logos, no text, no people",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Paying with a Credit Card (28886645201).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.4,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Two MIT professors, Drazen Prelec and Duncan Simester, ran a sealed-bid auction for tickets to a sold-out Boston Celtics game.",
+      "source_label": "Prelec & Simester, Marketing Letters (2001)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Great Dome, MIT - IMG 8390.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.45
+        },
+        {
+          "src": "ai",
+          "prompt": "two paper event tickets on a dark wooden table, shallow depth of field, no readable text, no logos",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "illustrative": true,
+          "transition": "zoom"
+        },
+        {
+          "src": "ai",
+          "prompt": "a sealed white envelope on a desk under a single lamp, cinematic, no text",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The bidders were MIT business students. Half were told the winner would pay in cash, within a day.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:MIT, Great Dome.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The other half were told the winner would pay by credit card. That was the only difference.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Paying with a Credit Card (28886645201).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "focusY": 0.35,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a plain blank credit card with no logos resting on a dark surface, moody side light, macro",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.4,
+          "focusY": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The cash group bid 29 dollars on average. The card group bid 61. More than double.",
+      "source_label": "Prelec & Simester (2001), Study 1",
+      "stat": {
+        "value": 61,
+        "prefix": "$",
+        "label": "average card bid (cash: $29)",
+        "at_word": "61"
+      },
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "CASH",
+              "value": 29,
+              "display": "$29"
+            },
+            {
+              "label": "CARD",
+              "value": 61,
+              "display": "$61",
+              "highlight": true
+            }
+          ],
+          "note": "average bid, Celtics tickets"
+        },
+        {
+          "src": "commons",
+          "file": "File:Paying with a Credit Card (28886645201).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Prelec's explanation: a card softens the pain of paying. In his view, a dollar on a card can feel like only fifty cents.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a hand sliding a blank card into a payment terminal, close up, warm cinematic light, no logos, no face",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a single coin spinning on a dark table, motion blur, dramatic light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It was one small auction, published in 2001. But that gap is hard to forget.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Great Dome, MIT - IMG 8390.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.4
+        },
+        {
+          "src": "ai",
+          "prompt": "an empty arena seat in a dark stadium lit by a single spotlight, cinematic, no logos",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Second-price sealed-bid auction for a pair of Celtics tickets among MIT Sloan masters students; half told payment by cash within 24 hours, half by credit card; average bid $29 cash vs $61 credit card (p<.01)",
+      "citation": "Prelec D, Simester D. Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay. Marketing Letters 12, 5-12 (2001); study summary slide, MIT OpenCourseWare 15.821 (Fall 2002)",
+      "url": "https://doi.org/10.1023/A:1008196717017"
+    },
+    {
+      "claim": "Study course slide with the cash vs card means",
+      "citation": "MIT OpenCourseWare 15.821 Listening to the Customer, Fall 2002, Prelec & Simester slide",
+      "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf"
+    },
+    {
+      "claim": "Sold-out Celtics game; Sloan students; card bidders bid more than twice as much on average; Prelec: psychological cost of a card dollar is about fifty cents",
+      "citation": "MIT Spectrum, 'The psychology of spending', Winter 1999",
+      "url": "https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Paying by card, they bid more than double #shorts",
+      "description": "Two MIT professors auctioned tickets to a sold-out Boston Celtics game. Half the bidders were told the winner would pay cash; half, by credit card. Average bids: $29 cash, $61 card. It was one small study with MIT business students, published in 2001. Research, not financial advice.\n\nSources:\n- Prelec & Simester (2001), Marketing Letters 12, 5-12: https://doi.org/10.1023/A:1008196717017\n- MIT OpenCourseWare 15.821 slide: https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf\n- MIT Spectrum, 'The psychology of spending' (1999): https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending\n\nImages via Wikimedia Commons: Great Dome, MIT by Daderot (public domain); MIT, Great Dome by R Boed (CC BY 2.0); Paying with a Credit Card (CC BY 2.0, Flickr); Twenty dollar bills by Merzperson (public domain). AI images are illustrative.",
+      "tags": [
+        "psychology",
+        "money psychology",
+        "credit card",
+        "behavioral economics",
+        "pain of paying",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Same Celtics tickets. Cash bidders averaged $29. Card bidders averaged $61. One small MIT auction. Source: Prelec & Simester, Marketing Letters 2001. Research, not financial advice. #moneypsychology #psychology #creditcard #behavioraleconomics #money"
+    },
+    "instagram": {
+      "caption": "Same tickets. Same game. The only difference was how the winner would pay.\n\nCash bidders averaged $29. Card bidders averaged $61, in a small MIT auction for Celtics tickets.\n\nSource: Prelec & Simester (2001), Marketing Letters. Research, not financial advice. Imagery: Wikimedia Commons (credits in YouTube description).\n\n#moneypsychology #psychology #creditcard #behavioraleconomics #strangecurve"
+    },
+    "facebook": {
+      "caption": "In a small MIT auction for Celtics tickets, people told they'd pay by card bid $61 on average, versus $29 for those told to pay cash. Source: Prelec & Simester (2001), Marketing Letters. Research, not financial advice."
+    }
+  },
+  "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+  "notes": "Re-verified 13 Dec 2026: $29 vs $61 means from Prelec & Simester course slide (MIT OCW 15.821); 'more than twice' and fifty-cents interpretation from MIT Spectrum 1999; citation from Koszegi et al. reference list. Backlog's Red Sox and 'up to 100%' wording NOT used (not verified this run). Commons pins inspected: Great Dome MIT IMG 8390 (PD), MIT Great Dome (CC BY 2.0), Paying with a Credit Card 28886645201 (CC BY 2.0, plain terminal, illustrative), Twenty dollar bills.JPG (PD, illustrative). Rejected: Bunch of credit cards and Generic Payment Credit Card (Visa/MasterCard/bank logos), Cash money! 140606 (seized foreign currency, misleading), Kansas Jayhawks arena (NCAA/team branding). AI shots fall back to proc until CF secrets are set."
+}
