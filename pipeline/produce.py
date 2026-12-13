@@ -97,9 +97,9 @@ def main(argv=None):
         print("[produce] nothing to produce: queue empty")
         return 0
     rep = produce(path)
-    if a.mark and rep["qc"]["passed"]:
+    if a.mark:
         s = load_json(path)
-        s["status"] = "produced"
+        s["status"] = "produced" if rep["qc"]["passed"] else "qc_failed"
         s["produced_at"] = rep["produced_at"]
         save_json(path, s)
     return 0 if rep["qc"]["passed"] else 2

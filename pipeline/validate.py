@@ -8,7 +8,7 @@ from .config import SCRIPTS, load_json
 from .qc import check_script
 
 REQUIRED = ["id", "status", "pillar", "topic_key", "title", "scenes", "sources", "platform_copy"]
-STATUSES = {"draft", "approved", "produced", "published", "rejected"}
+STATUSES = {"draft", "approved", "produced", "published", "rejected", "qc_failed"}
 SRC = {"nasa", "commons", "ai", "pexels", "proc"}
 
 

@@ -188,9 +188,39 @@ def refine_with_whisper(wav: Path, words: list[dict]) -> None:
     b = [norm(w.word) for w in hw]
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
     n = 0
+    matched: set[int] = set()
     for blk in sm.get_matching_blocks():
         for k in range(blk.size):
             ww, hh = words[blk.a + k], hw[blk.b + k]
             ww["s"], ww["e"] = round(hh.start, 3), round(hh.end, 3)
+            matched.add(blk.a + k)
             n += 1
+    _repair(words, matched)
     print(f"[tts] whisper aligned {n}/{len(words)} words")
+
+
+def _repair(words: list[dict], matched: set[int]) -> None:
+    """Unmatched words keep heuristic times that can clash with whisper-aligned neighbours.
+    Re-time every run of unmatched words evenly between the surrounding aligned words,
+    then force strictly non-decreasing starts and end >= start."""
+    n = len(words)
+    i = 0
+    while i < n:
+        if i in matched:
+            i += 1
+            continue
+        j = i
+        while j < n and j not in matched:
+            j += 1
+        lo = words[i - 1]["e"] if i > 0 else words[i]["s"]
+        hi = words[j]["s"] if j < n else max(words[j - 1]["e"], lo + 0.2 * (j - i))
+        step = max(0.05, (hi - lo) / (j - i))
+        for k in range(i, j):
+            words[k]["s"] = round(lo + (k - i) * step, 3)
+            words[k]["e"] = round(lo + (k - i + 1) * step, 3)
+        i = j
+    for k in range(1, n):
+        if words[k]["s"] < words[k - 1]["s"]:
+            words[k]["s"] = words[k - 1]["s"]
+        if words[k]["e"] < words[k]["s"]:
+            words[k]["e"] = words[k]["s"] + 0.05
