@@ -1,6 +1,6 @@
 {
   "id": "SC-0002",
-  "status": "approved",
+  "status": "produced",
   "pillar": "money",
   "topic_key": "credit-card-premium-celtics-auction-prelec-simester-2001",
   "title": "Paying by card, they bid more than double",
@@ -301,5 +301,6 @@
     }
   },
   "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
-  "notes": "Re-verified 13 Dec 2026: $29 vs $61 means from Prelec & Simester course slide (MIT OCW 15.821); 'more than twice' and fifty-cents interpretation from MIT Spectrum 1999; citation from Koszegi et al. reference list. Backlog's Red Sox and 'up to 100%' wording NOT used (not verified this run). Commons pins inspected: Great Dome MIT IMG 8390 (PD), MIT Great Dome (CC BY 2.0), Paying with a Credit Card 28886645201 (CC BY 2.0, plain terminal, illustrative), Twenty dollar bills.JPG (PD, illustrative). Rejected: Bunch of credit cards and Generic Payment Credit Card (Visa/MasterCard/bank logos), Cash money! 140606 (seized foreign currency, misleading), Kansas Jayhawks arena (NCAA/team branding). AI shots fall back to proc until CF secrets are set."
+  "notes": "Re-verified 13 Dec 2026: $29 vs $61 means from Prelec & Simester course slide (MIT OCW 15.821); 'more than twice' and fifty-cents interpretation from MIT Spectrum 1999; citation from Koszegi et al. reference list. Backlog's Red Sox and 'up to 100%' wording NOT used (not verified this run). Commons pins inspected: Great Dome MIT IMG 8390 (PD), MIT Great Dome (CC BY 2.0), Paying with a Credit Card 28886645201 (CC BY 2.0, plain terminal, illustrative), Twenty dollar bills.JPG (PD, illustrative). Rejected: Bunch of credit cards and Generic Payment Credit Card (Visa/MasterCard/bank logos), Cash money! 140606 (seized foreign currency, misleading), Kansas Jayhawks arena (NCAA/team branding). AI shots fall back to proc until CF secrets are set.",
+  "produced_at": "2026-12-13T10:50:54+00:00"
 }
