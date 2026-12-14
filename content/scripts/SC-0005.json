@@ -1,0 +1,317 @@
+{
+  "id": "SC-0005",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "gardner-museum-heist-1990-empty-frames",
+  "title": "13 masterpieces stolen in 81 minutes. The frames still hang",
+  "hook": "Thirteen masterpieces vanished in one night. Why do their frames still hang?",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "emphasis": [
+    "Thirteen",
+    "vanished",
+    "frames",
+    "1990",
+    "police",
+    "handcuffed",
+    "eighty-one",
+    "Vermeer",
+    "Rembrandt",
+    "seascape",
+    "billion",
+    "recovered",
+    "ten",
+    "million",
+    "empty"
+  ],
+  "scenes": [
+    {
+      "narration": "Thirteen masterpieces vanished in one night. Why do their frames still hang?",
+      "headline": "*13* GONE",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "an ornate empty gilded picture frame hanging on a dark damask wall in a dim old museum gallery, no painting inside, moody light, cinematic",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "punch",
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.6
+        }
+      ]
+    },
+    {
+      "narration": "Boston, March 18th, 1990. In the early hours, two men in police uniforms rang the museum's intercom, and a guard let them in.",
+      "source_label": "Isabella Stewart Gardner Museum",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a 1990 Boston street at night after rain, wet cobblestones, old streetlamps, brick palazzo-style building, no people, no signs, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "ai",
+          "prompt": "two dark silhouettes in police caps standing at a heavy wooden side door at night, faces in shadow, no badges or text, film noir",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "pan_right"
+        },
+        {
+          "src": "ai",
+          "prompt": "an old intercom buzzer beside a wooden door, close-up, night, warm lamp light, no text",
+          "proc": {
+            "kind": "micro"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "They handcuffed the guards in the basement. Then they spent eighty-one minutes inside the galleries.",
+      "stat": {
+        "value": 81,
+        "suffix": " min",
+        "label": "inside the museum",
+        "at_word": "minutes"
+      },
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a dim stone basement corridor lit by a single bare bulb, pipes on the ceiling, empty, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "ai",
+          "prompt": "a dark ornate museum gallery at night lit only by a flashlight beam, paintings in heavy gold frames, no people",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "pan_right",
+          "transition": "zoom"
+        }
+      ]
+    },
+    {
+      "narration": "They took thirteen works, including Vermeer's The Concert and Rembrandt's only known seascape, cut from its frame.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Vermeer The Concert.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee (cropped, a group of the men fighting to save a boat).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.55,
+          "focusY": 0.65
+        }
+      ]
+    },
+    {
+      "narration": "The art is valued at more than half a billion dollars. Not one piece has been recovered.",
+      "source_label": "FBI",
+      "stat": {
+        "value": 500,
+        "prefix": "$",
+        "suffix": "M+",
+        "label": "estimated value",
+        "at_word": "billion"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Édouard Manet, Chez Tortoni.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.35
+        },
+        {
+          "src": "commons",
+          "file": "File:Vermeer The Concert.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.75,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee (cropped, a group of the men fighting to save a boat).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.7
+        }
+      ]
+    },
+    {
+      "narration": "The museum still offers ten million dollars for their safe return.",
+      "stat": {
+        "value": 10,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "reward",
+        "at_word": "million"
+      },
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a single sealed manila envelope on a dark wooden desk under a green banker's lamp, no writing, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.8
+        }
+      ]
+    },
+    {
+      "narration": "Isabella Stewart Gardner's will said nothing in her museum should ever change. So the empty frames still hang.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a portrait-sized empty antique gold frame on a red silk wall in a quiet historic gallery, soft daylight, no painting inside",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "ai",
+          "prompt": "an ornate empty gilded picture frame hanging on a dark damask wall in a dim old museum gallery, no painting inside, moody light, cinematic",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Early on 18 Mar 1990 two men in police uniforms rang the museum intercom, were let in, restrained the guards, and departed at 2:45 a.m.; 13 works stolen incl. Vermeer's The Concert, Rembrandt's Christ in the Storm on the Sea of Galilee and Manet's Chez Tortoni; $10 million reward; active investigation",
+      "citation": "Isabella Stewart Gardner Museum, 'Theft'",
+      "url": "https://www.gardnermuseum.org/node/126"
+    },
+    {
+      "claim": "13 works stolen 18 Mar 1990, valued at more than $500 million; FBI still seeking information to recover them; museum offers up to $10 million",
+      "citation": "FBI, 'Stolen Museum Artwork' (Seeking Information)",
+      "url": "https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork"
+    },
+    {
+      "claim": "Thieves dressed as police handcuffed the guards in the basement; The Concert and Christ in the Storm were cut from their frames; none recovered; empty frames still hang because Gardner's will stipulated nothing in the building would be changed after her death",
+      "citation": "PBS NewsHour / AP, 'What to know about the world's largest art heist from a Boston museum' (26 Apr 2026)",
+      "url": "https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+    },
+    {
+      "claim": "Christ in the Storm on the Sea of Galilee is Rembrandt's only known seascape; empty frame remains on display",
+      "citation": "NPR, 'Hot Tip On Old Heist Could Be Worth $10 Million, Gardner Museum Says' (24 May 2017)",
+      "url": "https://www.npr.org/sections/thetwo-way/2017/05/24/529848502/hot-tip-on-old-heist-could-be-worth-10-million-gardner-museum-says"
+    },
+    {
+      "claim": "The thieves were inside for 81 minutes; still unsolved",
+      "citation": "AP via CP24, 'The largest art heist in history happened in 81 minutes' (27 Nov 2026)",
+      "url": "https://www.cp24.com/news/world/2026/11/27/the-largest-art-heist-in-history-happened-in-81-minutes-the-case-is-still-unsolved/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "13 masterpieces stolen in 81 minutes. The frames still hang #shorts",
+      "description": "Early on March 18, 1990, two men in police uniforms talked their way into Boston's Isabella Stewart Gardner Museum, handcuffed the guards and spent 81 minutes inside. They took 13 works, including Vermeer's The Concert and Rembrandt's only known seascape. The art is valued at more than $500 million and none of it has been recovered. The museum offers a $10 million reward, and under Isabella Stewart Gardner's will the empty frames still hang.\n\nSources:\n- Isabella Stewart Gardner Museum, 'Theft': https://www.gardnermuseum.org/node/126\n- FBI, 'Stolen Museum Artwork' (Seeking Information): https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork\n- PBS NewsHour / AP, 'What to know about the world's largest art heist from a Boston museum' (26 Apr 2026): https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum\n- NPR, 'Hot Tip On Old Heist Could Be Worth $10 Million, Gardner Museum Says' (24 May 2017): https://www.npr.org/sections/thetwo-way/2017/05/24/529848502/hot-tip-on-old-heist-could-be-worth-10-million-gardner-museum-says\n- AP via CP24, 'The largest art heist in history happened in 81 minutes' (27 Nov 2026): https://www.cp24.com/news/world/2026/11/27/the-largest-art-heist-in-history-happened-in-81-minutes-the-case-is-still-unsolved/\n\nImages: paintings by Rembrandt, Vermeer and Manet (public domain) via Wikimedia Commons. AI images are illustrative.",
+      "tags": [
+        "gardner museum heist",
+        "art heist",
+        "unsolved mystery",
+        "true crime",
+        "rembrandt",
+        "vermeer",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Two fake cops. 81 minutes. 13 artworks, including Rembrandt's only known seascape. Never recovered, and the empty frames still hang. Sources: Gardner Museum, FBI, AP #artheist #unsolvedmysteries #truecrime #history #mystery"
+    },
+    "instagram": {
+      "caption": "Thirteen masterpieces vanished in one night. Their frames still hang.\n\nOn March 18, 1990, two men dressed as police got into Boston's Isabella Stewart Gardner Museum and left with 13 works, including Vermeer's The Concert and Rembrandt's only known seascape. Valued at more than $500 million. None recovered. $10 million reward still offered.\n\nSources: Isabella Stewart Gardner Museum; FBI; AP/PBS; NPR. Paintings: public domain via Wikimedia Commons.\n\n#artheist #unsolvedmysteries #truecrime #arthistory #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1990, two men dressed as police spent 81 minutes inside Boston's Gardner Museum and left with 13 works, including a Vermeer and Rembrandt's only known seascape. None has been recovered, and the empty frames still hang. Sources: Isabella Stewart Gardner Museum, FBI, AP."
+    }
+  },
+  "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+  "notes": "Facts re-verified 14 Dec 2026 against gardnermuseum.org theft page, FBI seeking-info page, PBS/AP (Apr 2026), NPR (2017), AP via CP24 (Nov 2026). Backlog note '1:24-2:45 a.m.' only partly verified (museum gives 2:45 departure; AP gives 81 minutes, arrival 'just before 1:30'), so no clock times on screen. Value: used FBI's 'more than $500 million'; dropped 'nearly a billion' (single ex-FBI quote). Commons pins inspected, all PD/CC0 paintings that were actually stolen: Rembrandt Christ in the Storm (full + CC0 vertical crop), Vermeer The Concert.jpg, Edouard Manet Chez Tortoni.jpg. Rejected: museum building/courtyard photos (CC BY-SA), photos of the empty frames (museum copyright). No real people's faces in AI prompts; AI shots fall back to proc until CF secrets are set. Only proc shot is the endcard."
+}
