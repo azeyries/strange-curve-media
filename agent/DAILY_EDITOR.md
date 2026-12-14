@@ -51,3 +51,10 @@ At most 2 procedural (`proc`) shots per video; the owner rejected graphics-heavy
 
 ## Learned
 - (weekly analyst appends here)
+- 2026-W51: renders SC-0002/0004/0007 showed 7-13 shots falling back to procedural graphics (QC warning
+  `visuals.fallbacks`); every `ai` shot in SC-0002 failed, so the AI image source is not working in Actions.
+  Until a review issue shows <= 2 fallbacks on a video that used `ai` shots: plan at most 2 `ai` shots per
+  video, and give each one a `"fallback"` that is a pinned real image (Commons `file` / NASA `nasa_id`), not `proc`.
+- 2026-W51: pin every Commons/NASA shot with `file` / `nasa_id` after curation. Bare `q` searches can hit
+  Wikimedia rate limits or licence filtering at render time and silently become graphics.
+- 2026-W51: no performance data yet. Do not infer pillar or hook preferences until videos are published.
