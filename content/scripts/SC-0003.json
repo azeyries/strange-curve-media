@@ -1,0 +1,336 @@
+{
+  "id": "SC-0003",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "endowment-effect-mugs-kahneman-knetsch-thaler-1990",
+  "title": "Owning a mug made people value it more than double",
+  "hook": "Hand someone a mug, and their price for it doubles. Why?",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "emphasis": [
+    "mug",
+    "doubles",
+    "1990",
+    "random",
+    "sell",
+    "pay",
+    "cash",
+    "seven",
+    "twelve",
+    "two",
+    "eighty-seven",
+    "endowment",
+    "debated",
+    "no",
+    "gap"
+  ],
+  "scenes": [
+    {
+      "narration": "Hand someone a mug, and their price for it doubles. Why?",
+      "headline": "SAME MUG. *DOUBLE* THE PRICE",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Black-and-white-coffee-cup-mug (23698833853) (cropped).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 1990, economists Daniel Kahneman, Jack Knetsch and Richard Thaler ran a simple experiment with coffee mugs.",
+      "source_label": "Kahneman, Knetsch & Thaler, J. Political Economy (1990)",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a plain white ceramic coffee mug on a wooden desk in an old university classroom, chalkboard softly out of focus behind, no text, no logos, no people, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Coffee Cup on Modern Table.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.6,
+          "focusY": 0.5,
+          "illustrative": true,
+          "transition": "zoom"
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee Cup on Modern Table.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.65,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "At random, some students were given a mug. They were asked the lowest price they would sell it for.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Black-and-white-coffee-cup-mug (23698833853) (cropped).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Others got no mug and named what they would pay. A third group simply chose: the mug, or cash.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Person Holding Mug on Table (29214761648).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Person Holding Mug on Table (29214761648).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.72,
+          "focusY": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Same mug. Owners wanted a median of seven dollars twelve. Buyers offered two eighty-seven. Choosers, three twelve.",
+      "source_label": "Kahneman, Knetsch & Thaler (1990), Experiment 6",
+      "stat": {
+        "value": 7.12,
+        "decimals": 2,
+        "prefix": "$",
+        "label": "median owner price (buyers: $2.87)",
+        "at_word": "seven"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "OWNERS",
+              "value": 7.12,
+              "display": "$7.12",
+              "highlight": true
+            },
+            {
+              "label": "CHOOSERS",
+              "value": 3.12,
+              "display": "$3.12"
+            },
+            {
+              "label": "BUYERS",
+              "value": 2.87,
+              "display": "$2.87"
+            }
+          ],
+          "note": "median valuation, same mug"
+        }
+      ]
+    },
+    {
+      "narration": "Owning it seemed to more than double its value. Economists call this the endowment effect.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Black-and-white-coffee-cup-mug (23698833853) (cropped).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.6,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a single white coffee mug on a pedestal under a dramatic museum spotlight, dark background, no text, no logos",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Used coffee mug (4356081928).jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But it is debated. In 2005, Plott and Zeiler changed the procedure and found no gap at all. So is it in us, or in the experiment?",
+      "source_label": "Plott & Zeiler, American Economic Review (2005)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coffee Cup on Modern Table.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.45,
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Mug experiments; Experiment 6 (Simon Fraser, N=77): median valuations sellers $7.12, choosers $3.12, buyers $2.87; mugs assigned at random",
+      "citation": "Kahneman D, Knetsch JL, Thaler RH. Experimental Tests of the Endowment Effect and the Coase Theorem. Journal of Political Economy 98(6):1325-1348 (1990)",
+      "url": "https://doi.org/10.1086/261737"
+    },
+    {
+      "claim": "Summary: sellers demanded about $7, buyers willing to pay about $3; Plott & Zeiler critique",
+      "citation": "Wikipedia, Endowment effect",
+      "url": "https://en.wikipedia.org/wiki/Endowment_effect"
+    },
+    {
+      "claim": "With modified elicitation procedures and training, no gap between willingness to accept and willingness to pay for mugs",
+      "citation": "Plott CR, Zeiler K. The Willingness to Pay-Willingness to Accept Gap, the 'Endowment Effect,' Subject Misconceptions, and Experimental Procedures for Eliciting Valuations. American Economic Review 95(3):530-545 (2005)",
+      "url": "https://doi.org/10.1257/0002828054201387"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Owning a mug made people value it double #shorts",
+      "description": "In a 1990 experiment, students given a coffee mug at random wanted a median $7.12 to sell it. Students without one would pay a median $2.87. People choosing between the mug and cash valued it at $3.12. Economists call it the endowment effect, but a 2005 study by Plott and Zeiler, using different procedures, found no gap. Research, not financial advice.\n\nSources:\n- Kahneman, Knetsch & Thaler (1990), Journal of Political Economy 98(6): https://doi.org/10.1086/261737\n- Plott & Zeiler (2005), American Economic Review 95(3): https://doi.org/10.1257/0002828054201387\n\nImages via Wikimedia Commons: Used coffee mug by Niki Odolphie (CC BY 2.0); Black-and-white coffee cup mug, Coffee steaming in a mug, Person Holding Mug on Table, Coffee Cup on Modern Table (CC0); Twenty dollar bills by Merzperson (public domain). AI images are illustrative.",
+      "tags": [
+        "psychology",
+        "money psychology",
+        "endowment effect",
+        "behavioral economics",
+        "loss aversion",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Same mug. Owners wanted $7.12 to sell it. Buyers offered $2.87. The endowment effect, from a 1990 experiment by Kahneman, Knetsch & Thaler, and still debated (Plott & Zeiler 2005). Research, not financial advice. #moneypsychology #psychology #behavioraleconomics #endowmenteffect #money"
+    },
+    "instagram": {
+      "caption": "Same mug. The only difference: who was handed it first.\n\nOwners wanted a median $7.12 to sell. Buyers offered $2.87. Choosers valued it at $3.12.\n\nSources: Kahneman, Knetsch & Thaler (1990), Journal of Political Economy; Plott & Zeiler (2005), American Economic Review, found no gap with different procedures. Research, not financial advice. Imagery: Wikimedia Commons (credits in YouTube description).\n\n#moneypsychology #psychology #behavioraleconomics #endowmenteffect #strangecurve"
+    },
+    "facebook": {
+      "caption": "In a 1990 experiment, students handed a mug at random wanted a median $7.12 to sell it, while students without one would pay $2.87. It's called the endowment effect, though a 2005 study using different procedures found no gap. Sources: Kahneman, Knetsch & Thaler (1990), JPE; Plott & Zeiler (2005), AER. Research, not financial advice."
+    }
+  },
+  "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+  "notes": "Verified 15 Dec 2026 against the JPE 1990 paper text (cs.nyu.edu copy): Experiment 6, Simon Fraser, N=77, medians sellers $7.12 / choosers $3.12 / buyers $2.87; Wikipedia summary 'about $7 vs about $3'. Backlog figures ($5.25 ask vs $2.25-2.75 bid) NOT used: the matching experiment's table was illegible in the copy read; Exp 5 shows $5.75/$2.25 instead, so backlog numbers look slightly off. Plott & Zeiler 2005 AER abstract (Caltech authors library) checked: 'we observe no gap between WTA and WTP' with modified procedures; included as balance. Commons pins viewed and accepted: Used coffee mug 4356081928 (CC BY 2.0, plain white mug), Black-and-white coffee cup mug cropped (CC0, hand + mug, no face), Coffee steaming in a mug (CC0), Person Holding Mug on Table 29214761648 (CC0, two pairs of hands, no faces), Coffee Cup on Modern Table (CC0), Twenty dollar bills (PD). Rejected: 'wow' price tag and Rollier's price sticker (burnt-in prices/text), branded mugs (IBM, Starbucks, band logos), Kahneman portraits (CC BY-SA, not allowed). 2 ai shots, each with a pinned Commons fallback; proc shots: bars (paper's medians) + endcard."
+}
