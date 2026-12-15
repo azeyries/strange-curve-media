@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "platforms": {
+    "youtube": {},
+    "instagram": {},
+    "facebook": {},
+    "tiktok": {
+      "skipped": "missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN"
+    }
+  },
+  "post_index": []
+}
