@@ -1,0 +1,355 @@
+{
+  "id": "SC-0009",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "mpemba-effect-hot-water-freezes-faster-burridge-linden-2016",
+  "title": "Does hot water really freeze faster than cold?",
+  "hook": "Can hot water freeze faster than cold? A schoolboy said yes.",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "emphasis": [
+    "hot",
+    "freeze",
+    "schoolboy",
+    "1963",
+    "Tanzania",
+    "ice",
+    "first",
+    "dismissed",
+    "1969",
+    "Aristotle",
+    "2016",
+    "no",
+    "one",
+    "centimetre",
+    "argue",
+    "win"
+  ],
+  "scenes": [
+    {
+      "narration": "Can hot water freeze faster than cold? A schoolboy said yes.",
+      "headline": "HOT WATER *FREEZES* FIRST?",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.55,
+          "focusY": 0.45,
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Thrice (16875162129).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.55,
+          "illustrative": true,
+          "transition": "zoom"
+        }
+      ]
+    },
+    {
+      "narration": "In 1963, at a school in Tanzania, a teenager named Erasto Mpemba was making ice cream.",
+      "source_label": "Mpemba & Osborne, Physics Education (1969)",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a 1960s school kitchen in rural East Africa, a metal bowl of milk and sugar mixture steaming on a wooden table, soft window light, no people, no text, no logos, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Ice Cream for Breakfast Day.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Ice Cream for Breakfast Day.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Short on time, he put his hot mix straight into the freezer. It froze first. His teacher dismissed it.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Bottles of water and a tray of ice cubes inside a fridge freezer.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fridge stalagmite-Ice spike.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Thrice (16875162129).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But Mpemba kept asking. In 1969, he and physicist Denis Osborne published the puzzle. Aristotle, Bacon and Descartes had described similar claims centuries before.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Aristotle Altemps Inv8575.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.3
+        },
+        {
+          "src": "commons",
+          "file": "File:Francis Bacon, Viscount St Alban from NPG (2).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.25
+        },
+        {
+          "src": "commons",
+          "file": "File:Frans Hals - Portret van René Descartes.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.35
+        }
+      ]
+    },
+    {
+      "narration": "Then, in 2016, Henry Burridge and Paul Linden ran careful cooling tests and reviewed the published evidence.",
+      "source_label": "Burridge & Linden, Scientific Reports (2016)",
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "timeline",
+          "events": [
+            {
+              "label": "1963",
+              "sub": "ice cream"
+            },
+            {
+              "label": "1969",
+              "sub": "paper"
+            },
+            {
+              "label": "2016",
+              "sub": "retested"
+            }
+          ]
+        },
+        {
+          "src": "ai",
+          "prompt": "two identical glass beakers of water inside a laboratory freezer, thin thermometer probes in each, frost on the walls, cold blue light, no text, no logos, no people, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Bottles of water and a tray of ice cubes inside a fridge freezer.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Their verdict: no evidence of a meaningful Mpemba effect. A thermometer placed just one centimetre off could fake it.",
+      "stat": {
+        "value": 1,
+        "decimals": 0,
+        "suffix": " cm",
+        "label": "of thermometer error could fake the effect",
+        "at_word": "one"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Thrice (16875162129).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:On Ice (31516434600).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fridge stalagmite-Ice spike.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Physicists still argue about water, though similar effects show up in other materials. So, did the hot ice cream really win?",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:On Ice (31516434600).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Ice Cream for Breakfast Day.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Follow Strange Curve for more.",
+      "endcard": true,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "curve",
+          "transition": "white"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Mpemba, a Tanzanian schoolboy, put his boiling ice-cream mixture straight into the freezer and it froze first; observation published with Denis Osborne",
+      "citation": "Mpemba EB, Osborne DG. Cool? Physics Education 4(3):172-175 (1969)",
+      "url": "https://doi.org/10.1088/0031-9120/4/3/312"
+    },
+    {
+      "claim": "1963 at Magamba Secondary School; Osborne (University of Dar es Salaam) invited by the school; teacher dismissed it ('Mpemba's physics')",
+      "citation": "Wikipedia, Erasto B. Mpemba; NOVA (PBS), The ice cream that changed physics (2022)",
+      "url": "https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster"
+    },
+    {
+      "claim": "Aristotle, Bacon and Descartes described similar claims; controlled experiments and literature review find no evidence of meaningful Mpemba effect; ~1 cm thermocouple height error can produce an apparent effect",
+      "citation": "Burridge HC, Linden PF. Questioning the Mpemba effect: hot water does not cool more quickly than cold. Scientific Reports 6:37665 (2016)",
+      "url": "https://doi.org/10.1038/srep37665"
+    },
+    {
+      "claim": "Controversy continues over water; Mpemba-like effects reported in other systems (polymers, clathrate hydrates, glass beads in optical-tweezer experiments, Nature 2020)",
+      "citation": "Quanta Magazine, Does Hot Water Freeze Faster Than Cold? Physicists Keep Asking (29 Jun 2022)",
+      "url": "https://www.quantamagazine.org/does-hot-water-freeze-faster-than-cold-physicists-keep-asking-20220629/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Does hot water really freeze faster than cold? #shorts",
+      "description": "In 1963 Tanzanian student Erasto Mpemba saw his hot ice-cream mix freeze before cooler ones. He and physicist Denis Osborne published the puzzle in 1969, and the idea goes back to Aristotle. But in 2016 Burridge and Linden ran controlled tests, reviewed the evidence and found no meaningful Mpemba effect: a thermometer placed about 1 cm off could fake one. Physicists still debate water, while similar effects appear in other materials.\n\nSources:\n- Mpemba & Osborne (1969), Physics Education 4(3): https://doi.org/10.1088/0031-9120/4/3/312\n- Burridge & Linden (2016), Scientific Reports 6:37665: https://doi.org/10.1038/srep37665\n- NOVA (PBS, 2022): https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster\n- Quanta Magazine (2022): https://www.quantamagazine.org/does-hot-water-freeze-faster-than-cold-physicists-keep-asking-20220629/\n\nImages via Wikimedia Commons: Coffee steaming in a mug, Bottles of water and a tray of ice cubes inside a fridge freezer (CC0, Philsacor); On Ice and Thrice by Michael Pardo (CC0); Fridge stalagmite (public domain); Ice Cream for Breakfast Day by Anita Ritenour (CC BY 2.0); Aristotle, Altemps (public domain); Francis Bacon after John Vanderbank (public domain); Descartes after Frans Hals (public domain). AI images are illustrative.",
+      "tags": [
+        "science",
+        "physics",
+        "mpemba effect",
+        "hot water freezes faster",
+        "myth busting",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "A schoolboy said hot water freezes faster than cold. Aristotle thought so too. A 2016 study (Burridge & Linden, Scientific Reports) found no meaningful evidence, but physicists still argue. #science #physics #mpembaeffect #mythbusting #didyouknow"
+    },
+    "instagram": {
+      "caption": "Does hot water freeze faster than cold?\n\nIn 1963 Erasto Mpemba's hot ice-cream mix froze first. He published it with Denis Osborne in 1969. In 2016, controlled tests by Burridge & Linden found no meaningful effect: a thermometer 1 cm off could fake it. The debate continues.\n\nSources: Mpemba & Osborne (1969), Physics Education; Burridge & Linden (2016), Scientific Reports; Quanta Magazine (2022). Imagery: Wikimedia Commons (credits in YouTube description).\n\n#science #physics #mpembaeffect #mythbusting #strangecurve"
+    },
+    "facebook": {
+      "caption": "A Tanzanian schoolboy noticed his hot ice-cream mix froze before cooler ones, and the 'Mpemba effect' was born. But a 2016 study in Scientific Reports found no meaningful evidence for it in water, and showed a thermometer placed 1 cm off could fake it. Physicists still debate it. Sources: Mpemba & Osborne (1969), Physics Education; Burridge & Linden (2016), Scientific Reports."
+    }
+  },
+  "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+  "notes": "Verified 16 Dec 2026: Burridge & Linden 2016 Sci Rep 6:37665 (PMC5121640) abstract: 'no evidence to support meaningful observations of the Mpemba effect'; ~1 cm thermocouple height error can create apparent effect; paper quotes Aristotle, Bacon, Descartes; cites Mpemba & Osborne, Phys Educ 4(3):172 (1969) and the boiling ice-cream mixture account. 1963 / Magamba Secondary School / Osborne from Univ. of Dar es Salaam: Wikipedia (Erasto B. Mpemba) and NOVA 2022 (teacher's 'Mpemba's physics' remark; not quoted on screen). Ongoing debate + other systems: Quanta 29 Jun 2022. Not used: Mpemba's death date (sources conflict), RSC 2012 competition entry counts (unverified). Commons pins viewed and accepted: Aristotle Altemps (PD bust), Bacon NPG (PD), Descartes after Hals (PD), freezer bottles+ice tray (CC0), fridge ice spike (PD, dark ice tray), Ice Cream for Breakfast Day (CC BY 2.0, bowl only), On Ice + Thrice (CC0, ice), Coffee steaming in a mug (CC0, reused from SC-0003). Rejected: hot coffee cup PNG (faint watermark), 'Thermometer' wall sign (burnt-in text), maximum thermometer close-up (too small), Ice cubes openphoto & Thermometer.jpg (CC BY-SA), matcha ice cream (off-story). 2 ai shots, each with pinned Commons fallback; proc: timeline + endcard."
+}
