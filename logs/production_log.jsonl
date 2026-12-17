@@ -8,3 +8,4 @@
 {"id": "SC-0005", "title": "13 masterpieces stolen in 81 minutes. The frames still hang", "pillar": "mysteries", "produced_at": "2026-12-14T11:23:28+00:00", "duration": 42.679, "seconds_to_produce": 235.7, "qc_passed": true, "fails": 0, "warnings": 1}
 {"id": "SC-0003", "title": "Owning a mug made people value it more than double", "pillar": "money", "produced_at": "2026-12-15T11:06:24+00:00", "duration": 46.415, "seconds_to_produce": 325.0, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0009", "title": "Does hot water really freeze faster than cold?", "pillar": "science", "produced_at": "2026-12-16T10:15:41+00:00", "duration": 52.783, "seconds_to_produce": 294.2, "qc_passed": true, "fails": 0, "warnings": 0}
+{"id": "SC-0006", "title": "The Beale ciphers: one solved, two unbroken since 1885", "pillar": "mysteries", "produced_at": "2026-12-17T10:11:49+00:00", "duration": 58.307, "seconds_to_produce": 400.3, "qc_passed": true, "fails": 0, "warnings": 0}
