@@ -1,0 +1,333 @@
+{
+ "id": "SC-0001",
+ "status": "approved",
+ "pillar": "money",
+ "topic_key": "denomination-effect-quarters-vs-dollar-raghubir-srivastava-2009",
+ "title": "People spent quarters faster than a dollar bill",
+ "hook": "Four quarters, or one dollar bill. Which would you spend first?",
+ "voice": {
+  "id": "af_heart",
+  "speed": 1.05
+ },
+ "emphasis": [
+  "quarters",
+  "bill",
+  "2009",
+  "candy",
+  "sixty-three",
+  "twenty-six",
+  "five-dollar",
+  "singles",
+  "China",
+  "denomination",
+  "harder",
+  "self-control",
+  "brake"
+ ],
+ "scenes": [
+  {
+   "narration": "Four quarters, or one dollar bill. Which would you spend first?",
+   "headline": "SAME MONEY. *DIFFERENT* SPENDING",
+   "headline_hold": 2.4,
+   "shots": [
+    {
+     "src": "commons",
+     "file": "File:Gfp-quarters.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "punch",
+     "focusX": 0.5,
+     "focusY": 0.5,
+     "shake": true
+    },
+    {
+     "src": "commons",
+     "file": "File:United States one dollar bill, obverse.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_in",
+     "focusX": 0.5,
+     "focusY": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "In 2009, marketing professors Priya Raghubir and Joydeep Srivastava put that question to the test.",
+   "source_label": "Raghubir & Srivastava, J. Consumer Research (2009)",
+   "shots": [
+    {
+     "src": "ai",
+     "prompt": "a hand holding four silver coins above a wooden table in soft window light, shallow depth of field, no text, no logos, no face, cinematic",
+     "fallback": {
+      "src": "commons",
+      "file": "File:Gfp-quarters.jpg"
+     },
+     "proc": {
+      "kind": "field"
+     },
+     "move": "zoom_in",
+     "illustrative": true
+    },
+    {
+     "src": "commons",
+     "file": "File:United States one dollar bill, obverse.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "pan_right",
+     "focusX": 0.45,
+     "focusY": 0.5,
+     "transition": "zoom"
+    }
+   ]
+  },
+  {
+   "narration": "Students were thanked with one dollar, either as four quarters or as one bill, and could spend it on candy.",
+   "shots": [
+    {
+     "src": "commons",
+     "file": "File:Gfp-quarters.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_in",
+     "focusX": 0.4,
+     "focusY": 0.45
+    },
+    {
+     "src": "commons",
+     "file": "File:United States one dollar bill, obverse.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "pan_left",
+     "focusX": 0.55,
+     "focusY": 0.5
+    },
+    {
+     "src": "commons",
+     "file": "File:Coin-Operated Candy Vending Machine.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_in",
+     "focusX": 0.45,
+     "focusY": 0.55
+    }
+   ]
+  },
+  {
+   "narration": "With quarters, sixty-three percent bought candy. With the bill, only twenty-six percent.",
+   "source_label": "Raghubir & Srivastava (2009), Study 1",
+   "stat": {
+    "value": 63,
+    "decimals": 0,
+    "suffix": "%",
+    "label": "bought candy with quarters (bill: 26%)",
+    "at_word": "sixty-three"
+   },
+   "shots": [
+    {
+     "src": "commons",
+     "file": "File:Coin-Operated Candy Vending Machine.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_in",
+     "focusX": 0.5,
+     "focusY": 0.6
+    },
+    {
+     "src": "proc",
+     "kind": "bars",
+     "bars": [
+      {
+       "label": "QUARTERS",
+       "value": 63,
+       "display": "63%",
+       "highlight": true
+      },
+      {
+       "label": "$1 BILL",
+       "value": 26,
+       "display": "26%"
+      }
+     ],
+     "note": "bought candy, same $1"
+    }
+   ]
+  },
+  {
+   "narration": "At a gas station, people handed one five-dollar bill spent less than people handed five singles. A study in China pointed the same way.",
+   "shots": [
+    {
+     "src": "commons",
+     "file": "File:US $5 Series 2006 obverse.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_in",
+     "focusX": 0.5,
+     "focusY": 0.5
+    },
+    {
+     "src": "commons",
+     "file": "File:United States one dollar bill, obverse.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "pan_right",
+     "focusX": 0.5,
+     "focusY": 0.5
+    },
+    {
+     "src": "commons",
+     "file": "File:Twenty dollar bills.JPG",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_in",
+     "focusX": 0.55,
+     "focusY": 0.55
+    }
+   ]
+  },
+  {
+   "narration": "The researchers called it the denomination effect. Large bills seem harder to spend.",
+   "shots": [
+    {
+     "src": "commons",
+     "file": "File:Twenty dollar bills.JPG",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_out",
+     "focusX": 0.5,
+     "focusY": 0.5
+    },
+    {
+     "src": "commons",
+     "file": "File:US $5 Series 2006 obverse.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "pan_left",
+     "focusX": 0.5,
+     "focusY": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "In another test, people expecting to need self-control chose to be paid in a big bill. Is the bill in your wallet a brake?",
+   "shots": [
+    {
+     "src": "ai",
+     "prompt": "a closed brown leather wallet on a dark wooden table under a single warm spotlight, moody, no text, no logos, no people",
+     "fallback": {
+      "src": "commons",
+      "file": "File:Twenty dollar bills.JPG"
+     },
+     "proc": {
+      "kind": "field"
+     },
+     "move": "zoom_in",
+     "illustrative": true
+    },
+    {
+     "src": "commons",
+     "file": "File:Gfp-quarters.jpg",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "zoom_out",
+     "focusX": 0.5,
+     "focusY": 0.5
+    },
+    {
+     "src": "commons",
+     "file": "File:Twenty dollar bills.JPG",
+     "proc": {
+      "kind": "frame"
+     },
+     "illustrative": true,
+     "move": "pan_right",
+     "focusX": 0.5,
+     "focusY": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Follow Strange Curve for more.",
+   "endcard": true,
+   "shots": [
+    {
+     "src": "proc",
+     "kind": "curve",
+     "transition": "white"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Denomination effect: people are less likely to spend money held as a large denomination than the same amount in smaller denominations; people choose large denominations to restrain spending when the need for self-control is high",
+   "citation": "Raghubir P, Srivastava J. The Denomination Effect. Journal of Consumer Research 36(4):701-713 (2009)",
+   "url": "https://doi.org/10.1086/599222"
+  },
+  {
+   "claim": "Study 1: 89 students given $1 as four quarters or a $1 bill; 63% with quarters bought candy vs 26% with the bill. Study 2: gas-station customers given five $1 bills spent more than those given one $5 bill. Study 3: housewives in China, one 100-yuan note vs smaller notes",
+   "citation": "Wikipedia, Denomination effect (summarising Raghubir & Srivastava 2009)",
+   "url": "https://en.wikipedia.org/wiki/Denomination_effect"
+  },
+  {
+   "claim": "63% of subjects bought candy with four quarters vs 26% with a $1 bill",
+   "citation": "AOL News, 'Livin' large: Study shows people spend less when carrying big bills' (30 Mar 2009)",
+   "url": "https://www.aol.com/news/2009-03-30-livin-large-study-shows-people-spend-less-when-carrying-big-bi.html"
+  },
+  {
+   "claim": "Gas station: $5 bill vs five $1 bills vs five $1 coins; China housewives behaved the same way (Raghubir interview)",
+   "citation": "NPR, 'Why We Spend Coins Faster Than Bills' (12 May 2009)",
+   "url": "https://www.npr.org/2009/05/12/104063298/why-we-spend-coins-faster-than-bills"
+  }
+ ],
+ "platform_copy": {
+  "youtube": {
+   "title": "People spent quarters faster than a dollar bill #shorts",
+   "description": "Same dollar, different spending. In a 2009 study by Priya Raghubir and Joydeep Srivastava, 63% of students given four quarters spent them on candy, versus 26% of students given a single $1 bill. At a gas station, people given one $5 bill spent less than people given five singles, and a study in China pointed the same way. The authors call it the denomination effect, and found people sometimes choose large bills to help control their spending. Research, not financial advice.\n\nSources:\n- Raghubir & Srivastava (2009), The Denomination Effect, Journal of Consumer Research 36(4): https://doi.org/10.1086/599222\n- NPR (2009), Why We Spend Coins Faster Than Bills: https://www.npr.org/2009/05/12/104063298/why-we-spend-coins-faster-than-bills\n\nImages via Wikimedia Commons: Gfp-quarters (Yinan Chen, goodfreephotos, public domain); US one dollar bill and US $5 Series 2006 obverse (public domain, US government work); Twenty dollar bills by Merzperson (public domain); Coin-Operated Candy Vending Machine by Chive Cream Cheese (CC BY 4.0). AI images are illustrative.",
+   "tags": [
+    "money psychology",
+    "psychology",
+    "denomination effect",
+    "behavioral economics",
+    "spending",
+    "strange curve"
+   ]
+  },
+  "tiktok": {
+   "caption": "Same $1. With four quarters, 63% bought candy. With a single bill, 26%. The denomination effect (Raghubir & Srivastava, Journal of Consumer Research, 2009). Research, not financial advice. #moneypsychology #psychology #behavioraleconomics #spending #money"
+  },
+  "instagram": {
+   "caption": "Same dollar. Different spending.\n\nStudents given four quarters bought candy 63% of the time. Students given one $1 bill: 26%. At a gas station, one $5 bill got spent less than five singles.\n\nSource: Raghubir & Srivastava (2009), The Denomination Effect, Journal of Consumer Research. Research, not financial advice. Imagery: Wikimedia Commons (credits in YouTube description).\n\n#moneypsychology #psychology #behavioraleconomics #denominationeffect #strangecurve"
+  },
+  "facebook": {
+   "caption": "In a 2009 study, 63% of students given a dollar in quarters spent it on candy, versus 26% of those given a single $1 bill. Researchers call it the denomination effect: large bills seem harder to spend. Source: Raghubir & Srivastava (2009), Journal of Consumer Research. Research, not financial advice."
+  }
+ },
+ "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
+ "notes": "Verified 18 Dec 2026. Paper metadata and abstract summary via IDEAS/RePEc (JCR 36(4):701-713, Dec 2009): less spending with one large denomination; large bills chosen as a self-control/precommitment device. Study 1 figures (89 students, 63% quarters vs 26% bill) from Wikipedia summary of the paper and AOL News 2009 report; paper PDF itself not read (paywalled). Gas station and China studies from NPR 2009 interview with Raghubir and Wikipedia; no figures used for them. Coins condition at gas station omitted (coins spent most per NPR, least per Wikipedia: conflicting, so left out). Commons pins viewed and accepted: Gfp-quarters (PD), United States one dollar bill obverse (PD), US $5 Series 2006 obverse (PD), Twenty dollar bills (PD, reused from SC-0003), Coin-Operated Candy Vending Machine (CC BY 4.0, generic, no brand logos). Rejected: Sweets Vending Machine window (brand logos), QuikTrip/Sheetz/Circle K stations (logos), Wallet.jpg (could not download to view). 2 ai shots, each with pinned Commons fallback; proc shots: bars (reported percentages) + endcard. Replaces the hand-built SC-0001 in project files; nothing has been published."
+}
