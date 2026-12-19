@@ -73,6 +73,22 @@ def facebook(rows):
     return out
 
 
+def facebook_photo(rows):
+    """Feed photo posts: reactions, comments, shares (fields that need no extra insights permission)."""
+    (tok,) = need("META_PAGE_TOKEN")
+    out = {}
+    for r in rows:
+        try:
+            _, _, d = http("GET", f"{G}/{r['post_id']}?fields=reactions.summary(total_count).limit(0),"
+                                  f"comments.summary(total_count).limit(0),shares&access_token={tok}")
+            out[r["post_id"]] = {"reactions": d.get("reactions", {}).get("summary", {}).get("total_count", 0),
+                                 "comments": d.get("comments", {}).get("summary", {}).get("total_count", 0),
+                                 "shares": d.get("shares", {}).get("count", 0)}
+        except Exception as e:
+            out[r["post_id"]] = {"error": str(e)[:200]}
+    return out
+
+
 def tiktok(rows):
     from ..publish.tiktok import access_token
     tok = access_token()
@@ -84,7 +100,7 @@ def tiktok(rows):
 def main():
     rows = posts()
     snap = {"date": dt.date.today().isoformat(), "platforms": {}}
-    for name, fn in (("youtube", youtube), ("instagram", instagram), ("facebook", facebook), ("tiktok", tiktok)):
+    for name, fn in (("youtube", youtube), ("instagram", instagram), ("facebook", facebook), ("facebook_photo", facebook_photo), ("tiktok", tiktok)):
         sub = [r for r in rows if r["platform"] == name]
         try:
             snap["platforms"][name] = fn(sub) if (sub or name == "tiktok") else {}

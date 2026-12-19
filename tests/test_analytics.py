@@ -85,3 +85,23 @@ def test_english_filter():
     assert not market.english({"title": "ఒంటరితనమే వ్యసనానికి కారణమా?"})
     assert not market.english({"title": "Daaru nahi peeta", "defaultAudioLanguage": "hi"})
     assert market.english({"title": "Moon facts", "defaultAudioLanguage": "en-US"})
+
+
+def test_fb_photo_picks_real_photo_and_builds_caption(tmp_path):
+    from pipeline.publish import fb_photo
+    s = {"id": "SC-9999", "pillar": "money", "title": "t", "published": {"facebook": "123"},
+         "scenes": [{"narration": "Hook line?", "headline": "SAME *MONEY*", "shots": [{"src": "ai", "prompt": "x"},
+                     {"src": "commons", "file": "File:A.jpg", "illustrative": True}]},
+                    {"narration": "Answer.", "reveal": True, "shots": [{"src": "nasa", "nasa_id": "PIA1"}]}],
+         "sources": [{"citation": "Paper", "url": "https://doi.org/x"}],
+         "platform_copy": {"facebook": {"caption": "text #money #psychology"}}}
+    assert fb_photo.pick_shot(s) == {"src": "nasa", "nasa_id": "PIA1"}
+    cfg = {"editorial": {"money_disclaimer": "Research, not financial advice."}}
+    cap = fb_photo.caption(s, {"license": "CC BY 4.0", "title": "File:A.jpg", "credit": "Ann / Wikimedia Commons", "source_url": "u"}, cfg)
+    assert "Hook line?\nAnswer." in cap and "reel/123" in cap and "Research, not financial advice." in cap
+    assert '"A" by Ann (CC BY 4.0)' in cap and "#money #psychology" in cap
+    from PIL import Image
+    src = tmp_path / "p.jpg"
+    Image.new("RGB", (800, 600), (90, 90, 90)).save(src)
+    out = fb_photo.card(s, str(src), tmp_path / "c.jpg")
+    assert Image.open(out).size == (1080, 1350)
