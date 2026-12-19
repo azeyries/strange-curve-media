@@ -39,7 +39,7 @@ def title_words(t: str) -> list[str]:
 def english(sn: dict) -> bool:
     """Our audience is English-speaking: drop videos tagged with another language or titled in a non-Latin script."""
     lang = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "en").lower()
-    if not lang.startswith("en"):
+    if not lang.startswith("en") or re.search(r"hindi|telugu|tamil|urdu|bangla", sn.get("title", ""), re.I):
         return False
     letters = [c for c in sn.get("title", "") if c.isalpha()]
     latin = sum(1 for c in letters if "LATIN" in unicodedata.name(c, ""))
