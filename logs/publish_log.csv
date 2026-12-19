@@ -7,3 +7,7 @@ SC-0002,"Paying by card, they bid more than double",money,2026-12-19T02:52:10+00
 SC-0002,"Paying by card, they bid more than double",money,2026-12-19T02:52:10+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
 SC-0002,"Paying by card, they bid more than double",money,2026-12-19T02:52:10+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
 SC-0002,"Paying by card, they bid more than double",money,2026-12-19T02:52:10+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T02:52:35+00:00,youtube,,,skipped,"missing secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T02:52:35+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T02:52:35+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T02:52:35+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
