@@ -155,6 +155,7 @@ def main(argv=None):
         print(f"[fb_photo] daily cap of {cap} reached")
         return 0
     pool = [load_json(SCRIPTS / f"{a.id}.json")] if a.id else candidates()
+    failed = 0
     for s in pool:
         shot = pick_shot(s)
         if not shot:
@@ -163,7 +164,8 @@ def main(argv=None):
         try:
             asset = fetch(shot)
         except Exception as e:
-            print(f"[fb_photo] {s['id']}: image fetch failed ({str(e)[:150]}), trying next")
+            print(f"::warning::[fb_photo] {s['id']}: image fetch failed ({str(e)[:150]}), trying next")
+            failed += 1
             continue
         img = card(s, asset["path"], BUILD / "fb_photo" / f"{s['id']}.jpg")
         text = caption(s, asset, cfg)
@@ -183,6 +185,9 @@ def main(argv=None):
             print(f"::error::[fb_photo] {str(e)[:300]}")
             return 1
         return 0
+    if failed:
+        print(f"::error::[fb_photo] nothing posted: {failed} candidate(s) failed to fetch their photo")
+        return 1
     print("[fb_photo] nothing to post (needs an owner-approved script whose Facebook Reel is live)")
     return 0
 
