@@ -1,0 +1,2149 @@
+{
+  "id": "SC-9001",
+  "format": "long",
+  "style": "v2",
+  "status": "draft",
+  "test": true,
+  "pillar": "mysteries",
+  "topic_key": "test-longform-render",
+  "title": "TEST long-form render (do not publish)",
+  "hook": "A boy dug rotting cash out of a riverbank. Whose was it?",
+  "thumbnail_text": "Buried *cash* and other mysteries",
+  "notes": "Render test for 16:9 long-form. DO NOT PUBLISH.",
+  "scenes": [
+    {
+      "narration": "A boy dug rotting cash out of a riverbank. Whose was it?",
+      "headline": "BURIED *CASH*",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.3,
+          "focusY": 0.3,
+          "shake": true
+        },
+        {
+          "src": "ai",
+          "prompt": "an empty sandy riverbank at dusk with driftwood and low mist over wide grey water, cinematic, no people",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ],
+      "chapter": "A boy found the hijacker's cash buried o"
+    },
+    {
+      "narration": "February 1980. Eight-year-old Brian Ingram was digging in the sand at Tena Bar, on the Washington side of the Columbia River.",
+      "source_label": "HistoryLink.org essay 23059",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sunrise at Columbia River in Vancouver, WA.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.6
+        },
+        {
+          "src": "proc",
+          "kind": "map",
+          "lon": -122.76,
+          "lat": 45.75,
+          "zoomFrom": 1.2,
+          "zoomTo": 40,
+          "place": "Columbia River, WA"
+        },
+        {
+          "src": "ai",
+          "prompt": "wet river sand with small pebbles and footprints, overcast light, macro, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "He found three packets of twenty-dollar bills, still bound by rubber bands. Five thousand eight hundred dollars.",
+      "stat": {
+        "value": 5800,
+        "prefix": "$",
+        "label": "found in the sand",
+        "at_word": "thousand"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "transition": "zoom"
+        },
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.15,
+          "focusY": 0.7
+        },
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.85,
+          "focusY": 0.3
+        }
+      ]
+    },
+    {
+      "narration": "The FBI checked the serial numbers. They matched a ransom paid in 1971.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.3,
+          "focusY": 0.7
+        },
+        {
+          "src": "ai",
+          "prompt": "a magnifying glass resting on old banknote paper under a desk lamp, no readable text, film noir lighting",
+          "proc": {
+            "kind": "micro"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "That November, a man calling himself Dan Cooper hijacked a flight from Portland to Seattle. He got two hundred thousand dollars in twenties and four parachutes, then jumped into the night.",
+      "source_label": "FBI case history",
+      "stat": {
+        "value": 200000,
+        "prefix": "$",
+        "label": "ransom in $20 bills",
+        "at_word": "thousand"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:D.B. Cooper Composite Sketch B.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.25,
+          "focusY": 0.45
+        },
+        {
+          "src": "ai",
+          "prompt": "silhouette of a 1970s passenger jet flying above dark rain clouds at night, moonlight, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "He was never identified. Apart from what he left on the plane, this cash is the only trace of him ever recovered.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:D.B. Cooper Composite Sketch B.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.75,
+          "focusY": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:Money stolen by D. B. Cooper.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "focusY": 0.7
+        }
+      ]
+    },
+    {
+      "narration": "How it got to that beach has never been settled. In 2016, the FBI stopped actively investigating.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sunrise at Columbia River in Vancouver, WA.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.75,
+          "focusY": 0.6
+        },
+        {
+          "src": "ai",
+          "prompt": "a lone cardboard evidence box on a shelf in a dim archive room, dust in the light, no labels",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Thirteen masterpieces vanished in one night. Why do their frames still hang?",
+      "headline": "*13* GONE",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "an ornate empty gilded picture frame hanging on a dark damask wall in a dim old museum gallery, no painting inside, moody light, cinematic",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "punch",
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.6
+        }
+      ],
+      "chapter": "13 masterpieces stolen in 81 minutes. Th"
+    },
+    {
+      "narration": "Boston, March 18th, 1990. In the early hours, two men in police uniforms rang the museum's intercom, and a guard let them in.",
+      "source_label": "Isabella Stewart Gardner Museum",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a 1990 Boston street at night after rain, wet cobblestones, old streetlamps, brick palazzo-style building, no people, no signs, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "ai",
+          "prompt": "two dark silhouettes in police caps standing at a heavy wooden side door at night, faces in shadow, no badges or text, film noir",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "pan_right"
+        },
+        {
+          "src": "ai",
+          "prompt": "an old intercom buzzer beside a wooden door, close-up, night, warm lamp light, no text",
+          "proc": {
+            "kind": "micro"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "They handcuffed the guards in the basement. Then they spent eighty-one minutes inside the galleries.",
+      "stat": {
+        "value": 81,
+        "suffix": " min",
+        "label": "inside the museum",
+        "at_word": "minutes"
+      },
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a dim stone basement corridor lit by a single bare bulb, pipes on the ceiling, empty, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "ai",
+          "prompt": "a dark ornate museum gallery at night lit only by a flashlight beam, paintings in heavy gold frames, no people",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "pan_right",
+          "transition": "zoom"
+        }
+      ]
+    },
+    {
+      "narration": "They took thirteen works, including Vermeer's The Concert and Rembrandt's only known seascape, cut from its frame.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Vermeer The Concert.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee (cropped, a group of the men fighting to save a boat).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.55,
+          "focusY": 0.65
+        }
+      ]
+    },
+    {
+      "narration": "The art is valued at more than half a billion dollars. Not one piece has been recovered.",
+      "source_label": "FBI",
+      "stat": {
+        "value": 500,
+        "prefix": "$",
+        "suffix": "M+",
+        "label": "estimated value",
+        "at_word": "billion"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Édouard Manet, Chez Tortoni.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.35
+        },
+        {
+          "src": "commons",
+          "file": "File:Vermeer The Concert.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.75,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee (cropped, a group of the men fighting to save a boat).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.7
+        }
+      ]
+    },
+    {
+      "narration": "The museum still offers ten million dollars for their safe return.",
+      "stat": {
+        "value": 10,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "reward",
+        "at_word": "million"
+      },
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a single sealed manila envelope on a dark wooden desk under a green banker's lamp, no writing, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.8
+        }
+      ]
+    },
+    {
+      "narration": "Isabella Stewart Gardner's will said nothing in her museum should ever change. So the empty frames still hang.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a portrait-sized empty antique gold frame on a red silk wall in a quiet historic gallery, soft daylight, no painting inside",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "ai",
+          "prompt": "an ornate empty gilded picture frame hanging on a dark damask wall in a dim old museum gallery, no painting inside, moody light, cinematic",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "Three secret codes point to buried gold. Why can't anyone crack two?",
+      "headline": "*3* CODES",
+      "headline_hold": 2.2,
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "cipher",
+          "move": "punch",
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gold bullion bars.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ],
+      "chapter": "The Beale ciphers: one solved, two unbro"
+    },
+    {
+      "narration": "In 1885, a pamphlet printed three ciphers, pages of numbers said to come from a man named Thomas Beale.",
+      "source_label": "The Beale Papers, 1885",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a worn 19th-century paper pamphlet lying closed on a dark wooden desk beside an oil lamp, blank cover, no text, no people, moody candlelight, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Engrossed Declaration of Independence, front.jpg"
+          },
+          "proc": {
+            "kind": "paper"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.4,
+          "focusY": 0.35
+        }
+      ]
+    },
+    {
+      "narration": "One was cracked. Each number points to a word in the Declaration of Independence. Take that word's first letter, and a message appears.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.04
+        },
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.25
+        },
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.5
+        }
+      ]
+    },
+    {
+      "narration": "It describes a vault in Bedford County, Virginia, six feet underground, with nearly three thousand pounds of gold and over five thousand of silver.",
+      "stat": {
+        "value": 2921,
+        "suffix": " lb",
+        "label": "of gold, says the cipher",
+        "at_word": "gold"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:The Peaks of Otter and the Town of Liberty.jpeg",
+          "proc": {
+            "kind": "map"
+          },
+          "move": "pan_right",
+          "focusX": 0.35,
+          "focusY": 0.5,
+          "min_side": 480,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gold bullion bars.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gold Ingots on white background.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The other two, said to reveal the exact spot and who shares it, have never been solved.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a dark Appalachian hardwood forest at dusk with a single old iron lantern glowing on the leaf-covered ground, mist between the trees, no people, no text, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:The Peaks of Otter and the Town of Liberty.jpeg",
+            "min_side": 480
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "illustrative": true,
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:The Peaks of Otter and the Town of Liberty.jpeg",
+          "proc": {
+            "kind": "map"
+          },
+          "move": "zoom_out",
+          "focusX": 0.25,
+          "focusY": 0.45,
+          "min_side": 480,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 1980, cryptographer Jim Gillogly ran the first cipher through the same key. Part of it came out in near alphabetical order, very unlikely by chance.",
+      "source_label": "Cryptologia, 1980",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "focusY": 0.3
+        },
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "focusY": 0.6
+        },
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.8,
+          "focusY": 0.85
+        }
+      ]
+    },
+    {
+      "narration": "Investigator Joe Nickell argued the letters use words too new for the 1820s. Lost treasure, or a 140-year-old hoax? No gold has turned up.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Engrossed Declaration of Independence, front.jpg",
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.4
+        },
+        {
+          "src": "commons",
+          "file": "File:The Peaks of Otter and the Town of Liberty.jpeg",
+          "proc": {
+            "kind": "map"
+          },
+          "move": "pan_right",
+          "focusX": 0.6,
+          "focusY": 0.5,
+          "min_side": 480,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gold bullion bars.jpg",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Four quarters, or one dollar bill. Which would you spend first?",
+      "headline": "SAME MONEY. *DIFFERENT* SPENDING",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gfp-quarters.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "punch",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:United States one dollar bill, obverse.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5
+        }
+      ],
+      "chapter": "People spent quarters faster than a doll"
+    },
+    {
+      "narration": "In 2009, marketing professors Priya Raghubir and Joydeep Srivastava put that question to the test.",
+      "source_label": "Raghubir & Srivastava, J. Consumer Research (2009)",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a hand holding four silver coins above a wooden table in soft window light, shallow depth of field, no text, no logos, no face, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Gfp-quarters.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:United States one dollar bill, obverse.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "pan_right",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "transition": "zoom"
+        }
+      ]
+    },
+    {
+      "narration": "Students were thanked with one dollar, either as four quarters or as one bill, and could spend it on candy.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gfp-quarters.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "focusY": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:United States one dollar bill, obverse.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "pan_left",
+          "focusX": 0.55,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Coin-Operated Candy Vending Machine.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "With quarters, sixty-three percent bought candy. With the bill, only twenty-six percent.",
+      "source_label": "Raghubir & Srivastava (2009), Study 1",
+      "stat": {
+        "value": 63,
+        "decimals": 0,
+        "suffix": "%",
+        "label": "bought candy with quarters (bill: 26%)",
+        "at_word": "sixty-three"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coin-Operated Candy Vending Machine.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.6
+        },
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "QUARTERS",
+              "value": 63,
+              "display": "63%",
+              "highlight": true
+            },
+            {
+              "label": "$1 BILL",
+              "value": 26,
+              "display": "26%"
+            }
+          ],
+          "note": "bought candy, same $1"
+        }
+      ]
+    },
+    {
+      "narration": "At a gas station, people handed one five-dollar bill spent less than people handed five singles. A study in China pointed the same way.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:US $5 Series 2006 obverse.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:United States one dollar bill, obverse.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "The researchers called it the denomination effect. Large bills seem harder to spend.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:US $5 Series 2006 obverse.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.5
+        }
+      ]
+    },
+    {
+      "narration": "In another test, people expecting to need self-control chose to be paid in a big bill. Is the bill in your wallet a brake?",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a closed brown leather wallet on a dark wooden table under a single warm spotlight, moody, no text, no logos, no people",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Twenty dollar bills.JPG"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gfp-quarters.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "illustrative": true,
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5
+        }
+      ]
+    },
+    {
+      "narration": "Why would people bid double for the exact same tickets?",
+      "headline": "SAME TICKETS. *DOUBLE* THE BID",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "an empty basketball arena at night, rows of seats under dramatic spotlights, no logos, no text, no people",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Paying with a Credit Card (28886645201).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.4,
+          "illustrative": true
+        }
+      ],
+      "chapter": "Paying by card, they bid more than doubl"
+    },
+    {
+      "narration": "Two MIT professors, Drazen Prelec and Duncan Simester, ran a sealed-bid auction for tickets to a sold-out Boston Celtics game.",
+      "source_label": "Prelec & Simester, Marketing Letters (2001)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Great Dome, MIT - IMG 8390.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.45
+        },
+        {
+          "src": "ai",
+          "prompt": "two paper event tickets on a dark wooden table, shallow depth of field, no readable text, no logos",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "illustrative": true,
+          "transition": "zoom"
+        },
+        {
+          "src": "ai",
+          "prompt": "a sealed white envelope on a desk under a single lamp, cinematic, no text",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The bidders were MIT business students. Half were told the winner would pay in cash, within a day.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:MIT, Great Dome.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The other half were told the winner would pay by credit card. That was the only difference.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Paying with a Credit Card (28886645201).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "focusY": 0.35,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a plain blank credit card with no logos resting on a dark surface, moody side light, macro",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.4,
+          "focusY": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The cash group bid 29 dollars on average. The card group bid 61. More than double.",
+      "source_label": "Prelec & Simester (2001), Study 1",
+      "stat": {
+        "value": 61,
+        "prefix": "$",
+        "label": "average card bid (cash: $29)",
+        "at_word": "61"
+      },
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "CASH",
+              "value": 29,
+              "display": "$29"
+            },
+            {
+              "label": "CARD",
+              "value": 61,
+              "display": "$61",
+              "highlight": true
+            }
+          ],
+          "note": "average bid, Celtics tickets"
+        },
+        {
+          "src": "commons",
+          "file": "File:Paying with a Credit Card (28886645201).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Prelec's explanation: a card softens the pain of paying. In his view, a dollar on a card can feel like only fifty cents.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a hand sliding a blank card into a payment terminal, close up, warm cinematic light, no logos, no face",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a single coin spinning on a dark table, motion blur, dramatic light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It was one small auction, published in 2001. But that gap is hard to forget.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Great Dome, MIT - IMG 8390.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.4
+        },
+        {
+          "src": "ai",
+          "prompt": "an empty arena seat in a dark stadium lit by a single spotlight, cinematic, no logos",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Hand someone a mug, and their price for it doubles. Why?",
+      "headline": "SAME MUG. *DOUBLE* THE PRICE",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Black-and-white-coffee-cup-mug (23698833853) (cropped).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.55,
+          "illustrative": true
+        }
+      ],
+      "chapter": "Owning a mug made people value it more t"
+    },
+    {
+      "narration": "In 1990, economists Daniel Kahneman, Jack Knetsch and Richard Thaler ran a simple experiment with coffee mugs.",
+      "source_label": "Kahneman, Knetsch & Thaler, J. Political Economy (1990)",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a plain white ceramic coffee mug on a wooden desk in an old university classroom, chalkboard softly out of focus behind, no text, no logos, no people, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Coffee Cup on Modern Table.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.6,
+          "focusY": 0.5,
+          "illustrative": true,
+          "transition": "zoom"
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee Cup on Modern Table.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.65,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "At random, some students were given a mug. They were asked the lowest price they would sell it for.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Black-and-white-coffee-cup-mug (23698833853) (cropped).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Others got no mug and named what they would pay. A third group simply chose: the mug, or cash.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Person Holding Mug on Table (29214761648).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Person Holding Mug on Table (29214761648).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.72,
+          "focusY": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Same mug. Owners wanted a median of seven dollars twelve. Buyers offered two eighty-seven. Choosers, three twelve.",
+      "source_label": "Kahneman, Knetsch & Thaler (1990), Experiment 6",
+      "stat": {
+        "value": 7.12,
+        "decimals": 2,
+        "prefix": "$",
+        "label": "median owner price (buyers: $2.87)",
+        "at_word": "seven"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "OWNERS",
+              "value": 7.12,
+              "display": "$7.12",
+              "highlight": true
+            },
+            {
+              "label": "CHOOSERS",
+              "value": 3.12,
+              "display": "$3.12"
+            },
+            {
+              "label": "BUYERS",
+              "value": 2.87,
+              "display": "$2.87"
+            }
+          ],
+          "note": "median valuation, same mug"
+        }
+      ]
+    },
+    {
+      "narration": "Owning it seemed to more than double its value. Economists call this the endowment effect.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Black-and-white-coffee-cup-mug (23698833853) (cropped).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.6,
+          "focusY": 0.55,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a single white coffee mug on a pedestal under a dramatic museum spotlight, dark background, no text, no logos",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Used coffee mug (4356081928).jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But it is debated. In 2005, Plott and Zeiler changed the procedure and found no gap at all. So is it in us, or in the experiment?",
+      "source_label": "Plott & Zeiler, American Economic Review (2005)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coffee Cup on Modern Table.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.45,
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Used coffee mug (4356081928).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Doctors told patients: this pill is fake. It still worked.",
+      "headline": "THE PILL WAS *FAKE*",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a single plain white pill on a dark wooden table, dramatic side light, shallow depth of field",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ],
+      "chapter": "Patients knew the pills were fake. They "
+    },
+    {
+      "narration": "In 2010, a Harvard team gave people with irritable bowel syndrome a bottle labeled placebo pills.",
+      "source_label": "Kaptchuk et al., PLoS ONE (2010)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:HarvardMed1.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.2,
+          "focusY": 0.5,
+          "illustrative": true,
+          "transition": "zoom"
+        },
+        {
+          "src": "ai",
+          "prompt": "a plain unlabeled glass pill bottle with white capsules on a clinic desk, cinematic soft light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Patients were told the truth: inert pills, like sugar pills. They were also told placebos had shown mind-body effects in clinical testing.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "an open hand holding two small white pills, seen from above, no face, warm cinematic light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "sugar cubes and white tablets side by side on a black surface, macro, moody light",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "pan_left",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Eighty patients were split in two. One group took two pills twice a day for three weeks. The other got no treatment.",
+      "stat": {
+        "value": 3,
+        "label": "weeks",
+        "at_word": "three"
+      },
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "dots",
+          "n": 80,
+          "highlight": 37,
+          "cols": 10
+        },
+        {
+          "src": "ai",
+          "prompt": "a quiet empty clinic waiting room with two rows of chairs, early morning light, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "ai",
+          "prompt": "a wall calendar with days crossed off, blurred, soft window light, no readable text",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "At the end, 59 percent of the pill group reported adequate relief, versus 35 percent with no treatment.",
+      "source_label": "Kaptchuk et al., PLoS ONE 5(12): e15591",
+      "stat": {
+        "value": 59,
+        "suffix": "%",
+        "label": "reported adequate relief",
+        "at_word": "59"
+      },
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "PLACEBO",
+              "value": 59,
+              "display": "59%",
+              "highlight": true
+            },
+            {
+              "label": "NO PILLS",
+              "value": 35,
+              "display": "35%"
+            }
+          ],
+          "note": "adequate relief, day 21"
+        },
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.8,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The catch: the trial was small, short, and relied on self-reports. The authors called it a proof of principle.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:HarvardMed1.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.35,
+          "focusY": 0.5
+        },
+        {
+          "src": "ai",
+          "prompt": "an empty hospital corridor at night, soft fluorescent light, long perspective, cinematic",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Still, in this trial, knowing it was fake didn't cancel the effect.",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a single white pill casting a long shadow, dark background, spotlight, cinematic",
+          "proc": {
+            "kind": "micro"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Cebocap.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Can hot water freeze faster than cold? A schoolboy said yes.",
+      "headline": "HOT WATER *FREEZES* FIRST?",
+      "headline_hold": 2.4,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "punch",
+          "focusX": 0.55,
+          "focusY": 0.45,
+          "illustrative": true,
+          "shake": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Thrice (16875162129).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.55,
+          "illustrative": true,
+          "transition": "zoom"
+        }
+      ],
+      "chapter": "Does hot water really freeze faster than"
+    },
+    {
+      "narration": "In 1963, at a school in Tanzania, a teenager named Erasto Mpemba was making ice cream.",
+      "source_label": "Mpemba & Osborne, Physics Education (1969)",
+      "shots": [
+        {
+          "src": "ai",
+          "prompt": "a 1960s school kitchen in rural East Africa, a metal bowl of milk and sugar mixture steaming on a wooden table, soft window light, no people, no text, no logos, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Ice Cream for Breakfast Day.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Ice Cream for Breakfast Day.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Short on time, he put his hot mix straight into the freezer. It froze first. His teacher dismissed it.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Bottles of water and a tray of ice cubes inside a fridge freezer.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fridge stalagmite-Ice spike.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_left",
+          "focusX": 0.5,
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Thrice (16875162129).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But Mpemba kept asking. In 1969, he and physicist Denis Osborne published the puzzle. Aristotle, Bacon and Descartes had described similar claims centuries before.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Aristotle Altemps Inv8575.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.3
+        },
+        {
+          "src": "commons",
+          "file": "File:Francis Bacon, Viscount St Alban from NPG (2).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.25
+        },
+        {
+          "src": "commons",
+          "file": "File:Frans Hals - Portret van René Descartes.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.35
+        }
+      ]
+    },
+    {
+      "narration": "Then, in 2016, Henry Burridge and Paul Linden ran careful cooling tests and reviewed the published evidence.",
+      "source_label": "Burridge & Linden, Scientific Reports (2016)",
+      "shots": [
+        {
+          "src": "proc",
+          "kind": "timeline",
+          "events": [
+            {
+              "label": "1963",
+              "sub": "ice cream"
+            },
+            {
+              "label": "1969",
+              "sub": "paper"
+            },
+            {
+              "label": "2016",
+              "sub": "retested"
+            }
+          ]
+        },
+        {
+          "src": "ai",
+          "prompt": "two identical glass beakers of water inside a laboratory freezer, thin thermometer probes in each, frost on the walls, cold blue light, no text, no logos, no people, cinematic",
+          "fallback": {
+            "src": "commons",
+            "file": "File:Bottles of water and a tray of ice cubes inside a fridge freezer.jpg"
+          },
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Their verdict: no evidence of a meaningful Mpemba effect. A thermometer placed just one centimetre off could fake it.",
+      "stat": {
+        "value": 1,
+        "decimals": 0,
+        "suffix": " cm",
+        "label": "of thermometer error could fake the effect",
+        "at_word": "one"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Thrice (16875162129).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:On Ice (31516434600).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fridge stalagmite-Ice spike.JPG",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "focusY": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Physicists still argue about water, though similar effects show up in other materials. So, did the hot ice cream really win?",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:On Ice (31516434600).jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Coffee steaming in a mug.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "focusY": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Ice Cream for Breakfast Day.jpg",
+          "proc": {
+            "kind": "frame"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "focusY": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It won't hear you until tomorrow.",
+      "headline": "1 FULL *LIGHT-DAY* AWAY",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26353",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "illustrative": true
+        }
+      ],
+      "chapter": "Voyager 1 won't hear you until tomorrow"
+    },
+    {
+      "narration": "This November, Voyager 1 became the first spacecraft one full light-day from Earth. That's sixteen billion miles.",
+      "source_label": "NASA, Nov 2026",
+      "stat": {
+        "value": 16.1,
+        "decimals": 1,
+        "suffix": " billion mi",
+        "label": "from Earth",
+        "at_word": "billion"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17049",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23645",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Earth seen by Voyager 1, 1990"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA04495",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Sunlight reaches Neptune in four hours. It needs twenty more to catch Voyager.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00046",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA02215",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "But four days before the record, Voyager went quiet.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23681",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "No data. Just a carrier signal, still crossing the dark. That signal is how NASA confirmed the milestone.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26147",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA25137",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Engineers reset its computer. Every attempt: one day out, one day back.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23214",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13277",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up"
+        }
+      ]
+    },
+    {
+      "narration": "On December 8th, it finally answered. What broke is still unknown.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01483",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "Voyager's planets, 1977-1989"
+        }
+      ]
+    },
+    {
+      "narration": "Launched in 1977, it's still listening. So say hello right now.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21747",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Launch, 1977"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14113",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "10 Feb 1980: Brian Ingram (8) dug up $5,800 in three deteriorating packets of $20 bills still bound by rubber bands at Tena Bar, Washington side of the Columbia River ~10 miles NW of Vancouver; FBI matched serial numbers recorded by Seattle First National Bank before the ransom was handed over; FBI ended active investigation July 2016",
+      "citation": "HistoryLink.org Essay 23059 (Brian Ingram finds D. B. Cooper ransom money)",
+      "url": "https://www.historylink.org/file/23059"
+    },
+    {
+      "claim": "Early on 18 Mar 1990 two men in police uniforms rang the museum intercom, were let in, restrained the guards, and departed at 2:45 a.m.; 13 works stolen incl. Vermeer's The Concert, Rembrandt's Christ in the Storm on the Sea of Galilee and Manet's Chez Tortoni; $10 million reward; active investigation",
+      "citation": "Isabella Stewart Gardner Museum, 'Theft'",
+      "url": "https://www.gardnermuseum.org/node/126"
+    },
+    {
+      "claim": "The Beale Papers (1885, entered by J. B. Ward) present three ciphers attributed to Thomas J. Beale; paper No. 2 was deciphered using the Declaration of Independence; it describes a vault in Bedford County about four miles from Buford's, six feet below the surface, with 1,014 + 1,907 lb of gold and 3,812 + 1,288 lb of silver plus jewels; papers No. 1 and No. 3 (locality and parties' names) unsolved",
+      "citation": "The Beale Papers (1885), public-domain text on Wikisource",
+      "url": "https://en.wikisource.org/wiki/Beale_Papers"
+    },
+    {
+      "claim": "Denomination effect: people are less likely to spend money held as a large denomination than the same amount in smaller denominations; people choose large denominations to restrain spending when the need for self-control is high",
+      "citation": "Raghubir P, Srivastava J. The Denomination Effect. Journal of Consumer Research 36(4):701-713 (2009)",
+      "url": "https://doi.org/10.1086/599222"
+    },
+    {
+      "claim": "Second-price sealed-bid auction for a pair of Celtics tickets among MIT Sloan masters students; half told payment by cash within 24 hours, half by credit card; average bid $29 cash vs $61 credit card (p<.01)",
+      "citation": "Prelec D, Simester D. Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay. Marketing Letters 12, 5-12 (2001); study summary slide, MIT OpenCourseWare 15.821 (Fall 2002)",
+      "url": "https://doi.org/10.1023/A:1008196717017"
+    },
+    {
+      "claim": "Mug experiments; Experiment 6 (Simon Fraser, N=77): median valuations sellers $7.12, choosers $3.12, buyers $2.87; mugs assigned at random",
+      "citation": "Kahneman D, Knetsch JL, Thaler RH. Experimental Tests of the Endowment Effect and the Coase Theorem. Journal of Political Economy 98(6):1325-1348 (1990)",
+      "url": "https://doi.org/10.1086/261737"
+    },
+    {
+      "claim": "80 IBS patients randomized (37 open-label placebo, 43 no-treatment), 3 weeks; pills described as inert like sugar pills and as shown in clinical testing to produce mind-body self-healing processes; bottle labeled 'placebo pills', 2 pills twice daily; adequate relief 59% vs 35% (p=.03); authors call it a small proof-of-principle pilot with self-report limitations",
+      "citation": "Kaptchuk TJ, Friedlander E, Kelley JM, et al. Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome. PLoS ONE 5(12): e15591, 2010",
+      "url": "https://doi.org/10.1371/journal.pone.0015591"
+    },
+    {
+      "claim": "Mpemba, a Tanzanian schoolboy, put his boiling ice-cream mixture straight into the freezer and it froze first; observation published with Denis Osborne",
+      "citation": "Mpemba EB, Osborne DG. Cool? Physics Education 4(3):172-175 (1969)",
+      "url": "https://doi.org/10.1088/0031-9120/4/3/312"
+    },
+    {
+      "claim": "Voyager 1 reached one light-day (about 16.1 billion miles / 25.9 billion km) from Earth at 2:16 a.m. PST Nov 18, 2026; launched 1977; sunlight takes about 4 hours to Neptune and another 20 hours to Voyager 1; no science or engineering data since Nov 14, carrier signal used to confirm the milestone; commands take 24 hours each way",
+      "citation": "NASA news release 26-098, NASA's Voyager 1 Makes History Reaching One Light-Day From Earth (19 Nov 2026)",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "TEST long-form render",
+      "description": "test"
+    }
+  }
+}

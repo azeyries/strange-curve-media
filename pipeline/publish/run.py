@@ -54,6 +54,9 @@ def with_credits(script: dict, report: dict) -> dict:
     short_c = " ".join(x for x in (ai_note, credits_block(report, short=True)) if x)
     pc = s["platform_copy"]
     yt = pc["youtube"]
+    ch = report.get("chapters") or []
+    if len(ch) >= 3 and ch[0]["t"] == 0:  # YouTube needs 3+ chapters starting at 0:00
+        long_c = "Chapters:\n" + "\n".join(f"{int(c['t'] // 60)}:{int(c['t'] % 60):02d} {c['title']}" for c in ch) + "\n\n" + long_c
     yt["description"] = yt["description"][: 4900 - len(long_c) - 2] + "\n\n" + long_c
     for plat, limit in (("facebook", 5000), ("instagram", 2200), ("tiktok", 2200)):
         if plat in pc and pc[plat].get("caption") is not None:
@@ -115,11 +118,13 @@ def main(argv=None):
     post_script = with_credits(script, report)
     cap = cfg["publishing"].get("max_posts_per_day_per_platform", 2)
     results = {}
-    for plat in cfg["publishing"]["platforms"]:
+    # long-form is YouTube only (ad revenue path); Shorts go everywhere
+    platforms = ["youtube"] if script.get("format") == "long" else cfg["publishing"]["platforms"]
+    for plat in platforms:
         if already_published(a.id, plat):
             print(f"[publish] {plat}: already posted, skipping (duplicate prevention)")
             continue
-        if posts_today(plat) >= cap:
+        if posts_today(plat) >= cap and script.get("format") != "long":
             print(f"[publish] {plat}: daily cap of {cap} reached, leaving it for the next run (avoids spam-like bursts)")
             continue
         if a.dry_run:

@@ -37,5 +37,14 @@ def upload(video: Path, script: dict, privacy: str = "public") -> dict:
                      data=video.read_bytes(), timeout=900)
     vid = res["id"]
     applied = res.get("status", {}).get("privacyStatus", privacy)
-    return {"status": "published" if applied == "public" else f"uploaded_{applied}", "post_id": vid,
-            "url": f"https://youtube.com/shorts/{vid}", "note": "" if applied == privacy else f"YouTube applied '{applied}'"}
+    note = "" if applied == privacy else f"YouTube applied '{applied}'"
+    thumb = video.with_name(video.stem + "_thumb.jpg")
+    if script.get("format") == "long" and thumb.exists():
+        # custom thumbnails need a phone-verified channel; a refusal must not fail the upload
+        try:
+            http("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"}, data=thumb.read_bytes(), retries=2)
+        except Exception as e:
+            note = (note + "; " if note else "") + f"thumbnail not set: {str(e)[:120]}"
+    url = f"https://youtube.com/watch?v={vid}" if script.get("format") == "long" else f"https://youtube.com/shorts/{vid}"
+    return {"status": "published" if applied == "public" else f"uploaded_{applied}", "post_id": vid, "url": url, "note": note}

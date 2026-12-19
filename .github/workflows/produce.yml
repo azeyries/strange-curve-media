@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: "17 9 * * *"   # 09:17 UTC daily
     - cron: "17 21 * * *"  # second daily render (videos_per_day: 2, owner OK 19 Dec 2026)
+    - cron: "37 3 * * 3"   # weekly long-form (16:9) render, Wednesdays 03:37 UTC
   workflow_dispatch:
     inputs:
       script_id:
@@ -27,7 +28,7 @@ permissions:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 45   # hard cap per run (cost guard)
+    timeout-minutes: 120  # hard cap per run (cost guard); Shorts take ~5 min, long-form up to ~90
     steps:
       - uses: actions/checkout@v4
 
@@ -69,7 +70,7 @@ jobs:
           HYPERFRAMES_TELEMETRY: "0"
         run: |
           set +e
-          if [ -n "${{ inputs.script_id }}" ]; then python -m pipeline.produce --id "${{ inputs.script_id }}" --mark; else python -m pipeline.produce --next --mark; fi
+          if [ -n "${{ inputs.script_id }}" ]; then python -m pipeline.produce --id "${{ inputs.script_id }}" --mark; elif [ "${{ github.event.schedule }}" = "37 3 * * 3" ]; then python -m pipeline.produce --next --long --mark; else python -m pipeline.produce --next --mark; fi
           code=$?
           echo "code=$code" >> "$GITHUB_OUTPUT"
           id=$(ls -t build 2>/dev/null | head -1)

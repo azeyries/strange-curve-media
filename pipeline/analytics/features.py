@@ -44,6 +44,7 @@ def features(script: dict, duration: float | None = None) -> dict:
     title = title.replace("#shorts", "").strip()
     return {
         "pillar": script.get("pillar"),
+        "format": script.get("format", "short"),
         "style": script.get("style", "v1"),
         "hook": hook,
         "hook_type": hook_type(hook),

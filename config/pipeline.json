@@ -1,5 +1,6 @@
 {
   "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 20, "max_seconds": 62, "max_mb": 95},
+  "long_video": {"width": 1920, "height": 1080, "fps": 30, "min_seconds": 300, "max_seconds": 900, "max_mb": 1500, "min_words": 750, "max_words": 1900},
   "audio": {"target_lufs": -14, "lufs_tolerance": 1.5, "true_peak_max": -1.0},
   "daily": {"videos_per_day": 2, "min_queue_days": 3},
   "budget": {
