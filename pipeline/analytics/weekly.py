@@ -90,6 +90,9 @@ def collect_posts(snaps: list[dict], scripts: dict, durs: dict) -> list[dict]:
             "subs_gained": last.get("subs_gained"),
             "features": features(scripts.get(r["video_id"], {}), dur),
         })
+    # long-form is judged separately (different audience surface); keep it out of the Shorts comparisons
+    posts = [p for p in posts if p["features"]["format"] != "long"] + [
+        dict(p, platform=p["platform"] + "_long") for p in posts if p["features"]["format"] == "long"]
     # score = log views at day 7, centred per platform so YouTube and Facebook can be pooled
     mature = [p for p in posts if p["views_d7"] is not None]
     by_plat = defaultdict(list)
@@ -113,7 +116,7 @@ def perm_test(a: list[float], b: list[float], n: int = 2000) -> float:
 
 def compare(posts: list[dict]) -> list[dict]:
     out = []
-    mature = [p for p in posts if p["score"] is not None]
+    mature = [p for p in posts if p["score"] is not None and not p["platform"].endswith("_long")]
     for feat in COMPARE:
         groups = defaultdict(list)
         for p in mature:
@@ -138,7 +141,7 @@ def compare(posts: list[dict]) -> list[dict]:
 
 
 def pillar_weights(posts: list[dict], prev: dict) -> tuple[dict, str]:
-    mature = [p for p in posts if p["score"] is not None]
+    mature = [p for p in posts if p["score"] is not None and not p["platform"].endswith("_long")]
     if len(mature) < MIN_MATURE:
         return prev, f"unchanged: {len(mature)} posts are 7+ days old, need {MIN_MATURE}"
     raw = {}

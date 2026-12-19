@@ -36,3 +36,13 @@ def pipeline_config() -> dict:
 
 def brand() -> dict:
     return load_json(CONFIG / "brand.json")
+
+
+def is_long(script: dict) -> bool:
+    """Long-form (16:9, 5-15 min, YouTube only) vs the default vertical Short."""
+    return script.get("format") == "long"
+
+
+def video_spec(script: dict, cfg: dict | None = None) -> dict:
+    cfg = cfg or pipeline_config()
+    return cfg["long_video"] if is_long(script) else cfg["video"]

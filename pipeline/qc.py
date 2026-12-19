@@ -8,7 +8,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from .config import SCRIPTS, pipeline_config
+from .config import SCRIPTS, is_long, pipeline_config, video_spec
 from .visuals import ALLOWED_LICENSES
 
 
@@ -35,7 +35,11 @@ def check_script(script: dict, cfg: dict | None = None) -> list[dict]:
     add = lambda name, ok, detail="", level="fail": res.append({"check": name, "status": "pass" if ok else level, "detail": detail})
     text = " ".join(s["narration"] for s in script["scenes"])
     words = len(text.split())
-    add("script.length", 85 <= words <= 175, f"{words} words")
+    if is_long(script):
+        lv = cfg["long_video"]
+        add("script.length", lv["min_words"] <= words <= lv["max_words"], f"{words} words (long-form)")
+    else:
+        add("script.length", 85 <= words <= 175, f"{words} words")
     add("script.sources_present", len(script.get("sources", [])) >= 1 and all(s.get("url") and s.get("citation") for s in script["sources"]),
         f"{len(script.get('sources', []))} sources")
     low = text.lower()
@@ -46,7 +50,7 @@ def check_script(script: dict, cfg: dict | None = None) -> list[dict]:
         add("script.no_advice", not re.search(r"\byou should (buy|sell|invest|save)\b", low), "advice phrasing check")
     # hook in first sentence and short
     first = re.split(r"(?<=[.!?])\s", script["scenes"][0]["narration"])[0]
-    add("script.hook_short", len(first.split()) <= 14, f"hook: {len(first.split())} words", level="warn")
+    add("script.hook_short", len(first.split()) <= (20 if is_long(script) else 14), f"hook: {len(first.split())} words", level="warn")
     # duplicate / repetition against every other script
     others = []
     for p in SCRIPTS.glob("SC-*.json"):
@@ -58,7 +62,8 @@ def check_script(script: dict, cfg: dict | None = None) -> list[dict]:
     add("script.no_duplicate_topic", not dup, ",".join(dup))
     add("script.title_not_repeated", sim[0] < 0.8, f"closest {sim[1]} {sim[0]:.2f}")
     copy = script.get("platform_copy", {})
-    add("script.platform_copy", all(k in copy for k in ("youtube", "tiktok", "instagram", "facebook")), ",".join(copy))
+    need = ("youtube",) if is_long(script) else ("youtube", "tiktok", "instagram", "facebook")
+    add("script.platform_copy", all(k in copy for k in need), ",".join(copy))
     yt = copy.get("youtube", {})
     add("script.youtube_title_len", 0 < len(yt.get("title", "")) <= 100, str(len(yt.get("title", ""))))
     return res
@@ -66,7 +71,7 @@ def check_script(script: dict, cfg: dict | None = None) -> list[dict]:
 
 def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]], cfg: dict | None = None) -> list[dict]:
     cfg = cfg or pipeline_config()
-    vc, ac = cfg["video"], cfg["audio"]
+    vc, ac = video_spec(script, cfg), cfg["audio"]
     res = []
     add = lambda name, ok, detail="", level="fail": res.append({"check": name, "status": "pass" if ok else level, "detail": detail})
     pr = _probe(video)
@@ -112,9 +117,17 @@ def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]
     fb = sum(1 for g in assets for x in g if x.get("fallback_used"))
     used = [x.get("path") or f'proc:{x.get("kind")}' for g in assets for x in g]
     reps = len(used) - len(set(used))
-    add("visuals.unique_shots", reps == 0, f"{reps} repeated shots (same image shown twice)",
-        level="fail" if script.get("style") == "v2" else "warn")
-    add("visuals.fallbacks", fb <= 2, f"{fb} shots fell back to procedural graphics", level="warn")
+    if is_long(script):
+        # long-form may revisit an image (e.g. the key photo), but never more than twice
+        from collections import Counter
+        over = [k for k, n in Counter(u for u in used if not u.startswith("proc:")).items() if n > 2]
+        add("visuals.unique_shots", not over, f"{len(over)} images shown 3+ times", level="warn")
+    else:
+        add("visuals.unique_shots", reps == 0, f"{reps} repeated shots (same image shown twice)",
+            level="fail" if script.get("style") == "v2" else "warn")
+    # long-form: a fallback is a near-empty pillarboxed graphic on a 16:9 screen, so many of them is a fail
+    add("visuals.fallbacks", fb <= (6 if is_long(script) else 2), f"{fb} shots fell back to procedural graphics",
+        level="fail" if is_long(script) and fb > 12 else "warn")
     return res
 
 

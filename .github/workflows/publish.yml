@@ -55,7 +55,7 @@ jobs:
         run: |
           for id in ${{ steps.ids.outputs.id }}; do
             mkdir -p build/$id
-            gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json"
+            gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json" -p "*_thumb.jpg" || gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json" --clobber
           done
       - name: Record owner approval
         if: steps.ids.outputs.approved == '1'

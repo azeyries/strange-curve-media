@@ -15,20 +15,23 @@ import time
 from pathlib import Path
 
 from . import audio, compose, qc, render, tts, visuals
-from .config import BUILD, LOGS, SCRIPTS, brand, load_json, pipeline_config, save_json
+from .config import BUILD, LOGS, SCRIPTS, brand, is_long, load_json, pipeline_config, save_json, video_spec
 
 STYLE = ("cinematic documentary photograph, dramatic lighting, shallow depth of field, rich colour grade, "
          "vertical composition, highly detailed, no text, no watermark, no logos")
+STYLE_LONG = STYLE.replace("vertical composition", "wide 16:9 composition")
 
 
-def pick_next() -> Path | None:
+def pick_next(long: bool = False) -> Path | None:
     cfg = pipeline_config()
     rot = cfg["editorial"]["rotation"]
     done = [load_json(p) for p in SCRIPTS.glob("SC-*.json")]
     produced = sorted([d for d in done if d.get("status") in ("produced", "published")], key=lambda d: d.get("produced_at", ""))
     last = produced[-1]["pillar"] if produced else rot[-1]
     order = rot[rot.index(last) + 1:] + rot[: rot.index(last) + 1]
-    ready = [d for d in done if d.get("status") == "approved" and not d.get("test")]
+    ready = [d for d in done if d.get("status") == "approved" and not d.get("test") and is_long(d) == long]
+    if long:  # long-form: oldest approved first, no pillar rotation
+        return SCRIPTS / f"{sorted(ready, key=lambda d: d['id'])[0]['id']}.json" if ready else None
     for pillar in order:
         cands = sorted([d for d in ready if d["pillar"] == pillar], key=lambda d: d["id"])
         if cands:
@@ -48,13 +51,16 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
         raise SystemExit(f"[produce] {sid} failed editorial checks: {[r for r in pre if r['status'] == 'fail']}")
     voice = script.get("voice", b["voice"])
     print(f"[produce] {sid}: narration ({voice['id']} @ {voice['speed']})")
-    v2 = script.get("style") == "v2"
+    long = is_long(script)
+    spec = video_spec(script)
+    v2 = script.get("style") == "v2" or long
     # v2: tighter pauses and a short tail so the last line runs straight back into the hook (loop)
-    gaps = dict(sentence_gap=0.2, scene_gap=0.24, lead_in=0.05, end_gap=0.35) if v2 else {}
+    gaps = (dict(sentence_gap=0.3, scene_gap=0.5, lead_in=0.3, end_gap=1.5) if long
+            else dict(sentence_gap=0.2, scene_gap=0.24, lead_in=0.05, end_gap=0.35) if v2 else {})
     timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav", **gaps)
     save_json(work / "timing.json", timing)
     print(f"[produce] narration {timing['duration']}s; resolving visuals")
-    assets = [[visuals.resolve(s, STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]
+    assets = [[visuals.resolve(s, STYLE_LONG if long else STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]
     save_json(work / "assets.json", assets)
     shots = compose.build_shots(script, timing, assets)
     cuts = [s["start"] for s in shots[1:]]
@@ -76,16 +82,24 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
         audio.mix(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], cuts, stats, seed=seed)
     proj = compose.write_project(script, timing, shots, assets, work / "mix.wav", work / "project", b)
     final = work / f"{sid}.mp4"
-    render.render(proj, work / "mix.wav", final)
+    render.render(proj, work / "mix.wav", final, timeout=6000 if long else 1800, size=(spec["width"], spec["height"]))
     results = pre + qc.check_video(final, script, timing, assets)
     summary = qc.summarise(results)
-    render.contact_sheet(final, work / f"{sid}_contact.jpg")
+    render.contact_sheet(final, work / f"{sid}_contact.jpg", n=24 if long else 12, landscape=long)
+    if long:
+        from .thumbnail import thumbnail
+        try:
+            thumbnail(script, assets, work / f"{sid}_thumb.jpg")
+        except Exception as e:  # a missing thumbnail must not lose a finished render
+            print(f"::warning::[produce] thumbnail failed: {e}")
     credits = sorted({a["credit"] for g in assets for a in g if a.get("credit") and a["type"] != "proc"})
     report = {
         "id": sid, "title": script["title"], "pillar": script["pillar"],
         "produced_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "duration": timing["duration"], "seconds_to_produce": round(time.time() - t0, 1),
         "qc": summary, "asset_credits": credits,
+        "chapters": [{"t": round(0.0 if i == 0 else timing["scenes"][i]["start"], 1), "title": sc["chapter"]}
+                     for i, sc in enumerate(script["scenes"]) if sc.get("chapter")],
         "assets": [{k: a.get(k) for k in ("type", "license", "credit", "source_url", "title")} for g in assets for a in g],
     }
     save_json(work / "report.json", report)
@@ -103,8 +117,9 @@ def main(argv=None):
     ap.add_argument("--id")
     ap.add_argument("--next", action="store_true")
     ap.add_argument("--mark", action="store_true", help="set script status to produced on QC pass")
+    ap.add_argument("--long", action="store_true", help="with --next: pick the next long-form script")
     a = ap.parse_args(argv)
-    path = SCRIPTS / f"{a.id}.json" if a.id else pick_next()
+    path = SCRIPTS / f"{a.id}.json" if a.id else pick_next(long=a.long)
     if not path or not path.exists():
         print("[produce] nothing to produce: queue empty")
         return 0

@@ -4,3 +4,4 @@ numpy>=1.26
 faster-whisper==1.1.1
 av>=12,<14
 requests>=2.31
+pillow>=10

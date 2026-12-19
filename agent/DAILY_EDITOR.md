@@ -46,7 +46,10 @@ Each run:
 8. Set `"status": "approved"` only if every check passes; run `python -m pipeline.validate`.
    Fix errors. Commit `content/scripts/SC-XXXX.json` with message `editor: SC-XXXX <title>`
    and push after each script (so a later failure never loses an earlier one). Use the next free SC number.
-9. If anything is blocked (validation, push), write the reason to `logs/editor_errors.md` and push that.
+9. Long-form (one per week, rendered Wednesdays 03:37 UTC): on Monday and Tuesday runs, if no script with
+   `"format": "long"` is `approved` and unproduced, write one following `agent/LONGFORM.md` (it does not count
+   toward the 3 Shorts). Same verification, curation, validation and commit rules.
+10. If anything is blocked (validation, push), write the reason to `logs/editor_errors.md` and push that.
 
 ## Image curation (mandatory)
 Before committing, download every chosen real image (NASA / Commons) and look at it. Reject

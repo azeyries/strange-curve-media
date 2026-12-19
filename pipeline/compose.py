@@ -5,7 +5,7 @@ import json
 import shutil
 from pathlib import Path
 
-from .config import RENDERER
+from .config import RENDERER, is_long, video_spec
 
 
 def build_shots(script: dict, timing: dict, assets: list[list[dict]]) -> list[dict]:
@@ -23,7 +23,7 @@ def build_shots(script: dict, timing: dict, assets: list[list[dict]]) -> list[di
             d = (end - start) * weights[k] / tot
             shot = {"scene": si, "start": round(t, 3), "end": round(t + d, 3),
                     "move": spec.get("move", "zoom_in" if k % 2 == 0 else "zoom_out"),
-                    "transition": spec.get("transition", "none" if (si == 0 and k == 0 or script.get("style") == "v2")
+                    "transition": spec.get("transition", "none" if (si == 0 and k == 0 or script.get("style") == "v2" or script.get("format") == "long")
                                             else ("zoom" if k == 0 else "flash")),
                     "fit": spec.get("fit", False), "shake": spec.get("shake", False),
                     "focusX": spec.get("focusX"), "focusY": spec.get("focusY"),
@@ -79,6 +79,7 @@ def write_project(script: dict, timing: dict, shots: list[dict], assets: list[li
         "emphasis": script.get("emphasis", []),
         "disclaimer": pillar == "money",
         "images": sorted({s["src"] for s in shots if s["type"] == "image"}),
+        "W": video_spec(script)["width"], "H": video_spec(script)["height"],
     }
     (out_dir / "data.js").write_text("window.SC_DATA=" + json.dumps(data) + ";\n", encoding="utf-8")
     dur = f"{timing['duration']:.3f}"
@@ -86,7 +87,7 @@ def write_project(script: dict, timing: dict, shots: list[dict], assets: list[li
         f'      <video id="v{k}" class="clip shotvid" data-shot="{k}" src="{s["src"]}" data-start="{s["start"]}" '
         f'data-duration="{s["end"] - s["start"]:.3f}" data-media-start="{s.get("media_start", 0)}" muted playsinline></video>'
         for k, s in enumerate(shots) if s["type"] == "video")
-    html = (RENDERER / "template.html").read_text(encoding="utf-8")
+    html = (RENDERER / ("template_landscape.html" if is_long(script) else "template.html")).read_text(encoding="utf-8")
     html = html.replace("__DURATION__", dur).replace("__ACCENT__", accent).replace("__VIDEOS__", vids).replace("__AUDIO__", "")
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     return out_dir
