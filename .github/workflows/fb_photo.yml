@@ -1,0 +1,55 @@
+name: fb_photo
+# One Facebook feed photo ("story card") per day, made from an owner-approved video whose Reel is live.
+on:
+  schedule:
+    - cron: "23 15 * * *"   # ~10:23 AM US Eastern
+  workflow_dispatch:
+    inputs:
+      script_id:
+        description: "SC-XXXX (blank = next in line)"
+        required: false
+        default: ""
+      dry_run:
+        type: boolean
+        default: true
+
+concurrency:
+  group: fb_photo
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow requests
+      - name: Build and post
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          SCRIPT_ID: ${{ inputs.script_id }}
+        run: |
+          args=""
+          if [ -n "$SCRIPT_ID" ]; then args="--id $SCRIPT_ID"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
+          python -m pipeline.publish.fb_photo $args
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fb-photo-card
+          path: build/fb_photo/
+          if-no-files-found: ignore
+      - name: Commit log
+        if: always()
+        run: |
+          git config user.name "strange-curve-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add logs || true
+          git diff --cached --quiet || (git commit -m "fb_photo post [skip ci]" && git pull --rebase -X theirs && git push)

@@ -20,6 +20,7 @@ from ..config import ROOT, SCRIPTS, load_json, save_json
 from .features import durations, features
 
 PILLARS = ("science", "mysteries", "money")
+VIDEO_PLATFORMS = ("youtube", "facebook", "instagram", "tiktok")  # photo posts are reported separately
 SHRINK_K = 5          # prior strength, in posts
 MAX_STEP = 0.10       # max change of any pillar weight per week
 FLOOR = 0.2           # every pillar keeps at least 20%
@@ -67,7 +68,7 @@ def collect_posts(snaps: list[dict], scripts: dict, durs: dict) -> list[dict]:
     for s in snaps:
         d = dt.date.fromisoformat(s["date"])
         for plat, data in s.get("platforms", {}).items():
-            if isinstance(data, dict):
+            if isinstance(data, dict) and plat in VIDEO_PLATFORMS:
                 for pid, m in data.items():
                     if isinstance(m, dict) and (plat, pid) in index:
                         series[(plat, pid)].append((d, m))
@@ -207,6 +208,12 @@ def main():
         plat[p["platform"]][0] += p["views_now"]
         plat[p["platform"]][1] += 1
     L += ["", "## Platforms", ""] + [f"- {k}: {v[0]} views over {v[1]} posts" for k, v in plat.items()]
+    photos = snaps[-1].get("platforms", {}).get("facebook_photo", {})
+    if isinstance(photos, dict) and photos and "skipped" not in photos:
+        vid = {r["post_id"]: r["video_id"] for r in snaps[-1].get("post_index", [])}
+        L += ["", "## Facebook photo posts (engagement, not used for weights)", ""] + [
+            f"- {vid.get(k, k)}: {m.get('reactions', 0)} reactions, {m.get('comments', 0)} comments, {m.get('shares', 0)} shares"
+            for k, m in photos.items() if isinstance(m, dict)]
     L += ["", "## Pillar weights", "", f"{weights} ({how})"]
     out = ROOT / "reports" / "weekly" / f"{week}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
