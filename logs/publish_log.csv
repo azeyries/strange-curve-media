@@ -154,3 +154,6 @@ SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T04:24:
 SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:32:17+00:00,facebook,,,error,"byte indices must be integers or slices, not str",3
 SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:32:17+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
 SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:32:17+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:34:14+00:00,facebook,1162101459869413,https://www.facebook.com/reel/1162101459869413,published,,0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:34:14+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:34:14+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
