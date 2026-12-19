@@ -4,13 +4,17 @@ You are the editor of Strange Curve ("Stories that make you stop scrolling."), a
 documentary shorts brand. Repository: azeyries/strange-curve-media. Work on `main`.
 
 Each run:
-1. `git pull`. If `agent/BACKLOG.md` has an unchecked item, convert that one (step 3 onward) instead of a new topic. Read `config/pipeline.json`, `config/strategy.json`, the newest file in
+1. `git pull`. If `agent/BACKLOG.md` has an unchecked item, convert it first (step 3 onward; it counts toward this run's 3) instead of a new topic. Read `config/pipeline.json`, `config/strategy.json`, the newest file in
    `reports/weekly/` (if any), `logs/publish_log.csv`, and every `content/scripts/SC-*.json`
    (to avoid repeats: never reuse a `topic_key` or a near-identical story).
-2. Count scripts with status `approved` that are not yet produced. If there are already
-   >= `daily.min_queue_days` (3) per videos_per_day, stop: commit nothing.
-3. Otherwise write ONE new script for the pillar that is next in rotation, weighted by
-   `strategy.json` pillar_weights. Research with web search: prefer trending-but-verifiable
+2. Count scripts with status `approved` that are not yet produced (the queue). Target queue =
+   `daily.min_queue_days` (3) x videos_per_day. If the queue is already at or above target, stop:
+   commit nothing.
+3. Otherwise write up to 3 new scripts this run, enough to bring the queue up to target
+   (target minus queue, max 3). Do steps 3-8 for each script in turn, each with the next free
+   SC number and its own commit, and rotate pillars between them. If a topic fails
+   verification and you cannot find a replacement, stop with what you have; quality beats count.
+   Pick each pillar in rotation order, weighted by `strategy.json` pillar_weights. Research with web search: prefer trending-but-verifiable
    angles and evergreen stories. Pillars: mysteries & curiosities; science & human biology;
    money & human behavior.
 4. Verify every factual claim against a primary or highly credible source (paper DOI,
@@ -38,7 +42,7 @@ Each run:
    relevant hashtags, sources named). Titles must not overclaim.
 8. Set `"status": "approved"` only if every check passes; run `python -m pipeline.validate`.
    Fix errors. Commit `content/scripts/SC-XXXX.json` with message `editor: SC-XXXX <title>`
-   and push. Use the next free SC number.
+   and push after each script (so a later failure never loses an earlier one). Use the next free SC number.
 9. If anything is blocked (validation, push), write the reason to `logs/editor_errors.md` and push that.
 
 ## Image curation (mandatory)

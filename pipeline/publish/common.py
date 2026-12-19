@@ -55,7 +55,7 @@ def already_published(video_id: str, platform: str) -> dict | None:
         return None
     with open(LOG, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            if row["video_id"] == video_id and row["platform"] == platform and row["status"] in ("published", "private_draft", "inbox"):
+            if row["video_id"] == video_id and row["platform"] == platform and (row["status"] in ("published", "private_draft", "inbox") or row["status"].startswith("uploaded_")):
                 return row
     return None
 

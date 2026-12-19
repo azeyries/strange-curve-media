@@ -32,12 +32,16 @@ def gates(script: dict, report: dict, cfg: dict) -> list[str]:
         problems.append("QC failed")
     if script.get("notes", "").lower().find("do not publish") >= 0 or script.get("test"):
         problems.append("marked as test / do-not-publish")
-    if script.get("status") not in ("approved", "produced"):
+    # "published" is allowed so a platform whose keys are added later can still get the video;
+    # per-platform dedupe in already_published() prevents double posts.
+    if script.get("status") not in ("approved", "produced", "published"):
         problems.append(f"script status is {script.get('status')}")
     ed = [r for r in check_script(script, cfg) if r["status"] == "fail" and r["check"] != "script.no_duplicate_topic"]
     if ed:
         problems.append("editorial checks failed: " + ", ".join(r["check"] for r in ed))
-    approved_by_owner = os.environ.get("APPROVED") == "1"
+    # Approval is either this run's label event or a label recorded earlier (owner_approved), so a
+    # video approved before upload keys existed can be re-run later via workflow_dispatch.
+    approved_by_owner = os.environ.get("APPROVED") == "1" or bool(script.get("owner_approved"))
     n_approved = sum(1 for p in SCRIPTS.glob("SC-*.json") if load_json(p).get("owner_approved"))
     auto = cfg["publishing"]["auto_publish"] and n_approved >= cfg["publishing"]["require_owner_approval_count"]
     if not (approved_by_owner or auto):
