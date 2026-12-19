@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 import time
 from pathlib import Path
@@ -47,7 +48,10 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
         raise SystemExit(f"[produce] {sid} failed editorial checks: {[r for r in pre if r['status'] == 'fail']}")
     voice = script.get("voice", b["voice"])
     print(f"[produce] {sid}: narration ({voice['id']} @ {voice['speed']})")
-    timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav")
+    v2 = script.get("style") == "v2"
+    # v2: tighter pauses and a short tail so the last line runs straight back into the hook (loop)
+    gaps = dict(sentence_gap=0.2, scene_gap=0.24, lead_in=0.05, end_gap=0.35) if v2 else {}
+    timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav", **gaps)
     save_json(work / "timing.json", timing)
     print(f"[produce] narration {timing['duration']}s; resolving visuals")
     assets = [[visuals.resolve(s, STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]
@@ -60,8 +64,16 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
             tgt = str(sc["stat"].get("at_word", "")).lower()
             hit = [w["s"] for w in timing["words"] if w["scene"] == i and w["w"].lower().strip(".,!?;:") == tgt]
             stats.append(hit[0] if hit else timing["scenes"][i]["start"] + 0.15)
-    audio.mix(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], cuts, stats,
-              seed=int(sid.split("-")[1]))
+    seed = int(re.sub(r"\D", "", sid) or 1)
+    if v2:
+        reveal_at = None
+        for i, sc in enumerate(script["scenes"]):
+            if sc.get("reveal"):
+                hit = [w["s"] for w in timing["words"] if w["scene"] == i]
+                reveal_at = hit[0] if hit else timing["scenes"][i]["start"]
+        audio.mix_v2(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], reveal_at, seed=seed)
+    else:
+        audio.mix(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], cuts, stats, seed=seed)
     proj = compose.write_project(script, timing, shots, assets, work / "mix.wav", work / "project", b)
     final = work / f"{sid}.mp4"
     render.render(proj, work / "mix.wav", final)

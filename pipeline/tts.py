@@ -137,7 +137,7 @@ def synth_sentence(text: str, voice: str, speed: float) -> tuple[np.ndarray, lis
 
 
 def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
-            sentence_gap=0.28, scene_gap=0.34, lead_in=0.12) -> dict:
+            sentence_gap=0.28, scene_gap=0.34, lead_in=0.12, end_gap=0.6) -> dict:
     """Synthesise all scenes; returns timings for scenes and words."""
     chunks, words, scene_t = [], [], []
     t = lead_in
@@ -151,7 +151,7 @@ def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
                 words.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3), "scene": si})
             chunks.append(y)
             t += len(y) / SR
-            gap = sentence_gap if k < len(sents) - 1 else (scene_gap if si < len(scenes) - 1 else 0.6)
+            gap = sentence_gap if k < len(sents) - 1 else (scene_gap if si < len(scenes) - 1 else end_gap)
             chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
             t += gap
         scene_t.append({"start": round(start, 3), "end": round(t, 3)})

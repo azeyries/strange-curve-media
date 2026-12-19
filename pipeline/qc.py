@@ -110,6 +110,10 @@ def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]
     add("rights.asset_licences", not bad, "; ".join(bad))
     add("rights.music_original", True, "procedural score generated in-pipeline")
     fb = sum(1 for g in assets for x in g if x.get("fallback_used"))
+    used = [x.get("path") or f'proc:{x.get("kind")}' for g in assets for x in g]
+    reps = len(used) - len(set(used))
+    add("visuals.unique_shots", reps == 0, f"{reps} repeated shots (same image shown twice)",
+        level="fail" if script.get("style") == "v2" else "warn")
     add("visuals.fallbacks", fb <= 2, f"{fb} shots fell back to procedural graphics", level="warn")
     return res
 
