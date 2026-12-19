@@ -1,6 +1,6 @@
 {
   "id": "SC-0005",
-  "status": "produced",
+  "status": "published",
   "pillar": "mysteries",
   "topic_key": "gardner-museum-heist-1990-empty-frames",
   "title": "13 masterpieces stolen in 81 minutes. The frames still hang",
@@ -315,5 +315,8 @@
   "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
   "notes": "Facts re-verified 14 Dec 2026 against gardnermuseum.org theft page, FBI seeking-info page, PBS/AP (Apr 2026), NPR (2017), AP via CP24 (Nov 2026). Backlog note '1:24-2:45 a.m.' only partly verified (museum gives 2:45 departure; AP gives 81 minutes, arrival 'just before 1:30'), so no clock times on screen. Value: used FBI's 'more than $500 million'; dropped 'nearly a billion' (single ex-FBI quote). Commons pins inspected, all PD/CC0 paintings that were actually stolen: Rembrandt Christ in the Storm (full + CC0 vertical crop), Vermeer The Concert.jpg, Edouard Manet Chez Tortoni.jpg. Rejected: museum building/courtyard photos (CC BY-SA), photos of the empty frames (museum copyright). No real people's faces in AI prompts; AI shots fall back to proc until CF secrets are set. Only proc shot is the endcard.",
   "produced_at": "2026-12-14T11:23:28+00:00",
-  "owner_approved": "2026-12-19T02:52:35+00:00"
+  "owner_approved": "2026-12-19T02:52:35+00:00",
+  "published": {
+    "youtube": "EVyRV1UEges"
+  }
 }

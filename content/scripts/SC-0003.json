@@ -1,6 +1,6 @@
 {
   "id": "SC-0003",
-  "status": "produced",
+  "status": "published",
   "pillar": "money",
   "topic_key": "endowment-effect-mugs-kahneman-knetsch-thaler-1990",
   "title": "Owning a mug made people value it more than double",
@@ -334,5 +334,8 @@
   "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
   "notes": "Verified 15 Dec 2026 against the JPE 1990 paper text (cs.nyu.edu copy): Experiment 6, Simon Fraser, N=77, medians sellers $7.12 / choosers $3.12 / buyers $2.87; Wikipedia summary 'about $7 vs about $3'. Backlog figures ($5.25 ask vs $2.25-2.75 bid) NOT used: the matching experiment's table was illegible in the copy read; Exp 5 shows $5.75/$2.25 instead, so backlog numbers look slightly off. Plott & Zeiler 2005 AER abstract (Caltech authors library) checked: 'we observe no gap between WTA and WTP' with modified procedures; included as balance. Commons pins viewed and accepted: Used coffee mug 4356081928 (CC BY 2.0, plain white mug), Black-and-white coffee cup mug cropped (CC0, hand + mug, no face), Coffee steaming in a mug (CC0), Person Holding Mug on Table 29214761648 (CC0, two pairs of hands, no faces), Coffee Cup on Modern Table (CC0), Twenty dollar bills (PD). Rejected: 'wow' price tag and Rollier's price sticker (burnt-in prices/text), branded mugs (IBM, Starbucks, band logos), Kahneman portraits (CC BY-SA, not allowed). 2 ai shots, each with a pinned Commons fallback; proc shots: bars (paper's medians) + endcard.",
   "produced_at": "2026-12-15T11:06:24+00:00",
-  "owner_approved": "2026-12-19T02:53:01+00:00"
+  "owner_approved": "2026-12-19T02:53:01+00:00",
+  "published": {
+    "youtube": "MOy0Ww6MaPs"
+  }
 }

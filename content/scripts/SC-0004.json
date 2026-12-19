@@ -1,6 +1,6 @@
 {
   "id": "SC-0004",
-  "status": "produced",
+  "status": "published",
   "pillar": "mysteries",
   "topic_key": "db-cooper-ransom-money-tena-bar-1980",
   "title": "A boy found the hijacker's cash buried on a riverbank",
@@ -326,5 +326,8 @@
   "created_by": "daily editor (backlog conversion, owner-approved launch batch 10 Dec 2026)",
   "notes": "Facts re-verified 12 Dec 2026 against HistoryLink 23059, FBI history/artifacts, FBI 2006/2007 stories, FBI Seattle 2016 release, History.com. Hook uses 'rotting' per FBI 2006 ('rotting package'). Commons pins inspected: Money stolen by D. B. Cooper.jpg (FBI, PD, the actual 1980 bills), July 2016 D.B. Cooper Plane Ticket (FBI, PD, the actual ticket), D.B. Cooper Composite Sketch B.jpg (FBI, PD, two-panel sketch at 444x303, low-res, use focus crops), Sunrise at Columbia River in Vancouver, WA.jpg (PD, illustrative). Rejected: Northwest Orient 727 photos (CC BY-SA/GFDL), wanted poster (burnt-in text), flight crew photo (identifiable private people), 1900s Columbia River glass plate (border, handwritten numbers). Brian Ingram is named in public coverage (HistoryLink, History.com, NPR). AI shots fall back to proc until CF secrets are set.",
   "produced_at": "2026-12-13T03:16:46+00:00",
-  "owner_approved": "2026-12-19T02:56:17+00:00"
+  "owner_approved": "2026-12-19T02:56:17+00:00",
+  "published": {
+    "youtube": "48y4XV1v5v8"
+  }
 }
