@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       script_id:
+        description: "SC-XXXX, or 'all' to (re)publish every owner-approved video to any platform it is not on yet"
         required: true
       dry_run:
         type: boolean
@@ -32,10 +33,18 @@ jobs:
           python-version: "3.12"
       - name: Resolve id
         id: ids
+        env:
+          # Passed via env, never pasted into the script: a title with an apostrophe broke this step
+          # (SC-0004 "hijacker's"), and pasting issue titles into shell is an injection risk.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           if [ "${{ github.event_name }}" = "issues" ]; then
-            echo "id=$(echo '${{ github.event.issue.title }}' | grep -o 'SC-[0-9]\+')" >> "$GITHUB_OUTPUT"
+            echo "id=$(printf '%s' "$ISSUE_TITLE" | grep -o 'SC-[0-9]\+' | head -1)" >> "$GITHUB_OUTPUT"
             echo "approved=1" >> "$GITHUB_OUTPUT"
+          elif [ "${{ inputs.script_id }}" = "all" ]; then
+            ids=$(python3 -c "import json,glob; print(' '.join(sorted(json.load(open(p))['id'] for p in glob.glob('content/scripts/SC-*.json') if json.load(open(p)).get('owner_approved'))))")
+            echo "id=$ids" >> "$GITHUB_OUTPUT"
+            echo "approved=0" >> "$GITHUB_OUTPUT"
           else
             echo "id=${{ inputs.script_id }}" >> "$GITHUB_OUTPUT"
             echo "approved=0" >> "$GITHUB_OUTPUT"
@@ -44,8 +53,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p build/${{ steps.ids.outputs.id }}
-          gh release download "video-${{ steps.ids.outputs.id }}" -D build/${{ steps.ids.outputs.id }} -p "*.mp4" -p "report.json"
+          for id in ${{ steps.ids.outputs.id }}; do
+            mkdir -p build/$id
+            gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json"
+          done
       - name: Record owner approval
         if: steps.ids.outputs.approved == '1'
         run: python3 scripts/mark_approved.py "${{ steps.ids.outputs.id }}"
@@ -62,14 +73,17 @@ jobs:
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
         run: |
-          id=${{ steps.ids.outputs.id }}
           extra=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then extra="--dry-run"; fi
-          python -m pipeline.publish.run --id "$id" --video "build/$id/$id.mp4" --report "build/$id/report.json" $extra
+          rc=0
+          for id in ${{ steps.ids.outputs.id }}; do
+            python -m pipeline.publish.run --id "$id" --video "build/$id/$id.mp4" --report "build/$id/report.json" $extra || rc=$?
+          done
+          exit $rc
       - name: Commit publish log
         if: always()
         run: |
           git config user.name "strange-curve-bot"
           git config user.email "actions@users.noreply.github.com"
           git add logs content/scripts || true
-          git diff --cached --quiet || (git commit -m "publish: ${{ steps.ids.outputs.id }} [skip ci]" && git pull --rebase -X theirs && git push)
+          git diff --cached --quiet || (git commit -m "publish: $(echo ${{ steps.ids.outputs.id }} | tr ' ' ',') [skip ci]" && git pull --rebase -X theirs && git push)
