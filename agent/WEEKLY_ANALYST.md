@@ -36,6 +36,6 @@ Each run:
 6. Guardrails against overfitting: with fewer than 5 mature posts per group, change nothing in
    "Current rules" because of own data. One viral post is an outlier, not a pattern (the report
    flags 5x-median posts). Never act on views younger than 2 days.
-7. After day 30: if QC pass rate >= 90%, no failed publishes for 7 days and day-7 views are
-   rising, recommend `videos_per_day: 2` in the analysis, but leave the switch to the owner.
+7. Output is 2 videos/day since 19 Dec 2026 (owner). If QC pass rate drops below 90% or the approval queue
+   backs up for 5+ days, recommend going back to 1/day in the analysis, but leave the switch to the owner.
 8. Commit and push with message `analyst: <week>`.
