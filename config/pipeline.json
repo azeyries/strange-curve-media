@@ -2,6 +2,8 @@
   "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 20, "max_seconds": 62, "max_mb": 95},
   "audio": {"target_lufs": -14, "lufs_tolerance": 1.5, "true_peak_max": -1.0},
   "daily": {"videos_per_day": 2, "min_queue_days": 3},
+  "longform": {"note": "16:9 deep dives (pipeline/longform.py, agent/LONGFORM.md). YouTube (+ Facebook) only. Manual dispatch until the owner approves the format.",
+               "min_words": 1100, "max_words": 2000, "min_seconds": 420, "max_seconds": 960, "max_mb": 2000, "per_week": 0},
   "budget": {
     "actions_minutes_month_cap": 1500,
     "note": "Private repo free plan includes 2,000 Actions minutes/month. With no payment method on the GitHub account, jobs stop at the limit instead of billing. The pipeline also refuses to start a render when logged usage this month exceeds actions_minutes_month_cap.",

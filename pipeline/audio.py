@@ -249,6 +249,47 @@ def mix_v2(voice_wav: Path, out_wav: Path, duration: float, pillar: str, reveal_
     return {"music": f"ambient v2 ({pillar})", "sfx": sfx}
 
 
+def mix_long(voice_wav: Path, out_wav: Path, duration: float, pillar: str, chapter_at: list[float],
+             seed: int = 1, music_db=-24.0, duck_db=-6.0) -> dict:
+    """Long-form mix: the v2 ambient bed, a little lower (10 minutes of bed tires the ear faster than
+    35 s), a fresh chord voicing per chapter (new seed) and one soft hit on each chapter card.
+    No risers, no per-cut SFX."""
+    v, sr = sf.read(voice_wav, dtype="float32")
+    if v.ndim > 1:
+        v = v.mean(axis=1)
+    n = int(duration * SR)
+    voice = np.zeros(n)
+    voice[: min(n, len(v))] = v[:n]
+    bounds = [0.0] + [c for c in chapter_at if 0 < c < duration] + [duration]
+    mus = np.zeros((n, 2))
+    for k in range(len(bounds) - 1):
+        a, b = bounds[k], bounds[k + 1]
+        seg = music_v2(b - a + 1.5, pillar, seed + 7 * k, loop_tail=False)  # 1.5 s overlap = crossfade
+        _place(mus, seg, a)
+    hop = 480
+    rms = np.sqrt(np.convolve(voice ** 2, np.ones(hop) / hop, mode="same"))
+    talking = (rms > 0.01).astype(float)
+    env = np.zeros_like(talking)
+    a_up, a_dn = np.exp(-1 / (0.05 * SR)), np.exp(-1 / (0.5 * SR))
+    acc, step = 0.0, 64
+    for i in range(0, n, step):
+        tgt = talking[i]
+        acc = tgt + (acc - tgt) * (a_up ** step if tgt > acc else a_dn ** step)
+        env[i:i + step] = acc
+    bus = mus * (10 ** ((music_db + duck_db * env) / 20))[:, None]
+    for c in chapter_at:
+        if 0 < c < duration:
+            _place(bus, soft_hit() * 0.45, c)
+    bus += np.stack([voice, voice], axis=1)
+    raw = out_wav.with_suffix(".raw.wav")
+    sf.write(raw, np.clip(bus, -1, 1).astype(np.float32), SR)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
+                    "highpass=f=60,acompressor=threshold=-20dB:ratio=2:attack=8:release=120:makeup=1,"
+                    "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", str(SR), str(out_wav)], check=True)
+    raw.unlink(missing_ok=True)
+    return {"music": f"ambient long-form ({pillar})", "sfx": len(chapter_at)}
+
+
 def mix(voice_wav: Path, out_wav: Path, duration: float, pillar: str, cuts: list[float],
         stats: list[float], seed: int = 1, music_db=-17.0, duck_db=-11.0) -> dict:
     v, sr = sf.read(voice_wav, dtype="float32")

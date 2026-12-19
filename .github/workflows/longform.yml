@@ -1,0 +1,99 @@
+name: longform
+# Long-form 16:9 YouTube render (pipeline/longform.py). MANUAL ONLY until the owner approves the
+# format: no schedule, no review issue, no publishing. Output goes to a draft prerelease
+# `longform-<id>` (private repo, so not public) plus a workflow artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      script_id:
+        description: "Long-form script id (content/longform/LF-XXXX.json)"
+        required: true
+        default: "LF-0001"
+      chapters:
+        description: "Render only the first N chapters (blank = whole video)"
+        required: false
+        default: ""
+
+concurrency:
+  group: produce        # never render at the same time as the Shorts job (shared minutes + runner)
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  longform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150  # ~9 min video renders in roughly 45-75 min on a 2-4 vCPU runner
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Budget guard (free Actions minutes)
+        run: python3 scripts/budget_guard.py
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+
+      - name: Cache models and assets
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: sc-cache-v1-${{ hashFiles('pipeline/tts.py') }}
+          restore-keys: sc-cache-v1-
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+          pip install -q -r requirements.txt
+          cd renderer && npm ci --no-audit --no-fund
+          npx hyperframes telemetry disable || true
+
+      - name: Render
+        id: render
+        env:
+          HYPERFRAMES_TELEMETRY: "0"
+        run: |
+          set +e
+          if [ -n "${{ inputs.chapters }}" ]; then extra="--chapters ${{ inputs.chapters }}"; else extra=""; fi
+          python -m pipeline.longform --id "${{ inputs.script_id }}" $extra
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.script_id }}
+          path: |
+            build/${{ inputs.script_id }}/*.mp4
+            build/${{ inputs.script_id }}/*.jpg
+            build/${{ inputs.script_id }}/*.srt
+            build/${{ inputs.script_id }}/youtube_description.txt
+            build/${{ inputs.script_id }}/report.json
+            !build/${{ inputs.script_id }}/part*.mp4
+          retention-days: 30
+
+      - name: Draft prerelease
+        if: hashFiles(format('build/{0}/{0}.mp4', inputs.script_id)) != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id="${{ inputs.script_id }}"; b="build/$id"; tag="longform-$id"
+          gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" "$b/$id.mp4" "$b/${id}_thumbnail.jpg" "$b/${id}_contact.jpg" "$b/$id.srt" \
+            "$b/youtube_description.txt" "$b/report.json" --prerelease --title "$id (long-form test render)" \
+            --notes "Long-form render for owner review. Not published anywhere."
+
+      - name: Fail if QC failed
+        if: steps.render.outputs.code != '0'
+        run: |
+          echo "::error::Long-form production or QC failed (code ${{ steps.render.outputs.code }}). See report.json."
+          exit 1

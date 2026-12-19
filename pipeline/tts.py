@@ -151,7 +151,7 @@ def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
                 words.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3), "scene": si})
             chunks.append(y)
             t += len(y) / SR
-            gap = sentence_gap if k < len(sents) - 1 else (scene_gap if si < len(scenes) - 1 else end_gap)
+            gap = sentence_gap if k < len(sents) - 1 else (sc.get("gap_after", scene_gap) if si < len(scenes) - 1 else end_gap)
             chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
             t += gap
         scene_t.append({"start": round(start, 3), "end": round(t, 3)})

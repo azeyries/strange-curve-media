@@ -45,7 +45,8 @@ def build_shots(script: dict, timing: dict, assets: list[list[dict]]) -> list[di
 
 
 def write_project(script: dict, timing: dict, shots: list[dict], assets: list[list[dict]],
-                  mix_wav: Path, out_dir: Path, brand: dict) -> Path:
+                  mix_wav: Path, out_dir: Path, brand: dict, landscape: bool = False, body_class: str = "") -> Path:
+    """landscape=True renders 1920x1080 with renderer/template_landscape.html (long-form)."""
     if out_dir.exists():
         shutil.rmtree(out_dir)
     (out_dir / "assets").mkdir(parents=True)
@@ -69,12 +70,13 @@ def write_project(script: dict, timing: dict, shots: list[dict], assets: list[li
             hits = [w for w in timing["words"] if w["scene"] == si and w["w"].lower().strip(".,!?;:") == target]
             if hits:
                 stat["t0"] = round(hits[0]["s"] - start - 0.05, 3)
-        scenes.append({k: sc.get(k) for k in ("headline", "headline_pos", "headline_hold", "stat", "chips", "source_label", "endcard") if sc.get(k) is not None}
+        scenes.append({k: sc.get(k) for k in ("headline", "headline_pos", "headline_hold", "stat", "chips", "source_label", "endcard", "chapter") if sc.get(k) is not None}
                       | ({"stat": stat} if stat else {}) | {"start": round(start, 3), "end": round(end, 3)})
     pillar = script["pillar"]
     accent = brand["pillars"][pillar]["accent"]
     data = {
-        "id": script["id"], "tagline": brand["tagline"], "palette": {"accent": accent},
+        "id": script["id"], "W": 1920 if landscape else 1080, "H": 1080 if landscape else 1920,
+        "tagline": brand["tagline"], "palette": {"accent": accent},
         "scenes": scenes, "shots": shots, "words": timing["words"],
         "emphasis": script.get("emphasis", []),
         "disclaimer": pillar == "money",
@@ -86,7 +88,7 @@ def write_project(script: dict, timing: dict, shots: list[dict], assets: list[li
         f'      <video id="v{k}" class="clip shotvid" data-shot="{k}" src="{s["src"]}" data-start="{s["start"]}" '
         f'data-duration="{s["end"] - s["start"]:.3f}" data-media-start="{s.get("media_start", 0)}" muted playsinline></video>'
         for k, s in enumerate(shots) if s["type"] == "video")
-    html = (RENDERER / "template.html").read_text(encoding="utf-8")
-    html = html.replace("__DURATION__", dur).replace("__ACCENT__", accent).replace("__VIDEOS__", vids).replace("__AUDIO__", "")
+    html = (RENDERER / ("template_landscape.html" if landscape else "template.html")).read_text(encoding="utf-8")
+    html = html.replace("__BODYCLASS__", body_class).replace("__DURATION__", dur).replace("__ACCENT__", accent).replace("__VIDEOS__", vids).replace("__AUDIO__", "")
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     return out_dir

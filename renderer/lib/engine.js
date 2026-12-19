@@ -6,7 +6,10 @@
 (function () {
   "use strict";
   const D = window.SC_DATA;
-  const W = 1080, H = 1920;
+  // Shorts are 1080x1920. Long-form (D.W/D.H = 1920x1080) reuses the same engine; procedural
+  // kinds were drawn for portrait, so in landscape they are drawn into a portrait buffer and fitted.
+  const CW = D.W || 1080, CH = D.H || 1920, LAND = CW > CH;
+  let W = CW, H = CH;
   const PAL = Object.assign(
     { ink: "#0e0e12", paper: "#f4f1ea", accent: "#f2c230", accent2: "#3dbe6b", cool: "#5aa9ff", dim: "#8a8a99" },
     D.palette || {}
@@ -40,8 +43,7 @@
   cv.width = W; cv.height = H;
   const ctx = cv.getContext("2d");
   // offscreen buffers for transitions
-  const bufA = document.createElement("canvas"); bufA.width = W; bufA.height = H;
-  const bufB = document.createElement("canvas"); bufB.width = W; bufB.height = H;
+  const pbuf = document.createElement("canvas"); pbuf.width = 1080; pbuf.height = 1920;
 
   // film grain tile
   const grain = document.createElement("canvas"); grain.width = 256; grain.height = 256;
@@ -464,8 +466,8 @@
       const sb = Math.max(W / iw, H / ih) * 1.15;
       c.save(); c.filter = "blur(28px) brightness(0.45)";
       c.drawImage(im, (W - iw * sb) / 2, (H - ih * sb) / 2, iw * sb, ih * sb); c.restore();
-      const sf = Math.min((W * 0.94) / iw, (H * 0.62) / ih) * z;
-      const fx = (W - iw * sf) / 2 + dx, fy = 960 - (ih * sf) / 2 + dy;
+      const sf = Math.min((W * 0.94) / iw, (H * (LAND ? 0.86 : 0.62)) / ih) * z;
+      const fx = (W - iw * sf) / 2 + dx, fy = H / 2 - (ih * sf) / 2 + dy;
       c.save(); c.shadowColor = "rgba(0,0,0,0.6)"; c.shadowBlur = 40;
       c.drawImage(im, fx, fy, iw * sf, ih * sf); c.restore();
     } else {
@@ -494,6 +496,17 @@
       return;
     }
     const fn = V[sh.kind] || V.field;
+    if (LAND) {
+      // draw the portrait procedural graphic, then show it over a darkened, blurred copy of itself
+      const pc = pbuf.getContext("2d");
+      W = 1080; H = 1920;
+      try { pc.save(); pc.clearRect(0, 0, W, H); fn(pc, p); pc.restore(); } finally { W = CW; H = CH; }
+      c.fillStyle = "#000"; c.fillRect(0, 0, W, H);
+      c.save(); c.filter = "blur(30px) brightness(0.4)"; c.drawImage(pbuf, 0, (H - W * 1920 / 1080) / 2, W, W * 1920 / 1080); c.restore();
+      const z = 1 + 0.04 * ease.inOut(p.u), ph = H * z, pw = ph * 1080 / 1920;
+      c.drawImage(pbuf, (W - pw) / 2, (H - ph) / 2, pw, ph);
+      return;
+    }
     c.save();
     const z = 1 + 0.06 * ease.inOut(p.u);
     c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2);
@@ -522,6 +535,7 @@
       html += `<div class="stat"><div class="stat-num">0</div><div class="stat-label">${s.stat.label || ""}</div></div>`;
     }
     if (s.chips) html += `<div class="chips">${s.chips.map((c) => `<span class="chip">${c}</span>`).join("")}</div>`;
+    if (s.chapter) html += `<div class="chapter"><div class="ch-n">${s.chapter.label || ""}</div><div class="ch-t">${s.chapter.title}</div></div>`;
     if (s.endcard) html += `<div class="endcard"><div class="ec-name">STRANGE CURVE</div><div class="ec-tag">${D.tagline || ""}</div><div class="ec-handle">@strangecurve</div></div>`;
     el.innerHTML = html;
     ov.appendChild(el);
@@ -536,7 +550,10 @@
       const nxt = D.words[i + 1];
       cur.push(w);
       const len = cur.map((x) => x.w).join(" ").length;
-      if (/[.,!?;:]$/.test(w.w) || cur.length >= 3 || len > 14 || (nxt && nxt.s - w.e > 0.22)) flush();
+      if (LAND) {
+        // long-form: calm subtitle lines (up to ~7 words), break on sentence ends and real pauses
+        if (/[.!?]$/.test(w.w) || cur.length >= 7 || len > 38 || (nxt && nxt.s - w.e > 0.35) || (/[,;:]$/.test(w.w) && cur.length >= 4)) flush();
+      } else if (/[.,!?;:]$/.test(w.w) || cur.length >= 3 || len > 14 || (nxt && nxt.s - w.e > 0.22)) flush();
     });
     flush();
   })();
@@ -551,7 +568,8 @@
     drawShot(ctx, k, T);
     const sinceCut = T - sh.start;
     // vignette + grain (skip over native video to keep it transparent except grade)
-    const vg = ctx.createRadialGradient(W / 2, H / 2, 520, W / 2, H / 2, 1250);
+    const vg = LAND ? ctx.createRadialGradient(W / 2, H / 2, 640, W / 2, H / 2, 1300)
+                    : ctx.createRadialGradient(W / 2, H / 2, 520, W / 2, H / 2, 1250);
     vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.5)");
     ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
     ctx.save(); ctx.globalAlpha = 0.06; ctx.globalCompositeOperation = "overlay";
@@ -607,6 +625,11 @@
         const a = ease.out(ramp(tl, 0.3 + k2 * 0.25, 0.6 + k2 * 0.25));
         cEl.style.opacity = a; cEl.style.transform = `translateX(${(1 - a) * -40}px)`;
       });
+      const ch = el.querySelector(".chapter");
+      if (ch) {
+        const hold = sc.chapter.hold || 3.2, a = ease.out(ramp(tl, 0.0, 0.5)) * (1 - ramp(tl, hold - 0.4, hold));
+        ch.style.opacity = a; ch.style.transform = `translateX(${(1 - ease.out(ramp(tl, 0, 0.6))) * -60}px)`;
+      }
       const ec = el.querySelector(".endcard");
       if (ec) { const a = ease.out(ramp(tl, 0.3, 0.9)); ec.style.opacity = a; ec.style.transform = `translateY(${(1 - a) * 40}px)`; }
     });
@@ -627,10 +650,15 @@
         capEl.dataset.g = gi;
         capEl.innerHTML = g.map((w, q) => `<span class="cw${EMPH.has(clean(w.w)) ? " em" : ""}" data-k="${q}">${w.w.replace(/[,;:]$/, "")}</span>`).join(" ");
       }
-      const pop = ease.back(ramp(T, g[0].s - 0.03, g[0].s + 0.09));
       capEl.style.opacity = 1;
-      capEl.style.transform = `translate(-50%,-50%) scale(${0.75 + 0.25 * pop})`;
-      capEl.querySelectorAll(".cw").forEach((sp, q) => sp.classList.toggle("on", T >= g[q].s - 0.02));
+      if (LAND) {
+        capEl.style.transform = "translate(-50%,0)";
+        capEl.querySelectorAll(".cw").forEach((sp) => sp.classList.add("on"));
+      } else {
+        const pop = ease.back(ramp(T, g[0].s - 0.03, g[0].s + 0.09));
+        capEl.style.transform = `translate(-50%,-50%) scale(${0.75 + 0.25 * pop})`;
+        capEl.querySelectorAll(".cw").forEach((sp, q) => sp.classList.toggle("on", T >= g[q].s - 0.02));
+      }
     }
 
     const sl = sc.source_label || "";

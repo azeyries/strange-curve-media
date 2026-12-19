@@ -13,7 +13,8 @@ def hyperframes_bin() -> list[str]:
     return [str(local)] if local.exists() else ["npx", "--yes", "hyperframes@0.10.30"]
 
 
-def render(project: Path, mix_wav: Path, out_mp4: Path, timeout=1800) -> Path:
+def render_silent(project: Path, timeout=1800) -> Path:
+    """HyperFrames render of a project to project/silent.mp4 (no audio)."""
     silent = project / "silent.mp4"
     env = dict(os.environ, HYPERFRAMES_TELEMETRY="0", DO_NOT_TRACK="1", HYPERFRAMES_SKIP_SKILLS="1")
     cmd = hyperframes_bin() + ["render", "-o", str(silent), "--fps", "30", "-q", "delivery", "--quiet"]
@@ -23,12 +24,17 @@ def render(project: Path, mix_wav: Path, out_mp4: Path, timeout=1800) -> Path:
     if r.returncode != 0 or not silent.exists():
         print(r.stderr[-4000:])
         raise RuntimeError("HyperFrames render failed")
+    return silent
+
+
+def render(project: Path, mix_wav: Path, out_mp4: Path, timeout=1800, size=(1080, 1920)) -> Path:
+    silent = render_silent(project, timeout)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(mix_wav),
         "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-r", "30",
-        "-vf", "scale=1080:1920:flags=lanczos,setsar=1",
+        "-vf", f"scale={size[0]}:{size[1]}:flags=lanczos,setsar=1",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
         "-movflags", "+faststart", "-shortest", str(out_mp4)], check=True)
     return out_mp4

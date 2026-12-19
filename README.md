@@ -38,6 +38,13 @@ content/scripts/SC-XXXX.json  (status: approved)
 
 Run locally: `pip install -r requirements.txt && (cd renderer && npm ci) && python -m pipeline.produce --id SC-0008`.
 
+## Long-form (16:9)
+
+`python -m pipeline.longform --id LF-0001` renders an 8-11 minute YouTube deep dive from
+`content/longform/LF-XXXX.json` with the same voice, visuals, rights checks and engine (one
+HyperFrames render per chapter, then a frame-exact concat), plus thumbnail, chapters, SRT and a
+full description. Manual `longform` workflow only for now. See `agent/LONGFORM.md`.
+
 ## Safety rails
 
 - Nothing publishes unless QC passes **and** the owner approved it (label), until
