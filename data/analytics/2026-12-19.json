@@ -2,7 +2,86 @@
   "date": "2026-12-19",
   "platforms": {
     "youtube": {
-      "error": "HTTP 401: {\n  \"error\": \"invalid_client\",\n  \"error_description\": \"The provided client secret is invalid.\"\n}"
+      "F4MJQIH2klM": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "eFhl1FzhHt0": {
+        "views": 2,
+        "likes": 1,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "MOy0Ww6MaPs": {
+        "views": 11,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "48y4XV1v5v8": {
+        "views": 204,
+        "likes": 4,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "EVyRV1UEges": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "rhT75-4LkO0": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "y_bkXkyc990": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "kmtp9z7N0s8": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      }
     },
     "instagram": {},
     "facebook": {
