@@ -12,3 +12,4 @@
 {"id": "SC-0001", "title": "People spent quarters faster than a dollar bill", "pillar": "money", "produced_at": "2026-12-18T10:08:11+00:00", "duration": 45.112, "seconds_to_produce": 253.7, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0010", "title": "Voyager 1 is now one light-day from Earth", "pillar": "science", "produced_at": "2026-12-19T04:42:04+00:00", "duration": 51.262, "seconds_to_produce": 295.3, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0010", "title": "Voyager 1 won't hear you until tomorrow", "pillar": "science", "produced_at": "2026-12-19T04:48:14+00:00", "duration": 35.749, "seconds_to_produce": 200.7, "qc_passed": true, "fails": 0, "warnings": 0}
+{"id": "SC-9001", "title": "TEST long-form render (do not publish)", "pillar": "mysteries", "produced_at": "2026-12-19T07:18:32+00:00", "duration": 404.138, "seconds_to_produce": 3141.2, "qc_passed": true, "fails": 0, "warnings": 2}

@@ -2,7 +2,7 @@
   "id": "SC-9001",
   "format": "long",
   "style": "v2",
-  "status": "draft",
+  "status": "produced",
   "test": true,
   "pillar": "mysteries",
   "topic_key": "test-longform-render",
@@ -2145,5 +2145,6 @@
       "title": "TEST long-form render",
       "description": "test"
     }
-  }
+  },
+  "produced_at": "2026-12-19T07:18:32+00:00"
 }
