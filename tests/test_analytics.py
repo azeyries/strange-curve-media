@@ -78,3 +78,10 @@ def test_market_scan_with_fake_api(monkeypatch):
     assert data["videos"][0]["breakout"] == 50.0
     md = market.report(data, "2026-W52")
     assert "Why is space silent" in md and "question_titles" in md
+
+
+def test_english_filter():
+    assert market.english({"title": "Why is space silent? 🌌"})
+    assert not market.english({"title": "ఒంటరితనమే వ్యసనానికి కారణమా?"})
+    assert not market.english({"title": "Daaru nahi peeta", "defaultAudioLanguage": "hi"})
+    assert market.english({"title": "Moon facts", "defaultAudioLanguage": "en-US"})

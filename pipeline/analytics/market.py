@@ -11,6 +11,7 @@ import datetime as dt
 import json
 import re
 import statistics
+import unicodedata
 import urllib.parse
 from collections import Counter
 
@@ -33,6 +34,16 @@ def iso_seconds(d: str) -> int:
 def title_words(t: str) -> list[str]:
     t = re.sub(r"#\w+", " ", t.lower())
     return [w for w in re.findall(r"[a-z][a-z']+", t) if w not in STOP and len(w) > 2]
+
+
+def english(sn: dict) -> bool:
+    """Our audience is English-speaking: drop videos tagged with another language or titled in a non-Latin script."""
+    lang = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "en").lower()
+    if not lang.startswith("en"):
+        return False
+    letters = [c for c in sn.get("title", "") if c.isalpha()]
+    latin = sum(1 for c in letters if "LATIN" in unicodedata.name(c, ""))
+    return not letters or latin / len(letters) >= 0.9
 
 
 def get(path: str, h: dict, **params) -> dict:
@@ -73,7 +84,7 @@ def scan(h: dict, cfg: dict, today: dt.date) -> dict:
     for v in vids:
         sn, st = v["snippet"], v.get("statistics", {})
         secs = iso_seconds(v.get("contentDetails", {}).get("duration", ""))
-        if not secs or secs > cfg["max_duration_s"]:
+        if not secs or secs > cfg["max_duration_s"] or not english(sn):
             continue
         pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
         age = max((now - pub).total_seconds() / 86400, 0.5)
