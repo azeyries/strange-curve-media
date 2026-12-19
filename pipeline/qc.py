@@ -125,7 +125,9 @@ def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]
     else:
         add("visuals.unique_shots", reps == 0, f"{reps} repeated shots (same image shown twice)",
             level="fail" if script.get("style") == "v2" else "warn")
-    add("visuals.fallbacks", fb <= (6 if is_long(script) else 2), f"{fb} shots fell back to procedural graphics", level="warn")
+    # long-form: a fallback is a near-empty pillarboxed graphic on a 16:9 screen, so many of them is a fail
+    add("visuals.fallbacks", fb <= (6 if is_long(script) else 2), f"{fb} shots fell back to procedural graphics",
+        level="fail" if is_long(script) and fb > 12 else "warn")
     return res
 
 

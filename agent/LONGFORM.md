@@ -5,7 +5,8 @@ Why: from 1 Feb 2027 new YouTube Partner Program entry needs 1,000 subscribers p
 only come from long-form, and 8+ minute videos can carry mid-roll ads. One long-form video per week.
 
 Script (`"format": "long"`, `"style": "v2"` is implied, no endcard):
-- 1,300-1,650 words (about 8.5-10.5 min at Kokoro speed 1.05). Hard limits in QC: 750-1,900 words, 5-15 min.
+- 1,250-1,500 words (about 8-9.5 min). Render takes ~8x real time on the free runner (test: 6.7 min video = 52 min),
+  and the job is capped at 120 min, so stay under 10 min. Hard limits in QC: 750-1,900 words, 5-15 min.
 - Topic: a deeper version of one of our best Shorts (check `data/insights/latest.json`; pick the best day-7
   or retention post that has more verified story to tell) or a themed set of 4-6 verified stories in one
   pillar ("Five fortunes found by accident"). Write new narration: never paste a Short's script in
