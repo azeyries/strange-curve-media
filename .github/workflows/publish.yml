@@ -33,9 +33,13 @@ jobs:
           python-version: "3.12"
       - name: Resolve id
         id: ids
+        env:
+          # Passed via env, never pasted into the script: a title with an apostrophe broke this step
+          # (SC-0004 "hijacker's"), and pasting issue titles into shell is an injection risk.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           if [ "${{ github.event_name }}" = "issues" ]; then
-            echo "id=$(echo '${{ github.event.issue.title }}' | grep -o 'SC-[0-9]\+')" >> "$GITHUB_OUTPUT"
+            echo "id=$(printf '%s' "$ISSUE_TITLE" | grep -o 'SC-[0-9]\+' | head -1)" >> "$GITHUB_OUTPUT"
             echo "approved=1" >> "$GITHUB_OUTPUT"
           elif [ "${{ inputs.script_id }}" = "all" ]; then
             ids=$(python3 -c "import json,glob; print(' '.join(sorted(json.load(open(p))['id'] for p in glob.glob('content/scripts/SC-*.json') if json.load(open(p)).get('owner_approved'))))")
