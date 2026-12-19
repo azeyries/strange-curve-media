@@ -1,0 +1,1509 @@
+{
+  "id": "SC-0011",
+  "format": "long",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "voyager-1-longform-49-years-one-light-day",
+  "title": "Voyager 1 was built to last 5 years. It's still talking.",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.0
+  },
+  "emphasis": [
+    "silent",
+    "light-day",
+    "five",
+    "175",
+    "first",
+    "volcanic",
+    "150",
+    "pixel",
+    "forty",
+    "interstellar",
+    "gibberish",
+    "470",
+    "four",
+    "two",
+    "49",
+    "listening",
+    "1977",
+    "2012"
+  ],
+  "thumbnail_text": "STILL *TALKING*",
+  "scenes": [
+    {
+      "narration": "On November 14th, 2026, the most distant machine humanity has ever built stopped sending data.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26353",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "Artist's concept"
+        }
+      ],
+      "headline": "16 BILLION MILES AWAY. *SILENT.*",
+      "headline_hold": 3.0,
+      "chapter": "Silence at 16 billion miles"
+    },
+    {
+      "narration": "No science. No engineering readings. Just a faint, steady tone, a carrier signal, still crossing the dark.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17790",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Goldstone, California"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26147",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Madrid Deep Space Network"
+        }
+      ]
+    },
+    {
+      "narration": "Four days later, that tone carried a milestone. Voyager 1 had become the first spacecraft one full light-day from Earth.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17462",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artist's concept",
+          "thumb": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23645",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Earth seen by Voyager 1, 1990"
+        }
+      ],
+      "source_label": "NASA, Nov 2026",
+      "stat": {
+        "value": 16.1,
+        "decimals": 1,
+        "suffix": " billion mi",
+        "label": "from Earth",
+        "at_word": "light-day"
+      }
+    },
+    {
+      "narration": "A message sent from Earth now takes a full day to get there. The reply takes another.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23214",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Goldstone complex"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13277",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Deep Space Network"
+        }
+      ]
+    },
+    {
+      "narration": "And Voyager 1 was only ever built to last five years.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21746",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Launch, 1977"
+        }
+      ]
+    },
+    {
+      "narration": "So how did a machine designed for a five-year trip end up still talking to us, almost half a century later? And what went wrong out there in November?",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17460",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Artist's concept"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23681",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager 1's view, 1990"
+        }
+      ]
+    },
+    {
+      "narration": "To answer that, we have to go back to a rare alignment of the planets, and a deadline set by the solar system itself.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00065",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Jupiter, Voyager 1, 1979"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00400",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Saturn, Voyager 1, 1980"
+        }
+      ]
+    },
+    {
+      "narration": "In the late 1970s, the outer planets were lining up in a way that happens only about once every 175 years.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00144",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Jupiter, Io and Europa"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00024",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Saturn, Tethys and Dione"
+        }
+      ],
+      "chapter": "A once-in-175-years ride"
+    },
+    {
+      "narration": "Jupiter, Saturn, Uranus and Neptune sat along a sweeping arc. A spacecraft that flew close to one could use its gravity to swing on toward the next, gaining speed without burning fuel.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA18182",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Uranus, Voyager 2"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA02210",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Neptune, Voyager 2"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00358",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Jupiter and three moons"
+        }
+      ]
+    },
+    {
+      "narration": "Miss that window, and the next one would open long after everyone working on the mission was gone.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA03653",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "The Milky Way's center (Spitzer)"
+        }
+      ]
+    },
+    {
+      "narration": "NASA built two identical spacecraft. Voyager 2 launched first, on August 20th, 1977.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21743",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Voyager 2 encapsulation, 1977"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01480",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Voyager 2 launch"
+        }
+      ]
+    },
+    {
+      "narration": "Voyager 1 followed on September 5th, on a faster path. By the middle of December, it had overtaken its twin. It would reach Jupiter first.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21747",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Voyager 1 launch, Sept 5, 1977"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21740",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager 1's launch vehicle"
+        }
+      ]
+    },
+    {
+      "narration": "Thirteen days after launch, it looked back and took the first picture ever of the Earth and the Moon together in one frame.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00013",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Earth and Moon, Sept 18, 1977",
+          "fit": true
+        }
+      ]
+    },
+    {
+      "narration": "Its power came not from solar panels, but from three generators warmed by decaying plutonium. Where it was going, sunlight would be far too weak.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA25782",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager's RTG"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21738",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Voyager in Florida, 1977"
+        }
+      ]
+    },
+    {
+      "narration": "Together, those generators produced about 470 watts at launch. Remember that number.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21477",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Voyager test model"
+        }
+      ],
+      "stat": {
+        "value": 470,
+        "decimals": 0,
+        "suffix": " W",
+        "label": "power at launch",
+        "at_word": "470"
+      }
+    },
+    {
+      "narration": "On March 5th, 1979, Voyager 1 swept past Jupiter, coming within about 174,000 miles.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00029",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Jupiter, Voyager 1, 1979"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00022",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Great Red Spot mosaic"
+        }
+      ],
+      "chapter": "Fire on Io"
+    },
+    {
+      "narration": "It found a faint ring around the giant planet, and two small moons that no one had ever seen.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00359",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Great Red Spot and white ovals"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00011",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Jupiter, cylindrical map"
+        }
+      ]
+    },
+    {
+      "narration": "It photographed Jupiter's great storms in more detail than ever before, and its four large moons up close.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00014",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Great Red Spot"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00081",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Ganymede"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "A79-7021",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Europa, Voyager 1"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00080",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Callisto"
+        }
+      ]
+    },
+    {
+      "narration": "But the biggest surprise came on March 8th, when JPL engineer Linda Morabito looked closely at an image of the moon Io.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00023",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Io, Voyager 1"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00235",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Jupiter with Io"
+        }
+      ]
+    },
+    {
+      "narration": "Rising from its edge was a bright, curved cloud, more than 150 miles high.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00379",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "Volcanic eruptions on Io, Mar 8, 1979"
+        }
+      ],
+      "headline": "*150+ MILES* HIGH",
+      "headline_hold": 2.4
+    },
+    {
+      "narration": "It was a volcanic eruption. The first ever discovered on another world.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00373",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Io eruption, Voyager 1"
+        }
+      ]
+    },
+    {
+      "narration": "Io, a moon a little larger than our own, turned out to be the most volcanically active place in the solar system.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01362",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Io"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00320",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Loki Patera, Io"
+        }
+      ]
+    },
+    {
+      "narration": "Squeezed and stretched by Jupiter's gravity, its insides never cool down, and its volcanoes never stop.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA19655",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Io heat flow map"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA02542",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Io volcano, Galileo"
+        }
+      ]
+    },
+    {
+      "narration": "Next came Saturn. On November 12th, 1980, Voyager 1 made its closest approach, about 78,000 miles away.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00026",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Saturn, Voyager 1"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00025",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Saturn's southern hemisphere"
+        }
+      ],
+      "chapter": "The Titan gamble"
+    },
+    {
+      "narration": "It found five new moons and a new ring.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01374",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Saturn ring system"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00028",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Dione, Voyager 1"
+        }
+      ]
+    },
+    {
+      "narration": "But the team had a hard choice to make. Saturn's largest moon, Titan, was wrapped in a thick, orange haze.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01393",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Night side of Titan, Voyager 1"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01533",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Titan haze"
+        }
+      ]
+    },
+    {
+      "narration": "Scientists badly wanted a close look. So Voyager 1 was aimed to pass close by Titan, and behind Saturn's rings.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00027",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Saturn's atmosphere"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01486",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Saturn's rings"
+        }
+      ]
+    },
+    {
+      "narration": "That pass came at a price. It bent Voyager 1's path up and out of the plane of the planets. There would be no Uranus for Voyager 1. No Neptune.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17048",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Artist's concept"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00346",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Crescent Uranus, Voyager 2"
+        }
+      ]
+    },
+    {
+      "narration": "Those worlds were left to Voyager 2, which reached Uranus in 1986 and Neptune in 1989. It is still the only spacecraft to visit either one.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01391",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Uranus, Voyager 2"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00049",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Neptune's dark spots, Voyager 2"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA02215",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Neptune and Triton"
+        }
+      ]
+    },
+    {
+      "narration": "Voyager 1's tour of the planets was over. Its most famous moment was still ahead.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA01364",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Saturn, Voyager 2"
+        }
+      ]
+    },
+    {
+      "narration": "Carl Sagan, a member of the imaging team, had an idea after the Saturn flyby: turn the cameras around, and photograph Earth.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "ARC-1994-A94-0009-1",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Carl Sagan (left), NASA Ames, 1994",
+          "focusX": 0.3
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23681",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager 1's viewpoint"
+        }
+      ],
+      "chapter": "The last photograph"
+    },
+    {
+      "narration": "It was not an easy sell. Getting it approved took eight years and six requests.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21122",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Voyager science meeting"
+        }
+      ]
+    },
+    {
+      "narration": "On February 14th, 1990, about forty times farther from the Sun than Earth is, Voyager 1 took a final set of pictures of the planets it had left behind.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00451",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Solar system family portrait, 1990"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00453",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Family portrait frames"
+        }
+      ]
+    },
+    {
+      "narration": "In one frame, Earth is barely a single pixel, floating in a beam of scattered sunlight.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23645",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "Pale Blue Dot Revisited, 2020"
+        }
+      ],
+      "headline": "EARTH: *1 PIXEL*",
+      "headline_hold": 2.4
+    },
+    {
+      "narration": "The light in that pixel had left Earth five hours and thirty-six minutes earlier.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00452",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Earth as a pale blue dot",
+          "fit": true,
+          "min_side": 400
+        }
+      ]
+    },
+    {
+      "narration": "Sagan called it a pale blue dot. Soon after those pictures, Voyager 1 powered its cameras down, for good.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17172",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "The Day the Earth Smiled (Cassini)"
+        }
+      ]
+    },
+    {
+      "narration": "It took until May for the last of the image data to reach home. Those were the final pictures it would ever take. The rest of its journey would happen in the dark.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA10953",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "70-meter antenna, Goldstone"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA05734",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Infrared sky (Spitzer)"
+        }
+      ]
+    },
+    {
+      "narration": "Voyager 1 was built to send messages home. It also carries one away from home.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14113",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "The Golden Record"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21741",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Preparing the Golden Record"
+        }
+      ],
+      "chapter": "A message in a bottle"
+    },
+    {
+      "narration": "Mounted on its side is a gold-plated record, assembled by a committee chaired by Carl Sagan.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17035",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Mementos of Earth"
+        }
+      ]
+    },
+    {
+      "narration": "It holds 115 images, spoken greetings in 55 languages, and about 90 minutes of music.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14111",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager model",
+          "illustrative": true
+        }
+      ],
+      "chips": [
+        "115 images",
+        "55 languages",
+        "90 min of music"
+      ]
+    },
+    {
+      "narration": "It was made for whoever, or whatever, might one day find it.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA03654",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Galactic center (Spitzer)"
+        }
+      ]
+    },
+    {
+      "narration": "In about forty thousand years, Voyager 1 will make a close approach to another planetary system. Close, out there, is a very relative word.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12074",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Galactic center (Spitzer)"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA07136",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Large Magellanic Cloud (Spitzer)"
+        }
+      ]
+    },
+    {
+      "narration": "Year after year, Voyager 1 kept flying outward, setting records no one else could touch.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA22835",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Artist's concept"
+        }
+      ],
+      "chapter": "Leaving the Sun"
+    },
+    {
+      "narration": "On February 17th, 1998, it passed Pioneer 10 to become the most distant human-made object, about 69 times farther from the Sun than Earth.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA22566",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Voyager probes heliosphere chart",
+          "fit": true
+        }
+      ]
+    },
+    {
+      "narration": "The Sun blows out a constant wind of charged particles. That wind inflates a giant bubble around the planets, called the heliosphere.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14110",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Mapping the heliosphere"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA16485",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Artist's concept"
+        }
+      ]
+    },
+    {
+      "narration": "In December 2004, Voyager 1 crossed the termination shock, where the solar wind suddenly slows down.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17034",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Heliosphere's outer regions"
+        }
+      ]
+    },
+    {
+      "narration": "Then, on August 25th, 2012, it crossed the edge of the bubble itself. It was the first spacecraft ever to enter interstellar space.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA16483",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Artist's concept"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17045",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Sounds of interstellar space"
+        }
+      ],
+      "headline": "AUG 25, 2012: *INTERSTELLAR*",
+      "headline_hold": 2.6
+    },
+    {
+      "narration": "It had been built to study planets. Now it was sampling the space between the stars.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA22924",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Voyager 2 leaves the heliosphere",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12001",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Spitzer sky"
+        }
+      ]
+    },
+    {
+      "narration": "Then, on November 14th, 2023, Voyager 1 stopped sending back anything readable.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26275",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Voyager team, 2024"
+        }
+      ],
+      "headline": "NOV 14, 2023: *GIBBERISH*",
+      "headline_hold": 2.4,
+      "chapter": "The chip that died"
+    },
+    {
+      "narration": "The team traced the problem to a single chip that holds part of the memory of its flight data system, including some of its software.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA22915",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager instruments diagram",
+          "fit": true
+        }
+      ]
+    },
+    {
+      "narration": "The chip could not be fixed. It was more than fifteen billion miles away.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA16482",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Artist's concept"
+        }
+      ]
+    },
+    {
+      "narration": "So the engineers did something remarkable. They split the affected code into pieces, moved those pieces into other parts of the memory, and rewired how everything pointed to them.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA25136",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Deep Space Network antenna"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24163",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "New DSN antenna"
+        }
+      ]
+    },
+    {
+      "narration": "Each command took about twenty-two and a half hours to arrive, and the answer just as long to come back.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23682",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Canberra Deep Space antenna"
+        }
+      ]
+    },
+    {
+      "narration": "On April 20th, 2024, Voyager 1 sent back readable health data for the first time in five months.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26275",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Voyager team celebrates, April 2024"
+        }
+      ]
+    },
+    {
+      "narration": "By June, all four of its working science instruments were sending data again.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA16734",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artist's concept"
+        }
+      ]
+    },
+    {
+      "narration": "But Voyager 1 has a problem that no software patch can fix.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA15176",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Artist's concept"
+        }
+      ],
+      "chapter": "Running out of watts"
+    },
+    {
+      "narration": "Remember those 470 watts? The plutonium decays, and the generators lose about four watts every year.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA25782",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Voyager's RTG"
+        }
+      ],
+      "stat": {
+        "value": 4,
+        "decimals": 0,
+        "suffix": " W",
+        "label": "lost every year",
+        "at_word": "four"
+      }
+    },
+    {
+      "narration": "To keep the spacecraft warm and talking, the team has been switching things off, one by one.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA15178",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Artist's concept"
+        }
+      ]
+    },
+    {
+      "narration": "In February 2025, they shut down its cosmic ray instrument. In April 2026, its low-energy charged particle experiment, after almost 49 years of work.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA22916",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Cosmic ray data",
+          "fit": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12374",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Particles from the heliosphere"
+        }
+      ]
+    },
+    {
+      "narration": "Today, just two of its science instruments are still running.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21738",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Voyager, 1977"
+        }
+      ]
+    },
+    {
+      "narration": "Engineers think at least one could keep working into the 2030s. But every year, the margin gets thinner.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13430",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Deep Space Network maintenance"
+        }
+      ]
+    },
+    {
+      "narration": "Which brings us back to November 2026.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26353",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Artist's concept, 2026"
+        }
+      ],
+      "chapter": "One light-day"
+    },
+    {
+      "narration": "On November 14th, four days before the milestone, Voyager 1 stopped sending data again. Only the carrier signal remained.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26147",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Madrid antennas arrayed"
+        }
+      ]
+    },
+    {
+      "narration": "On November 18th, at sixteen minutes past two in the morning, Pacific time, it crossed one light-day from Earth. About 16.1 billion miles.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17460",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artist's concept"
+        }
+      ],
+      "headline": "1 *LIGHT-DAY*",
+      "headline_hold": 2.4
+    },
+    {
+      "narration": "NASA confirmed the milestone from that carrier tone alone.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13562",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Goldstone antenna bearings"
+        }
+      ]
+    },
+    {
+      "narration": "Engineers reset its flight data computer and corrected settings that had gone wrong. Every try took a day to arrive, and a day to answer.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13558",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Antenna work, Goldstone"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13559",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Antenna support leg"
+        }
+      ]
+    },
+    {
+      "narration": "On December 8th, engineering data came back. What caused the failure is still unknown, and the science data is still paused.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00013",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Earth and Moon from Voyager 1, 1977",
+          "fit": true
+        }
+      ]
+    },
+    {
+      "narration": "Voyager 1 was built for a five-year trip. It has been flying for 49.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21747",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Launch, 1977"
+        }
+      ],
+      "stat": {
+        "value": 49,
+        "decimals": 0,
+        "suffix": " years",
+        "label": "and counting",
+        "at_word": "49."
+      }
+    },
+    {
+      "narration": "Someday, maybe in the 2030s, its power will run too low to answer at all.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17462",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artist's concept"
+        }
+      ]
+    },
+    {
+      "narration": "But it will keep moving. And the golden record will keep moving with it, long after the last signal fades.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14113",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "The Golden Record"
+        }
+      ]
+    },
+    {
+      "narration": "Somewhere out there, a full light-day away, it is still listening.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23645",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Earth from Voyager 1, 1990"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Voyager 1 reached one light-day (~16.1 billion mi) at 2:16 a.m. PST Nov 18 2026; no data since Nov 14; carrier signal confirmed milestone",
+      "citation": "NASA news release 26-098 (19 Nov 2026)",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    },
+    {
+      "claim": "Engineering data resumed Dec 8 2026 after FDS reset and state-vector fix; cause unknown; science data paused",
+      "citation": "NASA Voyager blog (10 Dec 2026)",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+    },
+    {
+      "claim": "Launch Sept 5 1977; overtook Voyager 2 Dec 15 1977; Jupiter closest approach Mar 5 1979 at 174,000 mi, ring + Thebe/Metis; Saturn Nov 12 1980 ~78,000 mi, five moons + new ring; three MHW-RTGs ~158 W each; most distant object Feb 17 1998 at 69.4 AU; termination shock Dec 16 2004; interstellar Aug 25 2012",
+      "citation": "NASA Science, Voyager 1 mission page",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+    },
+    {
+      "claim": "Alignment about every 175 years; Voyager 2 launched first Aug 20 1977; built to last five years; Io volcanism first seen on another body; Titan/behind-rings trajectory; Voyager 2 Uranus 1986, Neptune 1989",
+      "citation": "NASA Science, Voyager: The Planetary Voyage",
+      "url": "https://science.nasa.gov/mission/voyager/planetary-voyage"
+    },
+    {
+      "claim": "Io eruption image Mar 8 1979, spotted by JPL engineer Linda Morabito, plume >150 mi (260 km)",
+      "citation": "NASA Photojournal PIA00379, Volcanic Eruptions on Io",
+      "url": "https://science.nasa.gov/photojournal/volcanic-eruptions-on-io/"
+    },
+    {
+      "claim": "Pale Blue Dot Feb 14 1990 at 40 AU; Sagan proposed 1981; 8 years, 6 requests; Earth ~1 pixel; light 5 h 36 min old; last data May 1 1990; cameras powered down for good; first Earth-Moon image Sept 18 1977",
+      "citation": "NASA Science, 10 Things You Might Not Know About Voyager's Pale Blue Dot",
+      "url": "https://science.nasa.gov/solar-system/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/"
+    },
+    {
+      "claim": "Golden Record: 115 images, greetings in 55 languages, 90 minutes of music, committee chaired by Carl Sagan; ~40,000 years to close approach to another planetary system",
+      "citation": "NASA Science, Golden Record contents",
+      "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/images/"
+    },
+    {
+      "claim": "Nov 14 2023 readable data stopped; single FDS memory chip; code split and relocated; engineering data Apr 20 2024; ~22.5 h one-way",
+      "citation": "NASA JPL, Voyager 1 Resumes Sending Engineering Updates to Earth (Apr 2024)",
+      "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth"
+    },
+    {
+      "claim": "Science data from all four instruments again by June 2024",
+      "citation": "NASA Voyager blog, Voyager 1 Returning Science Data From All Four Instruments (13 Jun 2024)",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/05/22/voyager-1-resumes-sending-science-data-from-two-instruments"
+    },
+    {
+      "claim": "~4 W lost per year; Voyager 1 cosmic ray subsystem off Feb 25 2025; at least one instrument possibly into the 2030s",
+      "citation": "NASA, NASA Turns Off 2 Voyager Science Instruments to Extend Mission (5 Mar 2025)",
+      "url": "https://www.nasa.gov/missions/voyager-program/nasa-turns-off-2-voyager-science-instruments-to-extend-mission/"
+    },
+    {
+      "claim": "Voyager 1 LECP shut off Apr 17 2026 after almost 49 years",
+      "citation": "NASA JPL, NASA Shuts Off Instrument on Voyager 1 to Keep Spacecraft Operating (Apr 2026)",
+      "url": "https://www.jpl.nasa.gov/news/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/"
+    },
+    {
+      "claim": "Voyager 1 down to two working science instruments",
+      "citation": "Scientific American, NASA's Voyager 1 spacecraft down to just two working science instruments (Apr 2026)",
+      "url": "https://www.scientificamerican.com/article/nasas-voyager-1-spacecraft-down-to-just-two-working-science-instruments/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Voyager 1 Was Built for 5 Years. It's Still Talking.",
+      "description": "In November 2026, NASA's Voyager 1 went silent four days before becoming the first spacecraft one full light-day from Earth. This is the 49-year story of how a probe built for a five-year trip kept going: the once-in-175-years planetary alignment, the first volcano found on another world, the Titan gamble, the Pale Blue Dot, the Golden Record, the jump into interstellar space, a memory chip that died 15 billion miles away, and a power supply that shrinks every year.\n\nSources:\n- NASA news release, Voyager 1 one light-day (19 Nov 2026): https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/\n- NASA Voyager blog (10 Dec 2026): https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/\n- NASA Voyager 1 mission page: https://science.nasa.gov/mission/voyager/voyager-1/\n- NASA, The Planetary Voyage: https://science.nasa.gov/mission/voyager/planetary-voyage\n- NASA Photojournal, Volcanic Eruptions on Io: https://science.nasa.gov/photojournal/volcanic-eruptions-on-io/\n- NASA, 10 things about the Pale Blue Dot: https://science.nasa.gov/solar-system/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/\n- NASA, Golden Record contents: https://science.nasa.gov/mission/voyager/golden-record-contents/images/\n- NASA JPL (Apr 2024): https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth\n- NASA (Mar 2025): https://www.nasa.gov/missions/voyager-program/nasa-turns-off-2-voyager-science-instruments-to-extend-mission/\n- NASA JPL (Apr 2026): https://www.jpl.nasa.gov/news/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/\n\nSpacecraft renderings are artist's concepts. Some images are from Voyager 2, Galileo, Cassini and Spitzer and are labelled on screen.",
+      "tags": [
+        "voyager 1",
+        "nasa",
+        "space",
+        "science documentary",
+        "pale blue dot",
+        "golden record",
+        "interstellar",
+        "strange curve"
+      ]
+    }
+  },
+  "created_by": "long-form thread (19 Dec 2026), first long-form script; test-rendered at 8:23 before PR 16 landed",
+  "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters."
+}
