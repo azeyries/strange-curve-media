@@ -26,6 +26,54 @@ PLATFORMS = {
 }
 
 
+ATTRIBUTION = ("cc by",)  # licences whose terms require a visible credit (TASL: title, author, source, licence)
+
+
+def credits_block(report: dict, short: bool = False) -> str:
+    """Credit line for every asset whose licence requires attribution, built from the render report so
+    it can never drift from what is actually on screen."""
+    seen, out = set(), []
+    for a in report.get("assets", []):
+        lic = (a.get("license") or "").lower()
+        if not any(lic.startswith(x) for x in ATTRIBUTION) or a.get("title") in seen:
+            continue
+        seen.add(a.get("title"))
+        title = (a.get("title") or "").replace("File:", "").rsplit(".", 1)[0]
+        author = (a.get("credit") or "").split(" / ")[0]
+        out.append(f'"{title}" by {author} ({a.get("license")})' + ("" if short else f' {a.get("source_url", "")}'.rstrip()))
+    return ("Image credits: " + "; ".join(out)) if out else ""
+
+
+def with_credits(script: dict, report: dict) -> dict:
+    """Return a copy of the script whose platform copy ends with the required image credits."""
+    s = json.loads(json.dumps(script))
+    # Text disclosure of the AI narrator on every platform (TikTok and Meta accept a caption note;
+    # YouTube also gets containsSyntheticMedia, TikTok is_aigc). Cheap insurance against reach limits.
+    ai_note = "Narrated with an AI voice."
+    long_c = "\n".join(x for x in (ai_note, credits_block(report)) if x)
+    short_c = " ".join(x for x in (ai_note, credits_block(report, short=True)) if x)
+    pc = s["platform_copy"]
+    yt = pc["youtube"]
+    yt["description"] = yt["description"][: 4900 - len(long_c) - 2] + "\n\n" + long_c
+    for plat, limit in (("facebook", 5000), ("instagram", 2200), ("tiktok", 2200)):
+        if plat in pc and pc[plat].get("caption") is not None:
+            cap = pc[plat]["caption"]
+            pc[plat]["caption"] = cap[: limit - len(short_c) - 2] + "\n\n" + short_c
+    return s
+
+
+def posts_today(platform: str) -> int:
+    import csv
+    import datetime as dt
+    from .common import LOG
+    if not LOG.exists():
+        return 0
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    with open(LOG, newline="", encoding="utf-8") as f:
+        return sum(1 for r in csv.DictReader(f) if r["platform"] == platform and r["published_at"].startswith(today)
+                   and (r["status"] in ("published", "private_draft", "inbox") or r["status"].startswith("uploaded_")))
+
+
 def gates(script: dict, report: dict, cfg: dict) -> list[str]:
     problems = []
     if not report["qc"]["passed"]:
@@ -64,16 +112,21 @@ def main(argv=None):
         print("[publish] BLOCKED:", "; ".join(bad))
         return 3
     video = Path(a.video)
+    post_script = with_credits(script, report)
+    cap = cfg["publishing"].get("max_posts_per_day_per_platform", 2)
     results = {}
     for plat in cfg["publishing"]["platforms"]:
         if already_published(a.id, plat):
             print(f"[publish] {plat}: already posted, skipping (duplicate prevention)")
             continue
+        if posts_today(plat) >= cap:
+            print(f"[publish] {plat}: daily cap of {cap} reached, leaving it for the next run (avoids spam-like bursts)")
+            continue
         if a.dry_run:
             print(f"[publish] {plat}: dry run OK")
             continue
         try:
-            r = PLATFORMS[plat](video, script)
+            r = PLATFORMS[plat](video, post_script)
             log(a.id, script["title"], script["pillar"], plat, r["status"], r.get("post_id", ""), r.get("url", ""), r.get("note", ""))
             results[plat] = r
             print(f"[publish] {plat}: {r['status']} {r.get('url', '')}")

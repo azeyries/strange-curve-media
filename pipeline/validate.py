@@ -18,7 +18,10 @@ def validate(d: dict) -> list[str]:
         return errs
     if d["status"] not in STATUSES:
         errs.append(f"bad status {d['status']}")
-    if not d["scenes"] or not d["scenes"][-1].get("endcard"):
+    if d.get("style") == "v2":
+        if d["scenes"] and d["scenes"][-1].get("endcard"):
+            errs.append("v2 scripts end on a loop line, not an endcard")
+    elif not d["scenes"] or not d["scenes"][-1].get("endcard"):
         errs.append("last scene must be the endcard")
     for i, sc in enumerate(d["scenes"]):
         if not sc.get("narration"):

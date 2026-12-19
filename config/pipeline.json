@@ -1,5 +1,5 @@
 {
-  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 35, "max_seconds": 62, "max_mb": 95},
+  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 20, "max_seconds": 62, "max_mb": 95},
   "audio": {"target_lufs": -14, "lufs_tolerance": 1.5, "true_peak_max": -1.0},
   "daily": {"videos_per_day": 1, "min_queue_days": 3},
   "budget": {
@@ -10,6 +10,7 @@
   },
   "publishing": {
     "auto_publish": false,
+    "max_posts_per_day_per_platform": 2,
     "require_owner_approval_count": 5,
     "platforms": ["youtube", "facebook", "instagram", "tiktok"],
     "post_time_utc_default": "17:00"

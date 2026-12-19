@@ -23,7 +23,8 @@ def build_shots(script: dict, timing: dict, assets: list[list[dict]]) -> list[di
             d = (end - start) * weights[k] / tot
             shot = {"scene": si, "start": round(t, 3), "end": round(t + d, 3),
                     "move": spec.get("move", "zoom_in" if k % 2 == 0 else "zoom_out"),
-                    "transition": spec.get("transition", "none" if (si == 0 and k == 0) else ("zoom" if k == 0 else "flash")),
+                    "transition": spec.get("transition", "none" if (si == 0 and k == 0 or script.get("style") == "v2")
+                                            else ("zoom" if k == 0 else "flash")),
                     "fit": spec.get("fit", False), "shake": spec.get("shake", False),
                     "focusX": spec.get("focusX"), "focusY": spec.get("focusY"),
                     "label": spec.get("label") or ("Illustrative imagery" if spec.get("illustrative") else "")}

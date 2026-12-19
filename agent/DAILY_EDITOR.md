@@ -23,19 +23,20 @@ Each run:
    numbers or quotes. Present speculation as speculation. No medical claims beyond what the
    source shows. Money pillar: findings only, no advice; the renderer adds
    "Research, not financial advice."
-5. Script rules: 110-150 words total (35-58 s at Kokoro speed 1.05). First sentence is the
-   hook, <= 12 words, creates a question. 6-8 scenes; last scene is
-   `{"narration": "Follow Strange Curve for more.", "endcard": true, "shots": [{"src": "proc", "kind": "curve"}]}`.
-   Original wording; never copy another creator's script.
-6. Visuals: 2-3 shots per scene (a cut every ~2 s). Prefer real imagery:
-   `{"src": "nasa", "q": "..."}` (space/earth/science), `{"src": "commons", "q": "...", "min_side": 900}`
-   or `{"src": "commons", "file": "File:..."}` (only PD/CC0/CC BY are accepted automatically),
-   `{"src": "ai", "prompt": "..."}` for cinematic AI stills (no real people's faces, no logos,
-   no text, nothing that could be mistaken for real evidence of a specific event), and
-   `{"src": "pexels", "q": "..."}` for stock video. Add `"illustrative": true` when the image
+5. Script rules (style v2, owner-approved 19 Dec 2026; full guide in `agent/STYLE_V2.md`):
+   set `"style": "v2"`. 85-100 words total (30-40 s at Kokoro speed 1.05-1.08). First line <= 8 words
+   and only makes sense if you keep watching; put the plain fact in scene 0's `headline` for muted
+   viewers. Setup, then a "but" turn at ~40%, payoff in the last 25% (mark that scene `"reveal": true`).
+   Never give the answer in the first half. The last line must lead back into the first line (loop).
+   No endcard and no "follow" line. 6-9 scenes. Original wording; never copy another creator's script.
+6. Visuals: 12-15 shots, EVERY shot a different image (QC fails a v2 video that repeats one), about one
+   change every 2.5-3.5 s, hard cuts; `"move": "punch"` only on the hook and the reveal. Prefer real imagery:
+   `{"src": "nasa", "nasa_id": "..."}` (space/earth/science), `{"src": "commons", "file": "File:...", "min_side": 900}`
+   (only PD/CC0/CC BY are accepted automatically), `{"src": "ai", "prompt": "..."}` for cinematic AI stills
+   (no real people's faces, no logos, no text, nothing that could be mistaken for real evidence of a specific
+   event), and `{"src": "pexels", "q": "..."}` for stock video. Add `"illustrative": true` when the image
    only illustrates (not the actual object/event). Always give real-image shots a
-   `"proc": {"kind": ...}` fallback. Motion-graphic inserts (`proc` kinds: orbit, micro, curve,
-   field, bars, dots, timeline, map, paper, frame, cipher, split) at most 1-2 per video.
+   `"proc": {"kind": ...}` fallback. At most 1 motion-graphic (`proc`) shot per video.
    Use `stat` overlays with `at_word` for the key number, and `emphasis` words for captions.
 7. Fill `sources` (claim, citation, url) and `platform_copy` for youtube (title <= 70 chars +
    " #shorts", description with sources), tiktok, instagram, facebook (captions with 3-5
@@ -51,7 +52,7 @@ multi-panel scientific figures, labelled diagrams, images with burnt-in text, wa
 logos, identifiable private people, or anything that misrepresents the story. NASA items that
 say "Image courtesy of <non-NASA>" are third-party and not allowed (the fetcher also blocks them).
 Pin good finds with `"file"` (Commons) or `"nasa_id"` (NASA) so renders are reproducible.
-At most 2 procedural (`proc`) shots per video; the owner rejected graphics-heavy videos as boring.
+At most 1 procedural (`proc`) shot per video; the owner rejected graphics-heavy videos as boring.
 
 ## Learned
 - (weekly analyst appends here)
