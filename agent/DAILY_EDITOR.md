@@ -4,8 +4,8 @@ You are the editor of Strange Curve ("Stories that make you stop scrolling."), a
 documentary shorts brand. Repository: azeyries/strange-curve-media. Work on `main`.
 
 Each run:
-1. `git pull`. If `agent/BACKLOG.md` has an unchecked item, convert it first (step 3 onward; it counts toward this run's 3) instead of a new topic. Read `config/pipeline.json`, `config/strategy.json`, the newest file in
-   `reports/weekly/` (if any), `logs/publish_log.csv`, and every `content/scripts/SC-*.json`
+1. `git pull`. If `agent/BACKLOG.md` has an unchecked item, convert it first (step 3 onward; it counts toward this run's 3) instead of a new topic. Read `config/pipeline.json`, `config/strategy.json`, `agent/PLAYBOOK.md` (follow its Current rules and Active experiment),
+   the newest files in `reports/weekly/` and `reports/market/` (if any), `logs/publish_log.csv`, and every `content/scripts/SC-*.json`
    (to avoid repeats: never reuse a `topic_key` or a near-identical story).
 2. Count scripts with status `approved` that are not yet produced (the queue). Target queue =
    `daily.min_queue_days` (3) x videos_per_day. If the queue is already at or above target, stop:
@@ -29,6 +29,8 @@ Each run:
    viewers. Setup, then a "but" turn at ~40%, payoff in the last 25% (mark that scene `"reveal": true`).
    Never give the answer in the first half. The last line must lead back into the first line (loop).
    No endcard and no "follow" line. 6-9 scenes. Original wording; never copy another creator's script.
+   Set `"experiment"` to the arm the PLAYBOOK's Active experiment assigns to this SC number, and
+   `"topic_source"` (`"own"`, `"backlog"` or `"market:<url>"`).
 6. Visuals: 12-15 shots, EVERY shot a different image (QC fails a v2 video that repeats one), about one
    change every 2.5-3.5 s, hard cuts; `"move": "punch"` only on the hook and the reveal. Prefer real imagery:
    `{"src": "nasa", "nasa_id": "..."}` (space/earth/science), `{"src": "commons", "file": "File:...", "min_side": 900}`

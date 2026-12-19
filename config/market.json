@@ -1,0 +1,13 @@
+{
+  "note": "Weekly YouTube Shorts market scan (pipeline.analytics.market). Read-only YouTube Data API, ~1,100 quota units/run of the free 10,000/day. The weekly analyst may edit queries and watch_channels; keep total queries <= 12.",
+  "lookback_days": 14,
+  "region": "US",
+  "language": "en",
+  "max_duration_s": 90,
+  "queries": {
+    "science": ["science facts #shorts", "space facts #shorts", "human body facts #shorts", "weird science #shorts"],
+    "mysteries": ["unsolved mystery #shorts", "history mystery #shorts", "strange history #shorts"],
+    "money": ["money psychology #shorts", "behavioral economics #shorts", "why people spend money #shorts"]
+  },
+  "watch_channels": ["@zackdfilms"]
+}

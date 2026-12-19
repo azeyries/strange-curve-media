@@ -1,0 +1,47 @@
+# Strange Curve playbook (living rules, maintained by the weekly analyst)
+
+The daily editor follows this file on top of `agent/STYLE_V2.md`. Every rule carries its evidence
+tag so nobody mistakes a hunch for a result:
+
+- `[own n=X, p=Y]` our own posts, from `data/insights/latest.json` (only "signal" rows qualify)
+- `[market n=X]` patterns in breakout Shorts from `reports/market/` (what works for others in our niches)
+- `[research]` published studies / platform documentation
+- `[hunch]` reasoned guess, to be tested; never more than 3 hunch rules at once
+
+Rules of the game:
+1. Own data beats market data beats research beats hunches. Promote a rule only with evidence;
+   demote or delete a rule when our own signal contradicts it.
+2. One experiment at a time, one variable per experiment (see "Active experiment").
+3. Never copy another creator's script, title wording, footage or thumbnail. Market data informs
+   topics and packaging patterns only. Every fact is still verified per DAILY_EDITOR step 4.
+4. Do not chase trends that would need misleading titles, unverifiable claims, real tragedies
+   for shock value, or medical/financial advice. Compliance rules in DAILY_EDITOR and STYLE_V2 win.
+5. Keep variety: YouTube demonetises mass-produced, template-identical content (July 2026 policy).
+   No two scripts in a row with the same hook wording pattern.
+
+## Current rules
+- Retention target: average viewed >= 70% and no drop below 50% before the reveal. `[research]`
+- 30-40 s, one question, answer held to the last quarter, loop ending (STYLE_V2). `[research]`
+- Up to 1 of every 3 new scripts may take its topic from a market breakout (verified, original angle,
+  our pillar). Mark it `"topic_source": "market:<video url>"` in the script. `[hunch]`
+
+## Active experiment
+- Name: `hook_form`
+- Question: do statement hooks ("Doctors told patients the pill was fake.") beat question hooks
+  ("Why do their frames still hang?")? Why: 7 of our first 8 hooks were questions, so our data
+  cannot tell whether the question form works.
+- Arms: `hook_form:question` and `hook_form:statement`. Alternate arms script by script (odd SC
+  number = question, even = statement). Set `"experiment": "hook_form:<arm>"` in each script.
+  Everything else follows the normal rules.
+- Ends when each arm has 5+ posts that are 7+ days old (`data/insights/latest.json` comparisons for
+  feature `experiment`). Then write the result here (signal or no difference), move the winner to
+  "Current rules" if it is a signal, and start the next experiment from the queue.
+
+## Experiment queue (analyst reorders using market data)
+1. Title packaging: number in title vs no number.
+2. Length: 28-33 s vs 36-42 s.
+3. Pillar-specific hook: second person ("Your brain...") vs third person story.
+4. First-frame text: headline overlay vs no headline (muted viewers).
+
+## Results log
+- (analyst appends: date, experiment, n per arm, lift, p, decision)
