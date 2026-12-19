@@ -38,6 +38,7 @@ def http(method: str, url: str, headers: dict | None = None, data: bytes | dict 
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 body = r.read()
                 ctype = r.headers.get("Content-Type", "")
+                ctype = ctype.replace("javascript", "json")
                 return r.status, dict(r.headers), (json.loads(body) if "json" in ctype and body else body)
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace")[:800]
