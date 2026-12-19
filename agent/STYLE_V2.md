@@ -1,8 +1,7 @@
-# Style v2: "one question, held answer, loop" (proposed Dec 2026, not yet the default)
+# Style v2: "one question, held answer, loop" (default since 19 Dec 2026, owner-approved)
 
 Opt in per script with `"style": "v2"`. Test render: content/experiments/SC-0010-v2.json.
-The daily editor keeps writing v1 until the owner approves the switch; then DAILY_EDITOR.md step 5-6
-should point here.
+DAILY_EDITOR.md steps 5-6 follow this guide.
 
 Script
 - 85-100 words, 30-40 s, voice speed 1.05-1.08.

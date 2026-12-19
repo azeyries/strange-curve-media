@@ -1,39 +1,38 @@
 {
   "id": "SC-0010",
+  "style": "v2",
   "status": "approved",
   "pillar": "science",
   "topic_key": "voyager-1-one-light-day-silence-nov-dec-2026",
-  "title": "Voyager 1 is now one light-day from Earth",
-  "hook": "Even light now needs a full day to reach it.",
+  "title": "Voyager 1 won't hear you until tomorrow",
+  "hook": "It won't hear you until tomorrow.",
   "voice": {
     "id": "af_heart",
-    "speed": 1.05
+    "speed": 1.08
   },
   "emphasis": [
-    "light",
-    "full",
-    "day",
-    "Voyager",
+    "tomorrow",
+    "light-day",
+    "first",
+    "sixteen",
     "billion",
-    "1977",
-    "Neptune",
+    "four",
     "twenty",
-    "stopped",
+    "quiet",
     "carrier",
-    "command",
-    "reply",
-    "reset",
-    "December",
-    "paused",
+    "confirmed",
+    "day",
+    "answered",
     "unknown",
-    "fifty",
-    "answering"
+    "1977",
+    "listening",
+    "hello"
   ],
   "scenes": [
     {
-      "narration": "Even light now needs a full day to reach it.",
-      "headline": "ONE *LIGHT-DAY* AWAY",
-      "headline_hold": 2.4,
+      "narration": "It won't hear you until tomorrow.",
+      "headline": "1 FULL *LIGHT-DAY* AWAY",
+      "headline_hold": 2.0,
       "shots": [
         {
           "src": "nasa",
@@ -42,28 +41,13 @@
             "kind": "orbit"
           },
           "move": "punch",
-          "focusX": 0.55,
-          "focusY": 0.45,
-          "illustrative": true,
-          "shake": true
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA14111",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "zoom_in",
-          "focusX": 0.5,
-          "focusY": 0.5,
-          "illustrative": true,
-          "transition": "zoom"
+          "illustrative": true
         }
       ]
     },
     {
-      "narration": "On November 18, 2026, NASA's Voyager 1 reached one light-day from Earth: about 16.1 billion miles.",
-      "source_label": "NASA (Nov 19, 2026)",
+      "narration": "This November, Voyager 1 became the first spacecraft one full light-day from Earth. That's sixteen billion miles.",
+      "source_label": "NASA, Nov 2026",
       "stat": {
         "value": 16.1,
         "decimals": 1,
@@ -74,115 +58,101 @@
       "shots": [
         {
           "src": "nasa",
+          "nasa_id": "PIA17049",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
           "nasa_id": "PIA23645",
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_in",
-          "focusX": 0.6,
-          "focusY": 0.5
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA14111",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "pan_right",
-          "focusX": 0.45,
-          "focusY": 0.5,
-          "illustrative": true
-        }
-      ]
-    },
-    {
-      "narration": "It launched in 1977. Sunlight reaches Neptune in about four hours. It needs another twenty hours to catch Voyager.",
-      "shots": [
-        {
-          "src": "nasa",
-          "nasa_id": "PIA21746",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "zoom_in",
-          "focusX": 0.5,
-          "focusY": 0.35
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA02210",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "zoom_in",
-          "focusX": 0.5,
-          "focusY": 0.5
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA26353",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "pan_left",
-          "focusX": 0.5,
-          "focusY": 0.5,
-          "illustrative": true
-        }
-      ]
-    },
-    {
-      "narration": "But four days before the milestone, Voyager 1 stopped sending data. Only its carrier signal kept arriving. That signal is how NASA confirmed the record.",
-      "shots": [
-        {
-          "src": "nasa",
-          "nasa_id": "PIA13277",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "zoom_in",
-          "focusX": 0.5,
-          "focusY": 0.45,
-          "illustrative": true
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA23214",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "pan_right",
-          "focusX": 0.45,
-          "focusY": 0.5,
-          "illustrative": true
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA14111",
-          "proc": {
-            "kind": "orbit"
-          },
           "move": "zoom_out",
-          "focusX": 0.5,
-          "focusY": 0.5,
+          "label": "Earth seen by Voyager 1, 1990"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA04495",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
           "illustrative": true
         }
       ]
     },
     {
-      "narration": "Every command now takes a day to arrive, and a day for the reply. Engineers reset its onboard data computer and fixed misconfigured settings.",
-      "source_label": "NASA Voyager blog (Dec 10, 2026)",
+      "narration": "Sunlight reaches Neptune in four hours. It needs twenty more to catch Voyager.",
       "shots": [
         {
           "src": "nasa",
-          "nasa_id": "PIA23682",
+          "nasa_id": "PIA00046",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA02215",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "But four days before the record, Voyager went quiet.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23681",
           "proc": {
             "kind": "orbit"
           },
           "move": "zoom_in",
           "focusX": 0.45,
-          "focusY": 0.45,
+          "focusY": 0.6,
           "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "No data. Just a carrier signal, still crossing the dark. That signal is how NASA confirmed the milestone.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26147",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA25137",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Engineers reset its computer. Every attempt: one day out, one day back.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23214",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
         },
         {
           "src": "nasa",
@@ -190,91 +160,44 @@
           "proc": {
             "kind": "orbit"
           },
-          "move": "pan_left",
-          "focusX": 0.55,
-          "focusY": 0.5,
-          "illustrative": true
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA26353",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "zoom_in",
-          "focusX": 0.55,
-          "focusY": 0.45,
-          "illustrative": true
+          "move": "pan_up"
         }
       ]
     },
     {
-      "narration": "On December 8, engineering data came back. Science data is still paused, and the cause is still unknown.",
+      "narration": "On December 8th, it finally answered. What broke is still unknown.",
+      "reveal": true,
       "shots": [
         {
-          "src": "proc",
-          "kind": "timeline",
-          "events": [
-            {
-              "label": "Nov 14",
-              "sub": "data stops"
-            },
-            {
-              "label": "Nov 18",
-              "sub": "one light-day"
-            },
-            {
-              "label": "Dec 8",
-              "sub": "data returns"
-            }
-          ]
-        },
-        {
           "src": "nasa",
-          "nasa_id": "PIA23214",
+          "nasa_id": "PIA01483",
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_in",
-          "focusX": 0.5,
-          "focusY": 0.5,
-          "illustrative": true
+          "move": "punch",
+          "label": "Voyager's planets, 1977-1989"
         }
       ]
     },
     {
-      "narration": "Nearly fifty years old, and still answering. How much longer can it hold on?",
+      "narration": "Launched in 1977, it's still listening. So say hello right now.",
       "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21747",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Launch, 1977"
+        },
         {
           "src": "nasa",
           "nasa_id": "PIA14113",
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_in",
-          "focusX": 0.35,
-          "focusY": 0.5
-        },
-        {
-          "src": "nasa",
-          "nasa_id": "PIA23645",
-          "proc": {
-            "kind": "orbit"
-          },
-          "move": "zoom_out",
-          "focusX": 0.6,
-          "focusY": 0.5
-        }
-      ]
-    },
-    {
-      "narration": "Follow Strange Curve for more.",
-      "endcard": true,
-      "shots": [
-        {
-          "src": "proc",
-          "kind": "curve",
-          "transition": "white"
+          "move": "zoom_in"
         }
       ]
     }
@@ -298,7 +221,7 @@
   ],
   "platform_copy": {
     "youtube": {
-      "title": "Voyager 1 is now one light-day from Earth #shorts",
+      "title": "Voyager 1 won't hear you until tomorrow #shorts",
       "description": "On Nov 18, 2026, NASA's Voyager 1, launched in 1977, reached one light-day from Earth: about 16.1 billion miles. Four days earlier it had stopped sending data, so NASA confirmed the milestone using only its carrier signal. Each command now takes a day to arrive and a day for the reply. Engineers reset its flight data computer and corrected misconfigured settings, and engineering data returned on Dec 8. Science data is still paused and the cause is not yet known.\n\nSources:\n- NASA news release (19 Nov 2026): https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/\n- NASA Voyager blog (10 Dec 2026): https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/\n- NASA Voyager 1 mission page: https://science.nasa.gov/mission/voyager/voyager-1/\n\nImages: NASA/JPL-Caltech and NASA/KSC via the NASA Image and Video Library (PIA26353, PIA14111, PIA23645, PIA21746, PIA02210, PIA13277, PIA23214, PIA14113; PIA23682 NASA/Canberra Deep Space Communication Complex). Spacecraft renderings are artist's concepts; antenna photos are illustrative of the Deep Space Network.",
       "tags": [
         "science",
