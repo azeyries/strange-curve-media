@@ -27,3 +27,7 @@ SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T02:54:2
 SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T02:54:23+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
 SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T02:54:23+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
 SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T02:54:23+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,youtube,,,skipped,"missing secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
