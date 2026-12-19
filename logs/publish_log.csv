@@ -19,3 +19,7 @@ SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T02:53:
 SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T02:53:27+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
 SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T02:53:27+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
 SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T02:53:27+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T02:53:56+00:00,youtube,,,skipped,"missing secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T02:53:56+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T02:53:56+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T02:53:56+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
