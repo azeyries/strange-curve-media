@@ -31,3 +31,35 @@ SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-
 SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
 SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
 SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T02:56:17+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T03:41:35+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T03:41:35+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T03:41:35+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T03:41:35+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0002,"Paying by card, they bid more than double",money,2026-12-19T03:41:35+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0002,"Paying by card, they bid more than double",money,2026-12-19T03:41:35+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0002,"Paying by card, they bid more than double",money,2026-12-19T03:41:35+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0002,"Paying by card, they bid more than double",money,2026-12-19T03:41:35+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0003,Owning a mug made people value it more than double,money,2026-12-19T03:41:36+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0003,Owning a mug made people value it more than double,money,2026-12-19T03:41:36+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0003,Owning a mug made people value it more than double,money,2026-12-19T03:41:36+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0003,Owning a mug made people value it more than double,money,2026-12-19T03:41:36+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T03:41:36+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T03:41:36+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T03:41:36+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-19T03:41:36+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T03:41:36+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T03:41:36+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T03:41:36+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-19T03:41:36+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T03:41:36+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T03:41:36+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T03:41:36+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-19T03:41:36+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-19T03:41:36+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-19T03:41:36+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-19T03:41:36+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-19T03:41:36+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T03:41:36+00:00,youtube,,,error,"HTTP 401: {   ""error"": ""invalid_client"",   ""error_description"": ""The OAuth client was not found."" }",3
+SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T03:41:36+00:00,facebook,,,skipped,"missing secrets: META_PAGE_ID, META_PAGE_TOKEN",0
+SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T03:41:36+00:00,instagram,,,skipped,"missing secrets: IG_USER_ID, META_PAGE_TOKEN",0
+SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T03:41:36+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
