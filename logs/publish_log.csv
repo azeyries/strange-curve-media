@@ -151,3 +151,6 @@ SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-19
 SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T04:24:11+00:00,facebook,,,error,"HTTP 403: {""error"":{""message"":""(#200) Subject does not have permission to post videos on this target"",""type"":""OAuthException"",""code"":200,""fbtrace_id"":""ABz_hIl6yRWiNCipWaU0PCM""}}",3
 SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T04:24:11+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
 SC-0009,Does hot water really freeze faster than cold?,science,2026-12-19T04:24:11+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:32:17+00:00,facebook,,,error,"byte indices must be integers or slices, not str",3
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:32:17+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-19T04:32:17+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
