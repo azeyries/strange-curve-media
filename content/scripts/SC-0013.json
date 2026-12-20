@@ -1,7 +1,7 @@
 {
   "id": "SC-0013",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "mysteries",
   "topic_key": "voynich-manuscript-radiocarbon-1404-1438-undeciphered",
   "title": "Why can't anyone read the Voynich manuscript?",
@@ -259,5 +259,6 @@
     }
   },
   "created_by": "daily editor (new topic, 20 Dec 2026)",
-  "notes": "Verified 20 Dec 2026. Beinecke page: unidentified script, unknown author; plant, astronomical/astrological, balneological drawings; Voynich bought it 1912 from the Jesuit College at Frascati near Rome; undeciphered; 'Cryptographic approaches have failed to decipher the text, if it is indeed encoded.' (Beinecke also dates production to late 15th/16th c. on style; narration says only that radiocarbon dated the pages/parchment, which is what the test measured.) LiveScience 2011: 1404 to 1438; rules out modern forgery possibly by Voynich himself; script not found anywhere else; may be a real language or a cipher. ScienceDaily/UA: Hodgins team, four samples. No year in narration (testing reportedly 2009, announced Feb 2011). GPO: Friedman tried without success. Not used: Rudolf II 600 ducats (uncertain), Roger Bacon, gibberish-hoax theory, page count. Commons pins viewed and accepted (Beinecke scans, public domain): Voynich Manuscript (1) cover, (5), (9), (14), (20), (28), (32), (47), (60), (66), (135), (150), and File:68r.jpg (astronomical foldout, 1536x731 so min_side 700). Rejected/unavailable: File:Voynich f.79v.png and (170) (licence not accepted by fetcher). Wikimedia upload server returned frequent 429s during curation; all files are now pinned. No ai, no proc shots planned."
+  "notes": "Verified 20 Dec 2026. Beinecke page: unidentified script, unknown author; plant, astronomical/astrological, balneological drawings; Voynich bought it 1912 from the Jesuit College at Frascati near Rome; undeciphered; 'Cryptographic approaches have failed to decipher the text, if it is indeed encoded.' (Beinecke also dates production to late 15th/16th c. on style; narration says only that radiocarbon dated the pages/parchment, which is what the test measured.) LiveScience 2011: 1404 to 1438; rules out modern forgery possibly by Voynich himself; script not found anywhere else; may be a real language or a cipher. ScienceDaily/UA: Hodgins team, four samples. No year in narration (testing reportedly 2009, announced Feb 2011). GPO: Friedman tried without success. Not used: Rudolf II 600 ducats (uncertain), Roger Bacon, gibberish-hoax theory, page count. Commons pins viewed and accepted (Beinecke scans, public domain): Voynich Manuscript (1) cover, (5), (9), (14), (20), (28), (32), (47), (60), (66), (135), (150), and File:68r.jpg (astronomical foldout, 1536x731 so min_side 700). Rejected/unavailable: File:Voynich f.79v.png and (170) (licence not accepted by fetcher). Wikimedia upload server returned frequent 429s during curation; all files are now pinned. No ai, no proc shots planned.",
+  "produced_at": "2026-12-20T09:56:35+00:00"
 }

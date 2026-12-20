@@ -13,3 +13,4 @@
 {"id": "SC-0010", "title": "Voyager 1 is now one light-day from Earth", "pillar": "science", "produced_at": "2026-12-19T04:42:04+00:00", "duration": 51.262, "seconds_to_produce": 295.3, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0010", "title": "Voyager 1 won't hear you until tomorrow", "pillar": "science", "produced_at": "2026-12-19T04:48:14+00:00", "duration": 35.749, "seconds_to_produce": 200.7, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0010", "title": "Voyager 1 won't hear you until tomorrow", "pillar": "science", "produced_at": "2026-12-19T09:58:07+00:00", "duration": 35.749, "seconds_to_produce": 222.6, "qc_passed": true, "fails": 0, "warnings": 0}
+{"id": "SC-0013", "title": "Why can't anyone read the Voynich manuscript?", "pillar": "mysteries", "produced_at": "2026-12-20T09:56:35+00:00", "duration": 35.945, "seconds_to_produce": 207.2, "qc_passed": true, "fails": 0, "warnings": 0}
