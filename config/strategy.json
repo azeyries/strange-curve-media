@@ -1,9 +1,10 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-20",
   "pillar_weights": {
     "science": 0.34,
     "mysteries": 0.33,
     "money": 0.33
   },
-  "note": "Even split for the first 3 weeks; updated weekly by pipeline.analytics.weekly. W51: no published videos yet, weights unchanged."
+  "note": "Written by pipeline.analytics.weekly; read by the daily editor task.",
+  "weights_rule": "unchanged: 0 posts are 7+ days old, need 6"
 }

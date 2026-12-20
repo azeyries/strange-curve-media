@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-20",
+  "platforms": {
+    "youtube": {
+      "F4MJQIH2klM": {
+        "views": 5,
+        "likes": 1,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "eFhl1FzhHt0": {
+        "views": 7,
+        "likes": 1,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "MOy0Ww6MaPs": {
+        "views": 32,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "48y4XV1v5v8": {
+        "views": 354,
+        "likes": 8,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "EVyRV1UEges": {
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "rhT75-4LkO0": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "y_bkXkyc990": {
+        "views": 9,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "kmtp9z7N0s8": {
+        "views": 8,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "bMIqHhamtUk": {
+        "views": 187,
+        "likes": 2,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      }
+    },
+    "instagram": {},
+    "facebook": {
+      "1162101459869413": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:05 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "30193336176925251": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:05 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "1683227263542330": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:06 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "1718736266275373": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:06 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "1913212760016404": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:06 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "1704736714786871": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:06 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "1149276781071457": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:06 PST.\",\"type\":\"OAuthException\",\"cod"
+      },
+      "2308688820531487": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:07 PST.\",\"type\":\"OAuthException\",\"cod"
+      }
+    },
+    "facebook_photo": {
+      "1472496712620099_122101035939586763": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Saturday, 19-Dec-26 21:07:07 PST.\",\"code\":190,\"type\":\"OAuthExce"
+      }
+    },
+    "tiktok": {
+      "skipped": "missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN"
+    }
+  },
+  "post_index": [
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:00+00:00",
+      "platform": "youtube",
+      "post_id": "F4MJQIH2klM",
+      "url": "https://youtube.com/shorts/F4MJQIH2klM",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:03+00:00",
+      "platform": "youtube",
+      "post_id": "eFhl1FzhHt0",
+      "url": "https://youtube.com/shorts/eFhl1FzhHt0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:05+00:00",
+      "platform": "youtube",
+      "post_id": "MOy0Ww6MaPs",
+      "url": "https://youtube.com/shorts/MOy0Ww6MaPs",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:08+00:00",
+      "platform": "youtube",
+      "post_id": "48y4XV1v5v8",
+      "url": "https://youtube.com/shorts/48y4XV1v5v8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0005",
+      "topic": "13 masterpieces stolen in 81 minutes. The frames still hang",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:10+00:00",
+      "platform": "youtube",
+      "post_id": "EVyRV1UEges",
+      "url": "https://youtube.com/shorts/EVyRV1UEges",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0006",
+      "topic": "The Beale ciphers: one solved, two unbroken since 1885",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:12+00:00",
+      "platform": "youtube",
+      "post_id": "rhT75-4LkO0",
+      "url": "https://youtube.com/shorts/rhT75-4LkO0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0007",
+      "topic": "Patients knew the pills were fake. They still helped.",
+      "pillar": "science",
+      "published_at": "2026-12-19T03:52:14+00:00",
+      "platform": "youtube",
+      "post_id": "y_bkXkyc990",
+      "url": "https://youtube.com/shorts/y_bkXkyc990",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0009",
+      "topic": "Does hot water really freeze faster than cold?",
+      "pillar": "science",
+      "published_at": "2026-12-19T03:52:16+00:00",
+      "platform": "youtube",
+      "post_id": "kmtp9z7N0s8",
+      "url": "https://youtube.com/shorts/kmtp9z7N0s8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:34:14+00:00",
+      "platform": "facebook",
+      "post_id": "1162101459869413",
+      "url": "https://www.facebook.com/reel/1162101459869413",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:42:39+00:00",
+      "platform": "facebook",
+      "post_id": "30193336176925251",
+      "url": "https://www.facebook.com/reel/30193336176925251",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:42:49+00:00",
+      "platform": "facebook",
+      "post_id": "1683227263542330",
+      "url": "https://www.facebook.com/reel/1683227263542330",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:42:59+00:00",
+      "platform": "facebook",
+      "post_id": "1718736266275373",
+      "url": "https://www.facebook.com/reel/1718736266275373",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0005",
+      "topic": "13 masterpieces stolen in 81 minutes. The frames still hang",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:43:08+00:00",
+      "platform": "facebook",
+      "post_id": "1913212760016404",
+      "url": "https://www.facebook.com/reel/1913212760016404",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0006",
+      "topic": "The Beale ciphers: one solved, two unbroken since 1885",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:43:15+00:00",
+      "platform": "facebook",
+      "post_id": "1704736714786871",
+      "url": "https://www.facebook.com/reel/1704736714786871",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0007",
+      "topic": "Patients knew the pills were fake. They still helped.",
+      "pillar": "science",
+      "published_at": "2026-12-19T04:43:22+00:00",
+      "platform": "facebook",
+      "post_id": "1149276781071457",
+      "url": "https://www.facebook.com/reel/1149276781071457",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0009",
+      "topic": "Does hot water really freeze faster than cold?",
+      "pillar": "science",
+      "published_at": "2026-12-19T04:43:31+00:00",
+      "platform": "facebook",
+      "post_id": "2308688820531487",
+      "url": "https://www.facebook.com/reel/2308688820531487",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T05:53:34+00:00",
+      "platform": "facebook_photo",
+      "post_id": "1472496712620099_122101035939586763",
+      "url": "https://www.facebook.com/1472496712620099_122101035939586763",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0010",
+      "topic": "Voyager 1 won't hear you until tomorrow",
+      "pillar": "science",
+      "published_at": "2026-12-20T02:03:01+00:00",
+      "platform": "youtube",
+      "post_id": "bMIqHhamtUk",
+      "url": "https://youtube.com/shorts/bMIqHhamtUk",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    }
+  ]
+}
