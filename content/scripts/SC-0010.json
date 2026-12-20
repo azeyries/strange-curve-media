@@ -1,7 +1,7 @@
 {
   "id": "SC-0010",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "voyager-1-one-light-day-silence-nov-dec-2026",
   "title": "Voyager 1 won't hear you until tomorrow",
@@ -244,5 +244,9 @@
   },
   "created_by": "daily editor (new topic, 19 Dec 2026)",
   "notes": "Verified 19 Dec 2026 against NASA release 26-098 (19 Nov 2026): milestone 2:16 a.m. PST Nov 18; ~16.1 billion mi / 25.9 billion km; launched 1977; sunlight ~4 h to Neptune + 20 h more to Voyager 1; no science/engineering data since Nov 14, carrier signal used to confirm; 24 h each way. NASA Voyager blog 10 Dec 2026: engineering data resumed Dec 8 after FDS reset + state-vector fix; root cause unknown; mode returns no science data. 'Nearly fifty years' = release says 'more than 49 years'. Not used: unverified press claims (e.g. fix found in 1981 archives), power-loss figures. NASA pins viewed and accepted: PIA26353 + PIA14111 (artist's concepts, illustrative), PIA23645 (Pale Blue Dot Revisited, Voyager 1 image), PIA21746 (Voyager 1 launch, B/W), PIA02210 (Neptune by Voyager 2), PIA13277 + PIA23214 (Goldstone DSN, illustrative), PIA23682 (DSS43 Canberra, illustrative; that dish mainly serves Voyager 2), PIA14113 (Golden Record composite). Rejected: PIA22915 (labelled diagram), PIA17464 (sign text), NHQ202611170011/13 (identifiable visitors), PIA00452 (453 px). No ai shots; proc: timeline + endcard.",
-  "produced_at": "2026-12-19T09:58:07+00:00"
+  "produced_at": "2026-12-19T09:58:07+00:00",
+  "owner_approved": "2026-12-20T02:02:59+00:00",
+  "published": {
+    "youtube": "bMIqHhamtUk"
+  }
 }
