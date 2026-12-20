@@ -1,0 +1,263 @@
+{
+  "id": "SC-0013",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "voynich-manuscript-radiocarbon-1404-1438-undeciphered",
+  "title": "Why can't anyone read the Voynich manuscript?",
+  "hook": "Why can't anyone read this book?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "read",
+    "plants",
+    "star",
+    "nowhere",
+    "1912",
+    "forgery",
+    "1404",
+    "1438",
+    "Friedman",
+    "failed",
+    "prove",
+    "code",
+    "language",
+    "cipher",
+    "question"
+  ],
+  "scenes": [
+    {
+      "narration": "Why can't anyone read this book?",
+      "headline": "A 15TH-CENTURY BOOK *NOBODY* CAN READ",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (150).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "focusY": 0.4
+        }
+      ]
+    },
+    {
+      "narration": "Page after page of strange plants, star charts, and bathers.",
+      "source_label": "Beinecke Library, Yale (MS 408)",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (5).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:68r.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (135).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "focusY": 0.6
+        }
+      ]
+    },
+    {
+      "narration": "All written in a script found nowhere else.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (9).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.35,
+          "focusY": 0.2
+        }
+      ]
+    },
+    {
+      "narration": "A book dealer, Wilfrid Voynich, bought it near Rome in 1912.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (1).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "label": "The manuscript's vellum cover"
+        }
+      ]
+    },
+    {
+      "narration": "Many suspected a forgery. Maybe Voynich himself.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (20).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "But radiocarbon dating later put its pages between 1404 and 1438.",
+      "stat": {
+        "value": 1404,
+        "decimals": 0,
+        "suffix": "-1438",
+        "label": "radiocarbon date of the parchment",
+        "at_word": "1404"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (28).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (32).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "So it's real, and old. Codebreakers like William Friedman still failed to crack it.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (47).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "focusY": 0.25
+        },
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (60).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up"
+        }
+      ]
+    },
+    {
+      "narration": "The real problem: nobody can prove there's a code at all. It may be a language, or a cipher.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (66).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch"
+        }
+      ]
+    },
+    {
+      "narration": "And every page still asks the same question.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Voynich Manuscript (14).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Cipher manuscript (Beinecke MS 408): written in an unidentified script by an unknown author; plant, astronomical/astrological and bathing (balneological) drawings; Wilfrid Voynich bought it in 1912 from the Jesuit College at Frascati near Rome; text undeciphered; cryptographic approaches have failed, if it is indeed encoded",
+      "citation": "Beinecke Rare Book & Manuscript Library, Yale University, Voynich Manuscript (collection highlight)",
+      "url": "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+    },
+    {
+      "claim": "University of Arizona radiocarbon dating (team led by Greg Hodgins) placed the parchment in the early 15th century, 1404 to 1438, ruling out a modern forgery possibly by Voynich himself; the script has not been found anywhere else; it may be a real language or a cipher",
+      "citation": "LiveScience, Mystery Book Gives Up a Secret (11 Feb 2011), reporting the University of Arizona results",
+      "url": "https://livescience.com/12838-mystery-book-secret-110211-html.html"
+    },
+    {
+      "claim": "Radiocarbon dating by Greg Hodgins' University of Arizona team pushed the presumed age back by about a century; four samples from four pages",
+      "citation": "ScienceDaily / University of Arizona news release (10 Feb 2011)",
+      "url": "https://www.sciencedaily.com/releases/2011/02/110210153016.htm"
+    },
+    {
+      "claim": "William Friedman and many other professionals and amateurs tried without success to crack the manuscript's code, if there is one",
+      "citation": "U.S. Government Publishing Office, Govbooktalk: The World's Most Enigmatic Manuscript (18 Nov 2010)",
+      "url": "https://govbooktalk.gpo.gov/2010/11/18/the-world%e2%80%99s-most-enigmatic-manuscript/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Why can't anyone read the Voynich manuscript? #shorts",
+      "description": "The Voynich manuscript (Yale's Beinecke Library, MS 408) is full of strange plants, star charts and bathers, written in a script found nowhere else. Book dealer Wilfrid Voynich bought it near Rome in 1912, and many suspected a modern forgery. Then radiocarbon dating by a University of Arizona team placed its parchment between 1404 and 1438. Cryptographers, including William Friedman, have failed to decipher it, and nobody can prove it is a code at all: it may be a real language or a cipher.\n\nSources:\n- Beinecke Library, Yale: https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript\n- LiveScience (2011), University of Arizona dating: https://livescience.com/12838-mystery-book-secret-110211-html.html\n- ScienceDaily / University of Arizona (2011): https://www.sciencedaily.com/releases/2011/02/110210153016.htm\n- U.S. GPO Govbooktalk (2010): https://govbooktalk.gpo.gov/2010/11/18/the-world%e2%80%99s-most-enigmatic-manuscript/\n\nImages: Voynich manuscript page scans, Beinecke Rare Book & Manuscript Library, public domain via Wikimedia Commons.",
+      "tags": [
+        "mystery",
+        "voynich manuscript",
+        "history",
+        "codes",
+        "unsolved",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "A book nobody can read. Radiocarbon dating put the Voynich manuscript's parchment at 1404-1438, so it isn't a modern fake. Codebreakers like William Friedman failed, and nobody can prove there's even a code. Sources: Yale Beinecke Library; University of Arizona via LiveScience. #mystery #history #voynichmanuscript #unsolved #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why can't anyone read it?\n\nThe Voynich manuscript (Yale, Beinecke MS 408) is written in a script found nowhere else. Radiocarbon dating placed its parchment between 1404 and 1438, ruling out a modern forgery. Codebreakers including William Friedman failed, and it is still unknown whether it hides a language, a cipher, or something else.\n\nSources: Beinecke Library, Yale; University of Arizona via LiveScience (2011); U.S. GPO. Images: Beinecke Library scans, public domain.\n\n#mystery #history #voynichmanuscript #unsolved #strangecurve"
+    },
+    "facebook": {
+      "caption": "The Voynich manuscript is written in a script found nowhere else. Radiocarbon dating placed its parchment between 1404 and 1438, and codebreakers including William Friedman have failed to read it. Nobody can even prove it's a code. Sources: Beinecke Library, Yale; University of Arizona via LiveScience (2011). #mystery #history #unsolved"
+    }
+  },
+  "created_by": "daily editor (new topic, 20 Dec 2026)",
+  "notes": "Verified 20 Dec 2026. Beinecke page: unidentified script, unknown author; plant, astronomical/astrological, balneological drawings; Voynich bought it 1912 from the Jesuit College at Frascati near Rome; undeciphered; 'Cryptographic approaches have failed to decipher the text, if it is indeed encoded.' (Beinecke also dates production to late 15th/16th c. on style; narration says only that radiocarbon dated the pages/parchment, which is what the test measured.) LiveScience 2011: 1404 to 1438; rules out modern forgery possibly by Voynich himself; script not found anywhere else; may be a real language or a cipher. ScienceDaily/UA: Hodgins team, four samples. No year in narration (testing reportedly 2009, announced Feb 2011). GPO: Friedman tried without success. Not used: Rudolf II 600 ducats (uncertain), Roger Bacon, gibberish-hoax theory, page count. Commons pins viewed and accepted (Beinecke scans, public domain): Voynich Manuscript (1) cover, (5), (9), (14), (20), (28), (32), (47), (60), (66), (135), (150), and File:68r.jpg (astronomical foldout, 1536x731 so min_side 700). Rejected/unavailable: File:Voynich f.79v.png and (170) (licence not accepted by fetcher). Wikimedia upload server returned frequent 429s during curation; all files are now pinned. No ai, no proc shots planned."
+}
