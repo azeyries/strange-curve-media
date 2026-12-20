@@ -1,0 +1,252 @@
+{
+  "id": "SC-0012",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "mars-two-speeds-of-sound-perseverance-maurice-2022",
+  "title": "Mars wouldn't let a song arrive whole",
+  "hook": "Mars wouldn't let a song arrive whole.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "whole",
+    "microphones",
+    "343",
+    "240",
+    "two",
+    "speeds",
+    "faster",
+    "clacks",
+    "hum",
+    "ten",
+    "eight",
+    "swallows",
+    "bass"
+  ],
+  "scenes": [
+    {
+      "narration": "Mars wouldn't let a song arrive whole.",
+      "headline": "MARS HAS *TWO* SPEEDS OF SOUND",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24542",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "Perseverance and Ingenuity, 2021"
+        }
+      ]
+    },
+    {
+      "narration": "In 2021, NASA's Perseverance rover brought microphones to Mars.",
+      "source_label": "NASA/JPL, 2022",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24166",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Microphone testing at JPL"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26344",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "On Earth, sound moves about 343 meters a second. On Mars, about 240.",
+      "stat": {
+        "value": 240,
+        "decimals": 0,
+        "suffix": " m/s",
+        "label": "speed of sound on Mars",
+        "at_word": "240"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24600",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Seen from Ingenuity, 10 m up"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23239",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Jezero Crater from orbit"
+        }
+      ]
+    },
+    {
+      "narration": "Thinner air, slower sound. Simple enough.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23202",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Sunset seen by InSight"
+        }
+      ]
+    },
+    {
+      "narration": "But Mars has two speeds of sound.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA26574",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Its laser's high-pitched clacks traveled faster than its helicopter's low hum.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24208",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "SuperCam, before launch"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24127",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Above about 240 hertz, sound travels roughly ten meters a second faster.",
+      "stat": {
+        "value": 10,
+        "decimals": 0,
+        "prefix": "+",
+        "suffix": " m/s",
+        "label": "high pitches, above ~240 Hz",
+        "at_word": "ten"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23882",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Ingenuity flight model"
+        }
+      ]
+    },
+    {
+      "narration": "So high notes race ahead. Yet at about eight meters, the thin air swallows them completely.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24765",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "focusY": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "Play music there, and only the bass keeps going.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA19400",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "label": "Sunset seen by Curiosity"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On Earth sound typically travels at 343 m/s; on Mars low-pitched sounds travel at about 240 m/s and higher-pitched sounds at about 250 m/s; on Mars sound falters at about 8 m (26 ft), with high-pitched sounds lost completely at that distance; Perseverance carries two microphones; recordings include SuperCam laser zaps and the Ingenuity helicopter",
+      "citation": "NASA JPL news, What Sounds Captured by NASA's Perseverance Rover Reveal About Mars (1 Apr 2022)",
+      "url": "https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/"
+    },
+    {
+      "claim": "Two distinct values for the speed of sound, about 10 m/s apart, below and above 240 Hz",
+      "citation": "Maurice, S. et al. (2022). In situ recording of Mars soundscape. Nature 605 (26 May 2022). doi:10.1038/s41586-022-04679-0",
+      "url": "https://doi.org/10.1038/s41586-022-04679-0"
+    },
+    {
+      "claim": "Approximately 240 m/s for frequencies below 240 Hz and 250 m/s above; high frequencies attenuated very quickly even at short distances",
+      "citation": "CNRS press release, Perseverance records the first ever sounds from Mars (1 Apr 2022)",
+      "url": "https://www.cnrs.fr/en/perseverance-records-first-ever-sounds-mars"
+    },
+    {
+      "claim": "The higher-pitched clacks of the laser zapping rocks travel slightly faster than the lower-pitched hum of the Ingenuity helicopter",
+      "citation": "Science News, Mars has two speeds of sound (2022)",
+      "url": "https://sciencenews.org/?p=3112571"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Mars has two speeds of sound #shorts",
+      "description": "NASA's Perseverance rover carried microphones to Mars. On Earth, sound typically travels about 343 meters per second. On Mars, low-pitched sounds travel about 240 m/s and higher-pitched sounds about 250 m/s: two speeds of sound, split at roughly 240 hertz. SuperCam's laser clacks travelled slightly faster than the low hum of the Ingenuity helicopter. But Mars' thin carbon dioxide air also fades sound fast: NASA says sound falters at about 8 meters, and high-pitched sounds are lost completely at that distance.\n\nSources:\n- NASA JPL (1 Apr 2022): https://www.jpl.nasa.gov/news/what-sounds-captured-by-nasas-perseverance-rover-reveal-about-mars/\n- Maurice et al., Nature 605 (2022), In situ recording of Mars soundscape: https://doi.org/10.1038/s41586-022-04679-0\n- CNRS press release (1 Apr 2022): https://www.cnrs.fr/en/perseverance-records-first-ever-sounds-mars\n\nImages: NASA/JPL-Caltech and partners via the NASA Image and Video Library (PIA24542, PIA24166, PIA26344, PIA24600, PIA23239, PIA23202, PIA26574, PIA24208, PIA24127, PIA23882, PIA24765, PIA19400). PIA24127 is an illustration; PIA19400 (Curiosity) is illustrative of a Martian sunset.",
+      "tags": [
+        "science",
+        "mars",
+        "space",
+        "nasa",
+        "perseverance",
+        "sound",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Mars has two speeds of sound. Perseverance's microphones showed low pitches move about 240 m/s and high pitches about 250 m/s. But at around 8 meters, the high notes are gone completely. Sources: NASA JPL (2022); Maurice et al., Nature (2022). #mars #space #science #nasa #didyouknow"
+    },
+    "instagram": {
+      "caption": "Two speeds of sound.\n\nOn Mars, sounds below about 240 Hz travel ~240 m/s, higher pitches ~250 m/s (Earth: ~343 m/s). The thin CO2 air also drains sound fast: NASA says it falters at about 8 m, and high-pitched sounds are lost completely at that distance.\n\nSources: NASA JPL (1 Apr 2022); Maurice et al., Nature 605 (2022); CNRS. Images: NASA/JPL-Caltech (credits in YouTube description).\n\n#mars #space #science #nasa #strangecurve"
+    },
+    "facebook": {
+      "caption": "Mars has two speeds of sound. NASA's Perseverance microphones showed low-pitched sounds travel about 240 m/s and higher pitches about 250 m/s, while on Earth sound moves about 343 m/s. And at about 8 meters, Mars' thin air swallows high-pitched sounds completely. Sources: NASA JPL (2022); Maurice et al., Nature (2022). #mars #space #science"
+    }
+  },
+  "created_by": "daily editor (new topic, 20 Dec 2026)",
+  "notes": "Verified 20 Dec 2026. NASA JPL 1 Apr 2022 (verbatim): 'On Earth, sounds typically travel at 767 mph (343 meters per second). But on Mars, low-pitched sounds travel at about 537 mph (240 meters per second), while higher-pitched sounds move at 559 mph (250 meters per second)'; 'on Mars, it falters at just 26 feet (8 meters), with high-pitched sounds being lost completely at that distance.' Nature abstract: 'two distinct values for the speed of sound that are about 10 m s-1 apart below and above 240 Hz'. CNRS footnote: ~240 m/s below 240 Hz, 250 m/s above. Science News: laser clacks travel slightly faster than Ingenuity's hum. 'High notes race ahead' is a direct consequence of the faster speed (not a separate claim). Last line (only the bass keeps going) leads back into the hook. Not used: music/listening claims (no source discusses music), Ingenuity 84 Hz figure. NASA pins viewed and accepted: PIA24542, PIA24166, PIA26344, PIA24600, PIA23239, PIA23202, PIA26574, PIA24208, PIA24127 (illustration), PIA23882, PIA24765, PIA19400 (Curiosity sunset, illustrative). Rejected: PIA24932 (label text), PIA24749/PIA24936 (scale bars), PIA24665 (burnt-in filename text), PIA24207 (text on hardware), PIA24935/PIA25739/PIA25172/PIA00783/PIA24921 (strip panoramas, too thin for 9:16), PIA24592 (640 px). No ai shots, no proc shots planned."
+}
