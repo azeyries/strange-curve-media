@@ -118,6 +118,7 @@ def main(argv=None):
     post_script = with_credits(script, report)
     cap = cfg["publishing"].get("max_posts_per_day_per_platform", 2)
     results = {}
+    failed: list[str] = []
     # long-form is YouTube only (ad revenue path); Shorts go everywhere
     platforms = ["youtube"] if script.get("format") == "long" else cfg["publishing"]["platforms"]
     for plat in platforms:
@@ -141,11 +142,16 @@ def main(argv=None):
         except Exception as e:  # keep going on other platforms
             log(a.id, script["title"], script["pillar"], plat, "error", error=str(e), retries=3)
             print(f"::error::[publish] {plat} failed: {str(e)[:300]}")
+            if plat in ("facebook", "instagram") and '"code":190' in str(e):
+                print("::error::Meta token expired or invalid. Replace the META_PAGE_TOKEN secret (steps in scripts/check_meta_token.py).")
+            failed.append(plat)
     if results:
         script["status"] = "published"
         script.setdefault("published", {}).update({k: v.get("post_id") for k, v in results.items()})
         save_json(sp, script)
-    return 0
+    # A failed upload must turn the workflow red (successes above are already saved and deduped, so a re-run
+    # only retries what failed). Before this, an expired token left the run green and posts silently missing.
+    return 4 if failed else 0
 
 
 if __name__ == "__main__":
