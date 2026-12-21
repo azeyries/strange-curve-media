@@ -1,0 +1,241 @@
+{
+  "id": "SC-0016",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "mary-celeste-1872-abandoned-conan-doyle-jephson-myth",
+  "title": "The Mary Celeste story you know is partly fiction",
+  "hook": "Ten people vanished. Their ship kept drifting.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "vanished",
+    "drifting",
+    "1872",
+    "adrift",
+    "Nobody",
+    "1,700",
+    "alcohol",
+    "gone",
+    "lifeboat",
+    "real",
+    "1884",
+    "survivor",
+    "fiction",
+    "Doyle",
+    "Marie"
+  ],
+  "scenes": [
+    {
+      "narration": "Ten people vanished. Their ship kept drifting.",
+      "headline": "1872: THE *MARY CELESTE* FOUND EMPTY",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Mary Celeste engraving.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "label": "The Mary Celeste, engraving"
+        }
+      ]
+    },
+    {
+      "narration": "December 1872. Sailors from the Dei Gratia spot a ship adrift near the Azores.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Jens Thielsen Locher - Seascape with a sailing ship (1861).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Clement Drew - The American brigantine M Louisa Miller off the coast of Maine, 1866.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It's the Mary Celeste. Sails partly set. Nobody aboard.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Mary Celeste as Amazon in 1861.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "The same ship in 1861, then named Amazon"
+        }
+      ]
+    },
+    {
+      "narration": "She was carrying about 1,700 barrels of alcohol.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Joseph Cartwright - Single Brigantine, Sails Furled - B1984.21.5 - Yale Center for British Art.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Captain Briggs, his wife, their two-year-old daughter and seven crew were gone. So was a lifeboat.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Lap desk of Captain Benjamin Briggs from the Mary Celeste (PEM M6557) 01.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Captain Briggs's lap desk, Peabody Essex Museum"
+        },
+        {
+          "src": "commons",
+          "file": "File:Lap desk of Captain Benjamin Briggs from the Mary Celeste (PEM M6557) 02.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "focusY": 0.6
+        },
+        {
+          "src": "commons",
+          "file": "File:Jacob Petersen - St Thomas af København - 1836.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But the version most people remember isn't the real one.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Richard Hünten Schonerbrigg und Dampfer bei ruhiger See.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 1884, a magazine story claimed to be a survivor's true account.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:J Habakuk Jephsons Statement page 11 (cropped).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Illustration from the 1884 story"
+        }
+      ]
+    },
+    {
+      "narration": "It was fiction, by a young Arthur Conan Doyle. Even its misspelled name, Marie Celeste, stuck.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Conan doyle.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusY": 0.3,
+          "label": "Arthur Conan Doyle"
+        }
+      ]
+    },
+    {
+      "narration": "The real record says only this:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:The brigantine Mercedes - 1886.png",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "On 4 December 1872 the crew of the brigantine Dei Gratia sighted a ship adrift in the Atlantic near the Azores; aboard had been Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia and a crew of seven; around 1,700 barrels of alcohol; sails partially set; a boat normally stowed over the main hatch was missing; Conan Doyle's story claimed to be a true account by the only survivor and is riddled with inaccuracies; the misspelling 'Marie Celeste' is one of the most persistent myths",
+      "citation": "Royal Museums Greenwich, The mystery of the Mary Celeste",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+    },
+    {
+      "claim": "Found 4 December 1872 carrying 1,700 barrels of alcohol; Conan Doyle's 'J. Habakuk Jephson's Statement' published anonymously in the Cornhill Magazine in 1884, his first work in a major publication, uses the name 'Marie Celeste'; the crew's fate is still debated",
+      "citation": "History Today, The Mary Celeste: 'A curiosity that has never been satisfied'",
+      "url": "https://www.historytoday.com/mary-celeste-curiosity-has-never-been-satisfied"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "The Mary Celeste story you know is partly fiction #shorts",
+      "description": "On 4 December 1872, sailors from the Dei Gratia found the Mary Celeste adrift near the Azores, sails partly set, carrying about 1,700 barrels of alcohol. Captain Benjamin Briggs, his wife, their two-year-old daughter and seven crew were gone, along with a boat. In 1884 a magazine story claiming to be a survivor's true account made the case famous. It was fiction by a young Arthur Conan Doyle, and its misspelling, 'Marie Celeste', still sticks. What happened to the ten people is unknown.\n\nSources:\n- Royal Museums Greenwich: https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste\n- History Today: https://www.historytoday.com/mary-celeste-curiosity-has-never-been-satisfied\n\nImages: Wikimedia Commons, public domain and CC0 (Mary Celeste engraving and 1861 painting; Captain Briggs's lap desk, Peabody Essex Museum; other ship paintings are illustrative, not the Mary Celeste).",
+      "tags": [
+        "mary celeste",
+        "mystery",
+        "history",
+        "ghost ship",
+        "conan doyle",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "December 1872: the Mary Celeste is found adrift, nobody aboard. The version most people know came from an 1884 'survivor's account' that was really fiction by a young Arthur Conan Doyle. Sources: Royal Museums Greenwich; History Today. #mystery #history #maryceleste #ghostship #didyouknow"
+    },
+    "instagram": {
+      "caption": "Ten people vanished. Their ship kept drifting.\n\nThe Mary Celeste was found adrift near the Azores in December 1872. Captain Briggs, his wife, their daughter and seven crew were never found. The story most people remember, and the misspelled name 'Marie Celeste', came from an 1884 tale by a young Arthur Conan Doyle.\n\nSources: Royal Museums Greenwich; History Today. Images: public domain/CC0 via Wikimedia Commons; some ships are illustrative.\n\n#mystery #history #maryceleste #ghostship #strangecurve"
+    },
+    "facebook": {
+      "caption": "The Mary Celeste was found adrift in December 1872 with nobody aboard. The version most people know, even the name 'Marie Celeste', came from an 1884 story by a young Arthur Conan Doyle. Sources: Royal Museums Greenwich; History Today. #mystery #history #ghostship"
+    }
+  },
+  "created_by": "daily editor (new topic, 21 Dec 2026)",
+  "notes": "Verified 21 Dec 2026. RMG: 4 Dec 1872, Dei Gratia, near the Azores, Briggs + wife Sarah + daughter Sophia (2) + crew of seven = 10 people, ~1,700 barrels of high-grade alcohol, sails partially set, missing boat, Doyle's story 'claiming to be a true account by the only survivor' and 'riddled with factual inaccuracies', 'Marie Celeste' misspelling persistent. History Today: Cornhill Magazine 1884, anonymous, Doyle's first major publication, uses 'Marie Celeste'. Not used: half-eaten meals / warm tea (could not verify source), theories (alcohol vapour, insurance scam) to keep one question. 'A young' Doyle: born 1859, so 24 when it ran. Commons pins viewed, all PD or CC0: Mary Celeste engraving, Mary Celeste as Amazon in 1861, lap desk 01/02 (CC0, PEM; 02 cropped right to avoid the museum label), Jephson page 11 illustration, Conan doyle.jpg; illustrative ship paintings (Locher 1861, Drew 1866, Cartwright, Petersen 1836, Hunten, Mercedes 1886) marked illustrative and said so in descriptions. Rejected: NYTimes 1873 clipping (all text), Briggs family portraits (334 px and smaller), Gibraltar stamp. Wikimedia 429s during curation."
+}
