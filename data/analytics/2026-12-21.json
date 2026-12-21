@@ -1,0 +1,1226 @@
+{
+  "date": "2026-12-21",
+  "platforms": {
+    "youtube": {
+      "F4MJQIH2klM": {
+        "views": 5,
+        "likes": 1,
+        "comments": 0,
+        "avg_view_s": 46,
+        "avg_view_pct": 101.22,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "eFhl1FzhHt0": {
+        "views": 80,
+        "likes": 1,
+        "comments": 0,
+        "avg_view_s": 43,
+        "avg_view_pct": 99.33,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "MOy0Ww6MaPs": {
+        "views": 42,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_s": 22,
+        "avg_view_pct": 47.37,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": [
+          [
+            0.01,
+            1.0769
+          ],
+          [
+            0.02,
+            1.0769
+          ],
+          [
+            0.03,
+            1
+          ],
+          [
+            0.04,
+            1
+          ],
+          [
+            0.05,
+            1
+          ],
+          [
+            0.06,
+            1
+          ],
+          [
+            0.07,
+            1
+          ],
+          [
+            0.08,
+            1
+          ],
+          [
+            0.09,
+            1
+          ],
+          [
+            0.1,
+            1
+          ],
+          [
+            0.11,
+            1
+          ],
+          [
+            0.12,
+            0.9231
+          ],
+          [
+            0.13,
+            0.8462000000000001
+          ],
+          [
+            0.14,
+            0.6923
+          ],
+          [
+            0.15,
+            0.6154
+          ],
+          [
+            0.16,
+            0.5385
+          ],
+          [
+            0.17,
+            0.5385
+          ],
+          [
+            0.18,
+            0.5385
+          ],
+          [
+            0.19,
+            0.5385
+          ],
+          [
+            0.2,
+            0.5385
+          ],
+          [
+            0.21,
+            0.5385
+          ],
+          [
+            0.22,
+            0.5385
+          ],
+          [
+            0.23,
+            0.5385
+          ],
+          [
+            0.24,
+            0.46149999999999997
+          ],
+          [
+            0.25,
+            0.46149999999999997
+          ],
+          [
+            0.26,
+            0.46149999999999997
+          ],
+          [
+            0.27,
+            0.46149999999999997
+          ],
+          [
+            0.28,
+            0.46149999999999997
+          ],
+          [
+            0.29,
+            0.46149999999999997
+          ],
+          [
+            0.3,
+            0.46149999999999997
+          ],
+          [
+            0.31,
+            0.46149999999999997
+          ],
+          [
+            0.32,
+            0.46149999999999997
+          ],
+          [
+            0.33,
+            0.46149999999999997
+          ],
+          [
+            0.34,
+            0.46149999999999997
+          ],
+          [
+            0.35,
+            0.46149999999999997
+          ],
+          [
+            0.36,
+            0.46149999999999997
+          ],
+          [
+            0.37,
+            0.46149999999999997
+          ],
+          [
+            0.38,
+            0.46149999999999997
+          ],
+          [
+            0.39,
+            0.46149999999999997
+          ],
+          [
+            0.4,
+            0.46149999999999997
+          ],
+          [
+            0.41,
+            0.46149999999999997
+          ],
+          [
+            0.42,
+            0.46149999999999997
+          ],
+          [
+            0.43,
+            0.46149999999999997
+          ],
+          [
+            0.44,
+            0.46149999999999997
+          ],
+          [
+            0.45,
+            0.46149999999999997
+          ],
+          [
+            0.46,
+            0.46149999999999997
+          ],
+          [
+            0.47,
+            0.46149999999999997
+          ],
+          [
+            0.48,
+            0.46149999999999997
+          ],
+          [
+            0.49,
+            0.46149999999999997
+          ],
+          [
+            0.5,
+            0.46149999999999997
+          ],
+          [
+            0.51,
+            0.46149999999999997
+          ],
+          [
+            0.52,
+            0.46149999999999997
+          ],
+          [
+            0.53,
+            0.46149999999999997
+          ],
+          [
+            0.54,
+            0.46149999999999997
+          ],
+          [
+            0.55,
+            0.46149999999999997
+          ],
+          [
+            0.56,
+            0.46149999999999997
+          ],
+          [
+            0.57,
+            0.46149999999999997
+          ],
+          [
+            0.58,
+            0.46149999999999997
+          ],
+          [
+            0.59,
+            0.46149999999999997
+          ],
+          [
+            0.6,
+            0.46149999999999997
+          ],
+          [
+            0.61,
+            0.3846
+          ],
+          [
+            0.62,
+            0.3846
+          ],
+          [
+            0.63,
+            0.3846
+          ],
+          [
+            0.64,
+            0.3846
+          ],
+          [
+            0.65,
+            0.3846
+          ],
+          [
+            0.66,
+            0.3846
+          ],
+          [
+            0.67,
+            0.3846
+          ],
+          [
+            0.68,
+            0.3846
+          ],
+          [
+            0.69,
+            0.3846
+          ],
+          [
+            0.7,
+            0.3846
+          ],
+          [
+            0.71,
+            0.3846
+          ],
+          [
+            0.72,
+            0.3846
+          ],
+          [
+            0.73,
+            0.3846
+          ],
+          [
+            0.74,
+            0.3846
+          ],
+          [
+            0.75,
+            0.3846
+          ],
+          [
+            0.76,
+            0.3846
+          ],
+          [
+            0.77,
+            0.3846
+          ],
+          [
+            0.78,
+            0.3846
+          ],
+          [
+            0.79,
+            0.3846
+          ],
+          [
+            0.8,
+            0.3846
+          ],
+          [
+            0.81,
+            0.3846
+          ],
+          [
+            0.82,
+            0.3846
+          ],
+          [
+            0.83,
+            0.3846
+          ],
+          [
+            0.84,
+            0.3846
+          ],
+          [
+            0.85,
+            0.3846
+          ],
+          [
+            0.86,
+            0.3846
+          ],
+          [
+            0.87,
+            0.3846
+          ],
+          [
+            0.88,
+            0.3846
+          ],
+          [
+            0.89,
+            0.3846
+          ],
+          [
+            0.9,
+            0.3846
+          ],
+          [
+            0.91,
+            0.3846
+          ],
+          [
+            0.92,
+            0.3846
+          ],
+          [
+            0.93,
+            0.3846
+          ],
+          [
+            0.94,
+            0.3846
+          ],
+          [
+            0.95,
+            0.3846
+          ],
+          [
+            0.96,
+            0.3846
+          ],
+          [
+            0.97,
+            0.3846
+          ],
+          [
+            0.98,
+            0.3846
+          ],
+          [
+            0.99,
+            0.3846
+          ],
+          [
+            1,
+            0.3846
+          ]
+        ]
+      },
+      "48y4XV1v5v8": {
+        "views": 371,
+        "likes": 8,
+        "comments": 0,
+        "avg_view_s": 29,
+        "avg_view_pct": 57.66,
+        "subs_gained": 3,
+        "shares": 0,
+        "retention_curve": [
+          [
+            0.01,
+            1.2981
+          ],
+          [
+            0.02,
+            1.2422
+          ],
+          [
+            0.03,
+            1.205
+          ],
+          [
+            0.04,
+            1.1677
+          ],
+          [
+            0.05,
+            1.1491
+          ],
+          [
+            0.06,
+            1.1429
+          ],
+          [
+            0.07,
+            1.1179999999999999
+          ],
+          [
+            0.08,
+            1.0994
+          ],
+          [
+            0.09,
+            1.0683
+          ],
+          [
+            0.1,
+            0.9814
+          ],
+          [
+            0.11,
+            0.8634000000000001
+          ],
+          [
+            0.12,
+            0.8261
+          ],
+          [
+            0.13,
+            0.7826000000000001
+          ],
+          [
+            0.14,
+            0.7702
+          ],
+          [
+            0.15,
+            0.7515999999999999
+          ],
+          [
+            0.16,
+            0.7081000000000001
+          ],
+          [
+            0.17,
+            0.6894
+          ],
+          [
+            0.18,
+            0.6894
+          ],
+          [
+            0.19,
+            0.6646
+          ],
+          [
+            0.2,
+            0.6646
+          ],
+          [
+            0.21,
+            0.6646
+          ],
+          [
+            0.22,
+            0.6584
+          ],
+          [
+            0.23,
+            0.6397999999999999
+          ],
+          [
+            0.24,
+            0.6397999999999999
+          ],
+          [
+            0.25,
+            0.6397999999999999
+          ],
+          [
+            0.26,
+            0.6335000000000001
+          ],
+          [
+            0.27,
+            0.6273
+          ],
+          [
+            0.28,
+            0.6211
+          ],
+          [
+            0.29,
+            0.6149
+          ],
+          [
+            0.3,
+            0.6149
+          ],
+          [
+            0.31,
+            0.6149
+          ],
+          [
+            0.32,
+            0.6025
+          ],
+          [
+            0.33,
+            0.5963
+          ],
+          [
+            0.34,
+            0.5963
+          ],
+          [
+            0.35,
+            0.5963
+          ],
+          [
+            0.36,
+            0.5839
+          ],
+          [
+            0.37,
+            0.5652
+          ],
+          [
+            0.38,
+            0.5589999999999999
+          ],
+          [
+            0.39,
+            0.5528
+          ],
+          [
+            0.4,
+            0.5528
+          ],
+          [
+            0.41,
+            0.5528
+          ],
+          [
+            0.42,
+            0.5528
+          ],
+          [
+            0.43,
+            0.5528
+          ],
+          [
+            0.44,
+            0.5528
+          ],
+          [
+            0.45,
+            0.5528
+          ],
+          [
+            0.46,
+            0.5466
+          ],
+          [
+            0.47,
+            0.5466
+          ],
+          [
+            0.48,
+            0.5466
+          ],
+          [
+            0.49,
+            0.5466
+          ],
+          [
+            0.5,
+            0.5466
+          ],
+          [
+            0.51,
+            0.5404
+          ],
+          [
+            0.52,
+            0.5342
+          ],
+          [
+            0.53,
+            0.528
+          ],
+          [
+            0.54,
+            0.528
+          ],
+          [
+            0.55,
+            0.5155
+          ],
+          [
+            0.56,
+            0.5093
+          ],
+          [
+            0.57,
+            0.5031
+          ],
+          [
+            0.58,
+            0.49689999999999995
+          ],
+          [
+            0.59,
+            0.4907
+          ],
+          [
+            0.6,
+            0.4783
+          ],
+          [
+            0.61,
+            0.4783
+          ],
+          [
+            0.62,
+            0.4783
+          ],
+          [
+            0.63,
+            0.47200000000000003
+          ],
+          [
+            0.64,
+            0.4658
+          ],
+          [
+            0.65,
+            0.4658
+          ],
+          [
+            0.66,
+            0.4596
+          ],
+          [
+            0.67,
+            0.4596
+          ],
+          [
+            0.68,
+            0.4596
+          ],
+          [
+            0.69,
+            0.4596
+          ],
+          [
+            0.7,
+            0.4596
+          ],
+          [
+            0.71,
+            0.4596
+          ],
+          [
+            0.72,
+            0.4596
+          ],
+          [
+            0.73,
+            0.4534
+          ],
+          [
+            0.74,
+            0.4534
+          ],
+          [
+            0.75,
+            0.4534
+          ],
+          [
+            0.76,
+            0.4534
+          ],
+          [
+            0.77,
+            0.4472
+          ],
+          [
+            0.78,
+            0.4472
+          ],
+          [
+            0.79,
+            0.4472
+          ],
+          [
+            0.8,
+            0.441
+          ],
+          [
+            0.81,
+            0.441
+          ],
+          [
+            0.82,
+            0.441
+          ],
+          [
+            0.83,
+            0.43479999999999996
+          ],
+          [
+            0.84,
+            0.4286
+          ],
+          [
+            0.85,
+            0.41609999999999997
+          ],
+          [
+            0.86,
+            0.41609999999999997
+          ],
+          [
+            0.87,
+            0.40369999999999995
+          ],
+          [
+            0.88,
+            0.3975
+          ],
+          [
+            0.89,
+            0.3789
+          ],
+          [
+            0.9,
+            0.37270000000000003
+          ],
+          [
+            0.91,
+            0.3665
+          ],
+          [
+            0.92,
+            0.3665
+          ],
+          [
+            0.93,
+            0.3665
+          ],
+          [
+            0.94,
+            0.3665
+          ],
+          [
+            0.95,
+            0.3665
+          ],
+          [
+            0.96,
+            0.3665
+          ],
+          [
+            0.97,
+            0.3665
+          ],
+          [
+            0.98,
+            0.3602
+          ],
+          [
+            0.99,
+            0.34159999999999996
+          ],
+          [
+            1,
+            0.34159999999999996
+          ]
+        ]
+      },
+      "EVyRV1UEges": {
+        "views": 128,
+        "likes": 3,
+        "comments": 0,
+        "avg_view_s": 44,
+        "avg_view_pct": 103.71,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "rhT75-4LkO0": {
+        "views": 79,
+        "likes": 5,
+        "comments": 0,
+        "avg_view_s": 42,
+        "avg_view_pct": 71.28,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "y_bkXkyc990": {
+        "views": 52,
+        "likes": 3,
+        "comments": 0,
+        "avg_view_s": 39,
+        "avg_view_pct": 87.86,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "kmtp9z7N0s8": {
+        "views": 800,
+        "likes": 21,
+        "comments": 0,
+        "avg_view_s": 44,
+        "avg_view_pct": 84.38,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "bMIqHhamtUk": {
+        "views": 240,
+        "likes": 4,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "581g0XJM4e8": {
+        "views": 493,
+        "likes": 10,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      },
+      "cNKuymGGVCU": {
+        "views": 226,
+        "likes": 3,
+        "comments": 0,
+        "avg_view_s": 0,
+        "avg_view_pct": 0,
+        "subs_gained": 0,
+        "shares": 0,
+        "retention_curve": []
+      }
+    },
+    "instagram": {},
+    "facebook": {
+      "1162101459869413": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "30193336176925251": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1683227263542330": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1718736266275373": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1913212760016404": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1704736714786871": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1149276781071457": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "2308688820531487": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1151588300843269": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1464808838967416": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      }
+    },
+    "facebook_photo": {
+      "1472496712620099_122101035939586763": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps"
+      }
+    },
+    "tiktok": {
+      "skipped": "missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN"
+    }
+  },
+  "post_index": [
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:00+00:00",
+      "platform": "youtube",
+      "post_id": "F4MJQIH2klM",
+      "url": "https://youtube.com/shorts/F4MJQIH2klM",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:03+00:00",
+      "platform": "youtube",
+      "post_id": "eFhl1FzhHt0",
+      "url": "https://youtube.com/shorts/eFhl1FzhHt0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:05+00:00",
+      "platform": "youtube",
+      "post_id": "MOy0Ww6MaPs",
+      "url": "https://youtube.com/shorts/MOy0Ww6MaPs",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:08+00:00",
+      "platform": "youtube",
+      "post_id": "48y4XV1v5v8",
+      "url": "https://youtube.com/shorts/48y4XV1v5v8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0005",
+      "topic": "13 masterpieces stolen in 81 minutes. The frames still hang",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:10+00:00",
+      "platform": "youtube",
+      "post_id": "EVyRV1UEges",
+      "url": "https://youtube.com/shorts/EVyRV1UEges",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0006",
+      "topic": "The Beale ciphers: one solved, two unbroken since 1885",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:12+00:00",
+      "platform": "youtube",
+      "post_id": "rhT75-4LkO0",
+      "url": "https://youtube.com/shorts/rhT75-4LkO0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0007",
+      "topic": "Patients knew the pills were fake. They still helped.",
+      "pillar": "science",
+      "published_at": "2026-12-19T03:52:14+00:00",
+      "platform": "youtube",
+      "post_id": "y_bkXkyc990",
+      "url": "https://youtube.com/shorts/y_bkXkyc990",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0009",
+      "topic": "Does hot water really freeze faster than cold?",
+      "pillar": "science",
+      "published_at": "2026-12-19T03:52:16+00:00",
+      "platform": "youtube",
+      "post_id": "kmtp9z7N0s8",
+      "url": "https://youtube.com/shorts/kmtp9z7N0s8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:34:14+00:00",
+      "platform": "facebook",
+      "post_id": "1162101459869413",
+      "url": "https://www.facebook.com/reel/1162101459869413",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:42:39+00:00",
+      "platform": "facebook",
+      "post_id": "30193336176925251",
+      "url": "https://www.facebook.com/reel/30193336176925251",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:42:49+00:00",
+      "platform": "facebook",
+      "post_id": "1683227263542330",
+      "url": "https://www.facebook.com/reel/1683227263542330",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:42:59+00:00",
+      "platform": "facebook",
+      "post_id": "1718736266275373",
+      "url": "https://www.facebook.com/reel/1718736266275373",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0005",
+      "topic": "13 masterpieces stolen in 81 minutes. The frames still hang",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:43:08+00:00",
+      "platform": "facebook",
+      "post_id": "1913212760016404",
+      "url": "https://www.facebook.com/reel/1913212760016404",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0006",
+      "topic": "The Beale ciphers: one solved, two unbroken since 1885",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:43:15+00:00",
+      "platform": "facebook",
+      "post_id": "1704736714786871",
+      "url": "https://www.facebook.com/reel/1704736714786871",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0007",
+      "topic": "Patients knew the pills were fake. They still helped.",
+      "pillar": "science",
+      "published_at": "2026-12-19T04:43:22+00:00",
+      "platform": "facebook",
+      "post_id": "1149276781071457",
+      "url": "https://www.facebook.com/reel/1149276781071457",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0009",
+      "topic": "Does hot water really freeze faster than cold?",
+      "pillar": "science",
+      "published_at": "2026-12-19T04:43:31+00:00",
+      "platform": "facebook",
+      "post_id": "2308688820531487",
+      "url": "https://www.facebook.com/reel/2308688820531487",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T05:53:34+00:00",
+      "platform": "facebook_photo",
+      "post_id": "1472496712620099_122101035939586763",
+      "url": "https://www.facebook.com/1472496712620099_122101035939586763",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0010",
+      "topic": "Voyager 1 won't hear you until tomorrow",
+      "pillar": "science",
+      "published_at": "2026-12-20T02:03:01+00:00",
+      "platform": "youtube",
+      "post_id": "bMIqHhamtUk",
+      "url": "https://youtube.com/shorts/bMIqHhamtUk",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0012",
+      "topic": "Mars wouldn't let a song arrive whole",
+      "pillar": "science",
+      "published_at": "2026-12-21T01:50:34+00:00",
+      "platform": "youtube",
+      "post_id": "581g0XJM4e8",
+      "url": "https://youtube.com/shorts/581g0XJM4e8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0013",
+      "topic": "Why can't anyone read the Voynich manuscript?",
+      "pillar": "mysteries",
+      "published_at": "2026-12-21T01:51:16+00:00",
+      "platform": "youtube",
+      "post_id": "cNKuymGGVCU",
+      "url": "https://youtube.com/shorts/cNKuymGGVCU",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0010",
+      "topic": "Voyager 1 won't hear you until tomorrow",
+      "pillar": "science",
+      "published_at": "2026-12-21T02:23:19+00:00",
+      "platform": "facebook",
+      "post_id": "1151588300843269",
+      "url": "https://www.facebook.com/reel/1151588300843269",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0012",
+      "topic": "Mars wouldn't let a song arrive whole",
+      "pillar": "science",
+      "published_at": "2026-12-21T02:23:27+00:00",
+      "platform": "facebook",
+      "post_id": "1464808838967416",
+      "url": "https://www.facebook.com/reel/1464808838967416",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    }
+  ]
+}
