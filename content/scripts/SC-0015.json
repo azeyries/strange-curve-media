@@ -1,0 +1,254 @@
+{
+  "id": "SC-0015",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "apollo-laser-ranging-retroreflectors-moon-receding-3-8cm",
+  "title": "Why are lasers still hitting the Moon?",
+  "hook": "Why are lasers still hitting the Moon?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "lasers",
+    "Moon",
+    "1969",
+    "hundred",
+    "power",
+    "14",
+    "15",
+    "nothing",
+    "photon",
+    "centimeters",
+    "growing",
+    "drifting",
+    "3.8",
+    "beams"
+  ],
+  "scenes": [
+    {
+      "narration": "Why are lasers still hitting the Moon?",
+      "headline": "APOLLO LEFT *MIRRORS* ON THE MOON",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001973",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch",
+          "illustrative": true,
+          "label": "Laser ranging station, NASA Goddard"
+        }
+      ]
+    },
+    {
+      "narration": "In 1969, Apollo 11 astronauts left a small panel on the lunar surface.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5931",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-37-5551",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_right",
+          "label": "Apollo 11 experiments, seen from the lander"
+        }
+      ]
+    },
+    {
+      "narration": "A hundred glass prisms that need no power.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5948",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Apollo 14 and 15 left more.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09386",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14 laser reflector"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as15-86-11602",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "Observatories on Earth fire laser pulses at them.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001957",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001974",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_up",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But almost nothing comes back. On a good night, maybe one photon every few seconds.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e000868",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001958",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Timing that round trip measures the distance to within a few centimeters.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00342",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out",
+          "illustrative": true,
+          "label": "Earth and Moon, Galileo spacecraft"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "iss071e206291",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And that distance keeps growing. The Moon is drifting away, about 3.8 centimeters every year.",
+      "reveal": true,
+      "stat": {
+        "value": 3.8,
+        "decimals": 1,
+        "suffix": " cm",
+        "label": "farther from Earth every year",
+        "at_word": "3.8"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20170809-PH_KLS02_0009",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So, more than fifty years later, the beams keep going.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-37-5505",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Apollo 11, 14 and 15 astronauts left laser reflector arrays; Apollo 11 and 14 arrays have 100 quartz glass corner-cube prisms each, Apollo 15 has 300; reflected laser pulses are timed to measure the Earth-Moon distance; the distance grows about 3.8 cm (1.5 in) a year; the experiment still returns data",
+      "citation": "NASA, The Apollo Experiment That Keeps On Giving (2019)",
+      "url": "https://www.nasa.gov/solar-system/the-apollo-experiment-that-keeps-on-giving/"
+    },
+    {
+      "claim": "The reflector requires no power; under good conditions about one photon returns every few seconds; measurements accurate to about two centimeters; McDonald Observatory (Texas) and Observatoire de la Cote d'Azur (France) fire lasers at it; Moon recedes about 3.8 cm per year",
+      "citation": "NASA JPL, Apollo 11 Experiment Continues to Return Valuable Data (1999)",
+      "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/"
+    },
+    {
+      "claim": "Round-trip travel time gives the Earth-Moon distance to about 3 cm; only one photon received every few seconds; Moon receding about 3.8 cm per year",
+      "citation": "NASA Goddard, Measuring the Moon's Distance",
+      "url": "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Why are lasers still hitting the Moon? #shorts",
+      "description": "In 1969 the Apollo 11 crew left a panel of 100 glass prisms on the Moon that needs no power. Apollo 14 and 15 left more. Observatories on Earth still fire laser pulses at them, and on a good night maybe one photon comes back every few seconds. Timing that round trip measures the Earth-Moon distance to within a few centimeters, and it shows the Moon drifting away by about 3.8 cm a year.\n\nSources:\n- NASA, The Apollo Experiment That Keeps On Giving: https://www.nasa.gov/solar-system/the-apollo-experiment-that-keeps-on-giving/\n- NASA JPL (1999): https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/\n- NASA Goddard, Measuring the Moon's Distance: https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html\n\nImages: NASA (Apollo 11, 14, 15 surface photos; Goddard laser ranging station, which shows a laser ranging session rather than the Apollo reflectors themselves).",
+      "tags": [
+        "moon",
+        "apollo 11",
+        "space",
+        "science",
+        "lasers",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Apollo 11 left 100 glass prisms on the Moon in 1969. Observatories still fire lasers at them, and on a good night one photon returns every few seconds. The result: the Moon is drifting away about 3.8 cm a year. Sources: NASA, NASA JPL. #space #moon #apollo11 #science #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why are lasers still hitting the Moon?\n\nApollo 11, 14 and 15 left reflector panels on the lunar surface. Timing laser pulses that bounce off them measures the Earth-Moon distance to within a few centimeters, and shows the Moon drifting away about 3.8 cm every year.\n\nSources: NASA; NASA JPL; NASA Goddard. Images: NASA.\n\n#space #moon #apollo11 #science #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1969 Apollo 11 left 100 glass prisms on the Moon. Observatories still bounce lasers off them, and the timing shows the Moon drifting away about 3.8 cm a year. Sources: NASA, NASA JPL. #space #moon #science"
+    }
+  },
+  "created_by": "daily editor (new topic, 21 Dec 2026)",
+  "notes": "Verified 21 Dec 2026. NASA 2019: Apollo 11, 14, 15 arrays; 100 corner cubes (11, 14), 300 (15); 3.8 cm/yr; still returns fresh data. JPL 1999: no power needed; one photon every few seconds under good conditions; ~2 cm accuracy; McDonald (Texas) and Grasse (France). GSFC eclipse page: ~3 cm, one photon every few seconds, 3.8 cm/yr. Narration says 'observatories on Earth' (not naming stations, since the 1999 list may be dated) and 'maybe one photon every few seconds' (1999/GSFC figure; modern stations can collect more, hence 'maybe'). 'More than fifty years later' = 1969 to 2026. Goddard laser photos show a laser ranging session aimed at LRO, not the Apollo reflectors: marked illustrative and said so in the YouTube description. NASA ids viewed and accepted (no text, no third-party credit). Rejected: PIA13037 (labelled LRO image), PIA13227 (caption text burned in). No ai, no proc shots planned."
+}
