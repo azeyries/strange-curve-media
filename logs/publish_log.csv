@@ -210,3 +210,27 @@ SC-0013,Why can't anyone read the Voynich manuscript?,mysteries,2026-12-21T01:51
 SC-0013,Why can't anyone read the Voynich manuscript?,mysteries,2026-12-21T01:51:16+00:00,facebook,,,error,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Friday, 18-Dec-26 22:00:00 PST. The current time is Sunday, 20-Dec-26 17:51:16 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":463,""fbtrace_id"":""A5la0qpJERVfcy4aPbqY2Vt""}}",3
 SC-0013,Why can't anyone read the Voynich manuscript?,mysteries,2026-12-21T01:51:16+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
 SC-0013,Why can't anyone read the Voynich manuscript?,mysteries,2026-12-21T01:51:16+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-21T02:23:08+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0001,People spent quarters faster than a dollar bill,money,2026-12-21T02:23:08+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0002,"Paying by card, they bid more than double",money,2026-12-21T02:23:08+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0002,"Paying by card, they bid more than double",money,2026-12-21T02:23:08+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0003,Owning a mug made people value it more than double,money,2026-12-21T02:23:08+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0003,Owning a mug made people value it more than double,money,2026-12-21T02:23:08+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-21T02:23:09+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0004,A boy found the hijacker's cash buried on a riverbank,mysteries,2026-12-21T02:23:09+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-21T02:23:09+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0005,13 masterpieces stolen in 81 minutes. The frames still hang,mysteries,2026-12-21T02:23:09+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-21T02:23:09+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0006,"The Beale ciphers: one solved, two unbroken since 1885",mysteries,2026-12-21T02:23:09+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-21T02:23:09+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0007,Patients knew the pills were fake. They still helped.,science,2026-12-21T02:23:09+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0009,Does hot water really freeze faster than cold?,science,2026-12-21T02:23:09+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0009,Does hot water really freeze faster than cold?,science,2026-12-21T02:23:09+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0010,Voyager 1 won't hear you until tomorrow,science,2026-12-21T02:23:19+00:00,facebook,1151588300843269,https://www.facebook.com/reel/1151588300843269,published,,0
+SC-0010,Voyager 1 won't hear you until tomorrow,science,2026-12-21T02:23:19+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0010,Voyager 1 won't hear you until tomorrow,science,2026-12-21T02:23:19+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0012,Mars wouldn't let a song arrive whole,science,2026-12-21T02:23:27+00:00,facebook,1464808838967416,https://www.facebook.com/reel/1464808838967416,published,,0
+SC-0012,Mars wouldn't let a song arrive whole,science,2026-12-21T02:23:27+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0012,Mars wouldn't let a song arrive whole,science,2026-12-21T02:23:27+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0013,Why can't anyone read the Voynich manuscript?,mysteries,2026-12-21T02:23:27+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0013,Why can't anyone read the Voynich manuscript?,mysteries,2026-12-21T02:23:27+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
