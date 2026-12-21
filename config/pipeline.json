@@ -10,7 +10,7 @@
     "pexels_requests_hour_cap": 150
   },
   "publishing": {
-    "auto_publish": false,
+    "auto_publish": true,
     "max_posts_per_day_per_platform": 2,
     "fb_photo_per_day": 1,
     "require_owner_approval_count": 5,

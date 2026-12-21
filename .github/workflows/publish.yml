@@ -4,6 +4,11 @@ name: publish
 on:
   issues:
     types: [labeled]
+  schedule:
+    # Twice a day: posts anything approved (or auto-published) that is not up yet on every platform.
+    # The per-platform daily cap spreads a backlog over several days instead of one burst.
+    - cron: "7 17 * * *"   # 17:07 UTC
+    - cron: "7 23 * * *"   # 23:07 UTC
   workflow_dispatch:
     inputs:
       script_id:
@@ -23,7 +28,7 @@ permissions:
 
 jobs:
   publish:
-    if: github.event_name == 'workflow_dispatch' || (github.event.label.name == 'approved' && startsWith(github.event.issue.title, 'Review SC-'))
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event.label.name == 'approved' && startsWith(github.event.issue.title, 'Review SC-'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -41,8 +46,10 @@ jobs:
           if [ "${{ github.event_name }}" = "issues" ]; then
             echo "id=$(printf '%s' "$ISSUE_TITLE" | grep -o 'SC-[0-9]\+' | head -1)" >> "$GITHUB_OUTPUT"
             echo "approved=1" >> "$GITHUB_OUTPUT"
-          elif [ "${{ inputs.script_id }}" = "all" ]; then
-            ids=$(python3 -c "import json,glob; print(' '.join(sorted(json.load(open(p))['id'] for p in glob.glob('content/scripts/SC-*.json') if json.load(open(p)).get('owner_approved'))))")
+          elif [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.script_id }}" = "all" ]; then
+            # Rendered videos that are owner-approved, or every rendered non-test video when auto_publish is on.
+            # The publish gates still block tests, failed QC and anything already posted.
+            ids=$(python3 scripts/publishable_ids.py)
             echo "id=$ids" >> "$GITHUB_OUTPUT"
             echo "approved=0" >> "$GITHUB_OUTPUT"
           else
@@ -53,9 +60,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          : > build_ids.txt
           for id in ${{ steps.ids.outputs.id }}; do
             mkdir -p build/$id
-            gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json" -p "*_thumb.jpg" || gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json" --clobber
+            if gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json" -p "*_thumb.jpg" || gh release download "video-$id" -D build/$id -p "*.mp4" -p "report.json" --clobber; then
+              echo "$id" >> build_ids.txt
+            else
+              echo "::warning::no release for $id yet, skipping"
+            fi
           done
       - name: Record owner approval
         if: steps.ids.outputs.approved == '1'
@@ -76,7 +88,7 @@ jobs:
           extra=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then extra="--dry-run"; fi
           rc=0
-          for id in ${{ steps.ids.outputs.id }}; do
+          for id in $(cat build_ids.txt); do
             python -m pipeline.publish.run --id "$id" --video "build/$id/$id.mp4" --report "build/$id/report.json" $extra || rc=$?
           done
           exit $rc
