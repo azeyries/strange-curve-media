@@ -1,0 +1,234 @@
+{
+  "id": "SC-0014",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "tulip-mania-1637-crash-few-bankruptcies-goldgar",
+  "title": "The tulip crash that didn't ruin anyone",
+  "hook": "Tulips supposedly bankrupted an entire country.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "bankrupted",
+    "1630s",
+    "staggering",
+    "1637",
+    "collapsed",
+    "fortunes",
+    "Mackay",
+    "Goldgar",
+    "victims",
+    "anybody",
+    "real",
+    "pamphlets",
+    "insists"
+  ],
+  "scenes": [
+    {
+      "narration": "Tulips supposedly bankrupted an entire country.",
+      "headline": "1637: DUTCH TULIP PRICES *CRASHED*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Semper Augustus - Six Collection (no book).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusY": 0.3,
+          "label": "Semper Augustus, 17th-century tulip painting"
+        }
+      ]
+    },
+    {
+      "narration": "In the 1630s, Dutch buyers bid rare tulip bulbs up to staggering prices.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Tulipomania.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "17th-century tulip sale record"
+        },
+        {
+          "src": "commons",
+          "file": "File:Semper Augustus Tulip 17th century.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up"
+        }
+      ]
+    },
+    {
+      "narration": "Then, early in 1637, prices collapsed.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Anthony Claesz I Tulpenstudie.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "The legend says fortunes vanished and a nation lost its mind.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Jan Brueghel the Younger, Satire on Tulip Mania, c. 1640.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "label": "Satire on Tulip Mania, c. 1640"
+        },
+        {
+          "src": "commons",
+          "file": "File:Flora's Wagon of Fools (Flora's Mallewagen) tulipomania, Hendrik Gerritsz Pot c1637.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Writers kept repeating it for centuries, like Charles Mackay in 1841.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Mackay 1841 edition front page.png",
+          "min_side": 590,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "But historian Anne Goldgar went looking for the victims.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:SA 4920-Anno 1637. De tulpenwindhandel.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "label": "19th-century painting of the 1637 tulip trade"
+        }
+      ]
+    },
+    {
+      "narration": "She studied the trade in detail. Her verdict: I couldn't find anybody that went bankrupt.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ernst Stuven - Blumenstillleben mit Schmetterlingen und blauer Schleife.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The crash was real. The ruin came mostly from moralizing pamphlets, retold ever since.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Waermondt gaergoedt small.tif",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "label": "1637 tulip pamphlet dialogues (1734 reprint)"
+        },
+        {
+          "src": "commons",
+          "file": "File:\"Semper Augustus\" (breaking tulip, diseased by Potyvirus).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Yet the story still insists:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Jan-Davidsz-de-Heem-festoon-with-flowers-and-fruits-(1670).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Historian Anne Goldgar (King's College London): 'I couldn't find anybody that went bankrupt'; few people involved and economic repercussions pretty minor; the outlandish stories come from propaganda pamphlets published by Dutch Calvinists; Mackay (1841) popularised the legend",
+      "citation": "Smithsonian Magazine, There Never Was a Real Tulip Fever (2017)",
+      "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+    },
+    {
+      "claim": "Prices of favoured varieties rose in the 1630s, especially 1636; peak February 1637 and collapse early 1637; very few bankruptcies can be attributed to tulipmania; no serious economic problems for Holland; the accepted version derives from one or two polemical contemporary pamphlets",
+      "citation": "Reviews in History (Institute of Historical Research), review of Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (University of Chicago Press, 2007)",
+      "url": "https://reviews.history.ac.uk/wp-content/uploads/pdf/Reviews_in_History_-_Tulipmania_Money,_Honour,_and_Knowledge_in_the_Dutch_Golden_Age_-_2008_04_30.pdf"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "The tulip crash that didn't ruin anyone #shorts",
+      "description": "Tulip mania is famous as the bubble that bankrupted the Dutch. Prices for rare bulbs really did soar in the 1630s and collapse early in 1637. But historian Anne Goldgar, who studied the trade in detail, said: \"I couldn't find anybody that went bankrupt.\" The economic damage was minor; much of the legend came from moralizing pamphlets of the time and was retold for centuries, including by Charles Mackay in 1841.\n\nResearch and history, not financial advice.\n\nSources:\n- Smithsonian Magazine (2017): https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/\n- Reviews in History, review of Goldgar's Tulipmania (2007): https://reviews.history.ac.uk/wp-content/uploads/pdf/Reviews_in_History_-_Tulipmania_Money,_Honour,_and_Knowledge_in_the_Dutch_Golden_Age_-_2008_04_30.pdf\n\nImages: 17th-century tulip paintings and pamphlets, public domain via Wikimedia Commons.",
+      "tags": [
+        "tulip mania",
+        "history",
+        "money",
+        "bubbles",
+        "psychology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The famous tulip bubble really crashed in 1637. But historian Anne Goldgar couldn't find anybody who went bankrupt. Much of the legend came from moralizing pamphlets. Sources: Smithsonian Magazine; Goldgar, Tulipmania (2007). Research, not financial advice. #history #tulipmania #money #economics #didyouknow"
+    },
+    "instagram": {
+      "caption": "Did tulips really bankrupt the Dutch?\n\nRare bulb prices soared in the 1630s and collapsed early in 1637. But historian Anne Goldgar found the ruin was mostly legend: \"I couldn't find anybody that went bankrupt.\" Much of the story came from moralizing pamphlets, then got retold for centuries.\n\nSources: Smithsonian Magazine (2017); Goldgar, Tulipmania (2007). Images: public domain, Wikimedia Commons. Research, not financial advice.\n\n#history #tulipmania #money #economics #strangecurve"
+    },
+    "facebook": {
+      "caption": "Tulip prices really crashed in 1637. But historian Anne Goldgar couldn't find anybody who went bankrupt, and the damage was minor. The ruin was mostly legend from moralizing pamphlets. Sources: Smithsonian Magazine; Goldgar, Tulipmania (2007). #history #money #tulipmania"
+    }
+  },
+  "created_by": "daily editor (new topic, 21 Dec 2026)",
+  "notes": "Verified 21 Dec 2026. Smithsonian 2017: Goldgar quote 'I couldn't find anybody that went bankrupt', 'economic repercussions were pretty minor', stories from Calvinist propaganda pamphlets, Mackay 1841 legend. IHR review (2008) of Goldgar 2007: prices rose esp. 1636, peak Feb 1637, collapse early 1637, very few bankruptcies attributable, no serious economic problems, accepted version from polemical pamphlets. Not used: Semper Augustus price vs a mansion (part of the disputed legend), house-price comparisons, suicides. 'Ruin came mostly from pamphlets' paraphrases both sources. Money pillar: history finding only, no advice. Commons pins viewed (all public domain): Semper Augustus (no book), Tulipomania.jpg (tulip with handwritten sale prices), Semper Augustus 17th c., Claesz tulip study, Brueghel satire, Pot wagon, Mackay 1841 title page, SA 4920 (19th-c. painting, illustrative), Stuven still life (illustrative), Waermondt en Gaergoedt pamphlet (1734 reprint of the 1637 dialogues, labelled as such), Semper Augustus breaking tulip, de Heem festoon (1670, illustrative). Rejected: Hortus Eystettensis plate (labels), Tooneel van Flora title page and Pamphlet 1637 (437 px, too small), Alkmaar price lists (all text). Previous run's IKEA effect topic dropped for now: most usable photos are CC BY-SA, which the fetcher rejects."
+}
