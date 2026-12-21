@@ -24,6 +24,9 @@ Rules of the game:
 - 30-40 s, one question, answer held to the last quarter, loop ending (STYLE_V2). `[research]`
 - Up to 1 of every 3 new scripts may take its topic from a market breakout (verified, original angle,
   our pillar). Mark it `"topic_source": "market:<video url>"` in the script. `[hunch]`
+- Dated events (sky events, anniversaries with a fixed date) qualify for that market slot when they happen
+  3-10 days after publish and are verified on a primary source (NASA, timeanddate, IMO). `[market n=3]`
+  (W52: 3 of the top 4 science breakouts were dated sky events, 398-664x views/subs.)
 
 ## Active experiment
 - Name: `hook_form`
@@ -33,15 +36,22 @@ Rules of the game:
 - Arms: `hook_form:question` and `hook_form:statement`. Alternate arms script by script (odd SC
   number = question, even = statement). Set `"experiment": "hook_form:<arm>"` in each script.
   Everything else follows the normal rules.
+- Progress (W52, 21 Dec): statement SC-0012 (live), SC-0014, SC-0016 (queued); question SC-0013 (live),
+  SC-0015 (queued). 0/5 mature per arm. Expected end: 4 Jan 2027 run at the earliest. Only tagged v2
+  posts count; v1 posts are untagged.
 - Ends when each arm has 5+ posts that are 7+ days old (`data/insights/latest.json` comparisons for
   feature `experiment`). Then write the result here (signal or no difference), move the winner to
   "Current rules" if it is a signal, and start the next experiment from the queue.
 
 ## Experiment queue (analyst reorders using market data)
-1. Title packaging: number in title vs no number.
-2. Length: 28-33 s vs 36-42 s.
-3. Pillar-specific hook: second person ("Your brain...") vs third person story.
-4. First-frame text: headline overlay vs no headline (muted viewers).
+1. Title packaging: number in title vs no number. (W52 market: 40% of science top-10 titles have a
+   number vs 20% of all science results.)
+2. Timely vs evergreen: dated-event topic vs evergreen topic, same pillar (science). (W52 market: 3 of
+   top 4 science breakouts were dated sky events.)
+3. Length: 28-33 s vs 36-42 s.
+4. Pillar-specific hook: second person ("Your brain...") vs third person story.
+5. First-frame text: headline overlay vs no headline (muted viewers).
 
 ## Results log
 - (analyst appends: date, experiment, n per arm, lift, p, decision)
+- 2026-W52 (21 Dec): hook_form running, 0 mature posts per arm. No decision.

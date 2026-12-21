@@ -68,3 +68,16 @@ At most 1 procedural (`proc`) shot per video; the owner rejected graphics-heavy 
 - 2026-W51: pin every Commons/NASA shot with `file` / `nasa_id` after curation. Bare `q` searches can hit
   Wikimedia rate limits or licence filtering at render time and silently become graphics.
 - 2026-W51: no performance data yet. Do not infer pillar or hook preferences until videos are published.
+- 2026-W52: first retention curves (tiny samples, leads only). SC-0003 lost half its viewers at seconds 5-7, on
+  "In 1990, economists Daniel Kahneman, Jack Knetsch and Richard Thaler ran...". Keep names, years and
+  institutions out of the first 20% of the narration: state the surprising result first, credit the source after
+  the reveal or on screen. SC-0004 fell below 50% inside a 40-word backstory sentence: no narration sentence
+  over 20 words.
+- 2026-W52 (lead, not a rule): early views favour concrete physical oddities (hot water freezing, a song
+  arriving broken on Mars, cash in a riverbank); abstract money choices (quarters vs a bill, ticket bids) sit at
+  the bottom. For money scripts, open on a concrete object or scene, not a hypothetical choice.
+- 2026-W52: dated sky events were 3 of the top 4 breakouts in our science niche. A verified event happening
+  3-10 days after publish may use the market slot (PLAYBOOK). Time-boxed BACKLOG items marked "publish by
+  <date>" are dropped (mark `[expired]`) if they cannot publish by that date; never post them late.
+- 2026-W52: Facebook metrics are currently unreadable (missing token permission), not zero. Do not read
+  anything into Facebook view counts until the weekly report stops listing them as "not readable".
