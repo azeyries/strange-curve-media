@@ -1,7 +1,7 @@
 {
   "id": "SC-0012",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "mars-two-speeds-of-sound-perseverance-maurice-2022",
   "title": "Mars wouldn't let a song arrive whole",
@@ -249,5 +249,9 @@
   },
   "created_by": "daily editor (new topic, 20 Dec 2026)",
   "notes": "Verified 20 Dec 2026. NASA JPL 1 Apr 2022 (verbatim): 'On Earth, sounds typically travel at 767 mph (343 meters per second). But on Mars, low-pitched sounds travel at about 537 mph (240 meters per second), while higher-pitched sounds move at 559 mph (250 meters per second)'; 'on Mars, it falters at just 26 feet (8 meters), with high-pitched sounds being lost completely at that distance.' Nature abstract: 'two distinct values for the speed of sound that are about 10 m s-1 apart below and above 240 Hz'. CNRS footnote: ~240 m/s below 240 Hz, 250 m/s above. Science News: laser clacks travel slightly faster than Ingenuity's hum. 'High notes race ahead' is a direct consequence of the faster speed (not a separate claim). Last line (only the bass keeps going) leads back into the hook. Not used: music/listening claims (no source discusses music), Ingenuity 84 Hz figure. NASA pins viewed and accepted: PIA24542, PIA24166, PIA26344, PIA24600, PIA23239, PIA23202, PIA26574, PIA24208, PIA24127 (illustration), PIA23882, PIA24765, PIA19400 (Curiosity sunset, illustrative). Rejected: PIA24932 (label text), PIA24749/PIA24936 (scale bars), PIA24665 (burnt-in filename text), PIA24207 (text on hardware), PIA24935/PIA25739/PIA25172/PIA00783/PIA24921 (strip panoramas, too thin for 9:16), PIA24592 (640 px). No ai shots, no proc shots planned.",
-  "produced_at": "2026-12-20T21:57:36+00:00"
+  "produced_at": "2026-12-20T21:57:36+00:00",
+  "owner_approved": "2026-12-21T01:50:31+00:00",
+  "published": {
+    "youtube": "581g0XJM4e8"
+  }
 }
