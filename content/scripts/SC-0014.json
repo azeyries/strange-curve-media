@@ -1,7 +1,7 @@
 {
   "id": "SC-0014",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "money",
   "topic_key": "tulip-mania-1637-crash-few-bankruptcies-goldgar",
   "title": "The tulip crash that didn't ruin anyone",
@@ -231,5 +231,9 @@
   },
   "created_by": "daily editor (new topic, 21 Dec 2026)",
   "notes": "Verified 21 Dec 2026. Smithsonian 2017: Goldgar quote 'I couldn't find anybody that went bankrupt', 'economic repercussions were pretty minor', stories from Calvinist propaganda pamphlets, Mackay 1841 legend. IHR review (2008) of Goldgar 2007: prices rose esp. 1636, peak Feb 1637, collapse early 1637, very few bankruptcies attributable, no serious economic problems, accepted version from polemical pamphlets. Not used: Semper Augustus price vs a mansion (part of the disputed legend), house-price comparisons, suicides. 'Ruin came mostly from pamphlets' paraphrases both sources. Money pillar: history finding only, no advice. Commons pins viewed (all public domain): Semper Augustus (no book), Tulipomania.jpg (tulip with handwritten sale prices), Semper Augustus 17th c., Claesz tulip study, Brueghel satire, Pot wagon, Mackay 1841 title page, SA 4920 (19th-c. painting, illustrative), Stuven still life (illustrative), Waermondt en Gaergoedt pamphlet (1734 reprint of the 1637 dialogues, labelled as such), Semper Augustus breaking tulip, de Heem festoon (1670, illustrative). Rejected: Hortus Eystettensis plate (labels), Tooneel van Flora title page and Pamphlet 1637 (437 px, too small), Alkmaar price lists (all text). Previous run's IKEA effect topic dropped for now: most usable photos are CC BY-SA, which the fetcher rejects.",
-  "produced_at": "2026-12-21T21:53:25+00:00"
+  "produced_at": "2026-12-21T21:53:25+00:00",
+  "published": {
+    "youtube": "sBRm2HGyYz0",
+    "facebook": "1216454264053545"
+  }
 }
