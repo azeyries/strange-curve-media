@@ -1,0 +1,270 @@
+{
+  "id": "SC-0019",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "roanoke-croatoan-carving-agreed-code-no-cross-1590",
+  "title": "The Roanoke clue wasn't a riddle",
+  "hook": "Where did the Roanoke colonists go?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "Roanoke",
+    "1587",
+    "hundred",
+    "Spain",
+    "three",
+    "empty",
+    "Croatoan",
+    "riddle",
+    "overjoyed",
+    "code",
+    "carve",
+    "cross",
+    "island",
+    "friends",
+    "storm"
+  ],
+  "scenes": [
+    {
+      "narration": "Where did the Roanoke colonists go?",
+      "headline": "THEY LEFT ONE WORD: *CROATOAN*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ruins of the English Settlement at Roanoke.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 1.0,
+          "label": "Roanoke, later engraving"
+        }
+      ]
+    },
+    {
+      "narration": "In 1587, Governor John White left more than a hundred settlers on Roanoke Island and sailed home for supplies.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Roanoke half dollar reverse.jpeg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "1937 Roanoke half dollar"
+        },
+        {
+          "src": "commons",
+          "file": "File:The Carte of all the Coast of Virginia by Theodor de Bry 1585 1586.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "label": "De Bry's map of the coast"
+        }
+      ]
+    },
+    {
+      "narration": "War with Spain kept him away three years.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:English Ships and the Spanish Armada, August 1588 RMG BHC0262.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "label": "The Spanish Armada, 1588"
+        }
+      ]
+    },
+    {
+      "narration": "He came back to an empty settlement, and one carved word: Croatoan.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:The Spanish Armada off the English Coast in 1588 (by Cornelis Claesz van Wieringen) - Rijksmuseum, Amsterdam (SK-A-1629).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.55
+        },
+        {
+          "src": "commons",
+          "file": "File:A sandy footpath winds through the maritime forest. (95ab1cf1-1dd8-b71b-0bf6-c3c5d02c5cc7).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Fort Raleigh site today"
+        }
+      ]
+    },
+    {
+      "narration": "It sounds like a creepy riddle. But White wasn't puzzled. He was overjoyed.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Virginia Dare 5c 1937 issue.JPG",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Virginia Dare, born at Roanoke, 1937 stamp"
+        },
+        {
+          "src": "commons",
+          "file": "File:North carolina algonkin-dorf.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "label": "Painted by John White himself"
+        }
+      ]
+    },
+    {
+      "narration": "They had agreed on a code. If they moved, carve the place. If in danger, add a cross.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Roanoke map 1584.JPG",
+          "min_side": 600,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "label": "16th-century map of the coast"
+        },
+        {
+          "src": "commons",
+          "file": "File:Roanoke half dollar obverse.jpeg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Sir Walter Raleigh, the colony's backer"
+        }
+      ]
+    },
+    {
+      "narration": "There was no cross. And Croatoan was a nearby island, home to friends.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as09-20-3128",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch",
+          "label": "Hatteras Island and coast, from Apollo 9"
+        },
+        {
+          "src": "commons",
+          "file": "File:North carolina algonkin-essen.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "label": "Carolina Algonquian couple, after John White"
+        }
+      ]
+    },
+    {
+      "narration": "Then a storm drove his ship away. He never found out:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ludolf Backhuysen, Ships in Distress off a Rocky Coast, 1667, NGA 65898.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true,
+          "focusX": 0.55
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "s39-83-091",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out",
+          "label": "Cape Hatteras coast, from the Space Shuttle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "White found CRO on a tree and CROATOAN carved on a post 'without any crosse or signe of distresse'; the carving followed a 'secret token' agreed at his departure; he 'greatly joyed' at the 'certaine token of their safe being at Croatoan', where Manteo was born and the islanders were 'our friends'",
+      "citation": "John White, The fift voyage of Master John White (1590, printed by Hakluyt 1600), Encyclopedia Virginia",
+      "url": "https://encyclopediavirginia.org/primary-documents/john-white-returns-to-roanoke-an-excerpt-from-the-fift-voyage-of-master-john-white-into-the-west-indies-and-parts-of-america-called-virginia-in-the-yeere-1590-1600/"
+    },
+    {
+      "claim": "White left for England in 1587, was delayed by the Spanish Armada, landed at Roanoke on 18 August 1590, and a storm stopped him sailing to Croatoan",
+      "citation": "National Park Service, Fort Raleigh NHS, 1590 Voyage",
+      "url": "https://www.nps.gov/fora/learn/historyculture/1590-voyage.htm"
+    },
+    {
+      "claim": "The 1587 colony numbered 118 men, women and children",
+      "citation": "National Park Service, 1587: The Lost Colony",
+      "url": "https://home.nps.gov/fora/learn/historyculture/1587-the-lost-colony.htm"
+    },
+    {
+      "claim": "No one has definitively proven what happened to the colony; Croatoan is present-day Hatteras Island",
+      "citation": "National Park Service, Major Theories of the Lost Colony",
+      "url": "https://nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm"
+    },
+    {
+      "claim": "The cross was the agreed sign of distress; Croatoan was Manteo's native town, near Cape Hatteras",
+      "citation": "NCpedia, Croatoan",
+      "url": "https://www.ncpedia.org/croatoan"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "The Roanoke clue wasn't a riddle #shorts",
+      "description": "In 1587 John White left more than a hundred settlers on Roanoke Island. When he returned in 1590 they were gone, and the word CROATOAN was carved on a post. His own account says this was an agreed code: carve the place if you move, add a cross if in danger. There was no cross, and Croatoan was a nearby island (today's Hatteras) with friendly people. A storm kept him from checking, and nobody has proven what happened to them.\n\nSources:\n- John White's 1590 account, Encyclopedia Virginia: https://encyclopediavirginia.org/primary-documents/john-white-returns-to-roanoke-an-excerpt-from-the-fift-voyage-of-master-john-white-into-the-west-indies-and-parts-of-america-called-virginia-in-the-yeere-1590-1600/\n- National Park Service: https://www.nps.gov/fora/learn/historyculture/1590-voyage.htm\n- National Park Service, theories: https://nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm\n- NCpedia: https://www.ncpedia.org/croatoan\n\nImages: Wikimedia Commons (public domain, CC0) and NASA. Some ship paintings are illustrative.",
+      "tags": [
+        "roanoke",
+        "lost colony",
+        "croatoan",
+        "mystery",
+        "history",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The Lost Colony's 'creepy' carving was an agreed code. No cross meant no danger, and Croatoan was a nearby island. A storm stopped John White from checking. Sources: White's 1590 account; National Park Service. #history #mystery #roanoke #croatoan #didyouknow"
+    },
+    "instagram": {
+      "caption": "Where did the Roanoke colonists go?\n\nJohn White found one word carved on a post: CROATOAN. It was a code they had agreed on. Carve the place if you move, add a cross if in danger. There was no cross. A storm kept him from ever checking.\n\nSources: White's 1590 account; National Park Service; NCpedia.\n\n#history #mystery #roanoke #lostcolony #strangecurve"
+    },
+    "facebook": {
+      "caption": "The Lost Colony of Roanoke left one carved word, CROATOAN. John White's own account says it was an agreed code for where they had gone, with no sign of distress. A storm stopped him from checking. Sources: White's 1590 account; National Park Service. #history #mystery #roanoke"
+    }
+  },
+  "created_by": "daily editor (new topic, 22 Dec 2026)",
+  "notes": "Verified 22 Dec 2026 against White's own text and NPS/NCpedia. The colonists' fate stays open: script says only what the carving meant to White. 'Overjoyed' paraphrases 'I greatly joyed'. White also saw signs the settlement had been abandoned for some time and his buried chests dug up; omitted for length. All images viewed. Hook engraving is cropped right to avoid its printed caption. Rejected: Croatoan.jpg (licence 'No restrictions' blocked by fetcher), Fort Raleigh reconstruction (figure caption), Invincible Armada.jpg (same painting as BHC0262), Arrival of Englishmen (too small), iss007e07842 (modern housing, caption strip)."
+}
