@@ -1,0 +1,238 @@
+{
+  "id": "SC-0018",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "saturn-ring-rain-losing-rings-odonoghue-2018",
+  "title": "Saturn is losing its rings",
+  "hook": "Saturn is losing its rings.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "losing",
+    "rings",
+    "ice",
+    "mountains",
+    "charge",
+    "magnetic",
+    "rain",
+    "half",
+    "Olympic",
+    "hundred",
+    "million",
+    "lucky"
+  ],
+  "scenes": [
+    {
+      "narration": "Saturn is losing its rings.",
+      "headline": "ITS RINGS ARE *RAINING* AWAY",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21345",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch"
+        }
+      ]
+    },
+    {
+      "narration": "They look solid. They're mostly water ice, from specks smaller than sand to chunks like mountains.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14943",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA11657",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Sunlight gives the tiniest grains an electric charge. Then Saturn's magnetic field pulls them down, as rain.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21628",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_up",
+          "label": "Saturn's rings, close up"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA16842",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "label": "Artist concept: ring rain",
+          "illustrative": true,
+          "focusX": 0.62
+        }
+      ]
+    },
+    {
+      "narration": "In half an hour, that rain could fill an Olympic swimming pool.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA18295",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12513",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "But how long can the rings last?",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00400",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "In 2018, scientists used a giant telescope in Hawaii and data from the Cassini spacecraft to work it out.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA04494",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "label": "Keck Observatory, Hawaii",
+          "focusX": 0.3
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17175",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "pan_up"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA21886",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The estimate: less than a hundred million years. For a planet, that's short.",
+      "reveal": true,
+      "stat": {
+        "value": 100,
+        "decimals": 0,
+        "prefix": "<",
+        "suffix": "M",
+        "label": "years left, 2018 estimate",
+        "at_word": "hundred"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA06193",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA14922",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out",
+          "label": "Saturn and its moon Titan"
+        }
+      ]
+    },
+    {
+      "narration": "So we're lucky to be here while",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12567",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Saturn's rings are being pulled into the planet as a dusty rain of ice particles under the influence of its magnetic field; UV sunlight charges the grains; ring rain could fill an Olympic-sized swimming pool in half an hour; 300 million years from ring rain alone, less than 100 million years including Cassini-measured material falling into the equator; observed with the Keck telescope, Hawaii; 'We are lucky to be around to see Saturn's ring system'",
+      "citation": "NASA Goddard, NASA Research Reveals Saturn is Losing Its Rings at 'Worst-Case-Scenario' Rate (17 Dec 2018), reporting O'Donoghue et al., Icarus",
+      "url": "https://science.nasa.gov/missions/cassini/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/"
+    },
+    {
+      "claim": "Rings are made mostly of particles of water ice ranging from smaller than a grain of sand to as large as mountains",
+      "citation": "NASA/JPL-Caltech, Translucent Arcs (PIA14943)",
+      "url": "https://images.nasa.gov/details/PIA14943"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Saturn is losing its rings #shorts",
+      "description": "Saturn's rings are mostly water ice. Sunlight charges the tiniest grains, and the planet's magnetic field pulls them down as 'ring rain', enough to fill an Olympic pool in about half an hour. In 2018 a NASA-led team combined Keck telescope observations with Cassini data and estimated the rings have less than 100 million years left. That is an estimate, and how old the rings are is still debated.\n\nSources:\n- NASA Goddard (2018): https://science.nasa.gov/missions/cassini/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/\n- NASA/JPL-Caltech, PIA14943: https://images.nasa.gov/details/PIA14943\n\nImages: NASA/JPL-Caltech/Space Science Institute. The ring rain picture is an artist concept.",
+      "tags": [
+        "saturn",
+        "saturn rings",
+        "space",
+        "cassini",
+        "science",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Saturn's rings are raining onto the planet: enough to fill an Olympic pool in about half an hour. A 2018 estimate gives them less than 100 million years. Source: NASA. #space #saturn #cassini #science #didyouknow"
+    },
+    "instagram": {
+      "caption": "Saturn is losing its rings.\n\nSunlight charges tiny ice grains and Saturn's magnetic field pulls them down as 'ring rain'. A 2018 estimate gives the rings less than 100 million years.\n\nSource: NASA Goddard. Images: NASA/JPL-Caltech/SSI.\n\n#space #saturn #cassini #science #strangecurve"
+    },
+    "facebook": {
+      "caption": "Saturn's rings are slowly raining onto the planet, enough to fill an Olympic pool in about half an hour. A 2018 estimate gives them less than 100 million years. Source: NASA. #space #saturn #science"
+    }
+  },
+  "created_by": "daily editor (new topic, 22 Dec 2026)",
+  "notes": "Verified 22 Dec 2026 against the NASA 2018 release and the PIA14943 caption. Age of the rings left out on purpose: the 2018 release favours young rings (<100M years) but Hyodo et al. (Nature Geoscience, Dec 2024) argue they may be about as old as Saturn. The <100M years remaining figure is presented as a 2018 estimate. Last line runs into the first line for the loop. All NASA images viewed; PIA16842 is an artist concept and labelled. Rejected: ARC-1981-AC81-7069 (callouts), PIA11674 (two-panel), PIA08329/PIA17172 (near-identical wide mosaics)."
+}
