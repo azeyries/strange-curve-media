@@ -1,0 +1,262 @@
+{
+  "id": "SC-0017",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "us-penny-ended-nickel-costs-13-cents-2025",
+  "title": "The penny died for losing money. This coin loses more.",
+  "hook": "Why did America stop making pennies?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "pennies",
+    "last",
+    "232",
+    "three",
+    "another",
+    "more",
+    "copper",
+    "twenty",
+    "nickel",
+    "Thirteen",
+    "five",
+    "900",
+    "million",
+    "killed"
+  ],
+  "scenes": [
+    {
+      "narration": "Why did America stop making pennies?",
+      "headline": "THE LAST PENNY: *NOVEMBER 2025*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:US One Cent Obv.png",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch"
+        }
+      ]
+    },
+    {
+      "narration": "The last one for circulation was struck in Philadelphia, after a run of 232 years.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Pile of Pennies 3 (25890504285).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "commons",
+          "file": "File:One Cent United States.JPG",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The reason sounds simple. Each penny cost about three cents to make and ship.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Lincoln Cent Wheat Reverse.png",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Pennies.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "But another American coin loses even more.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Eighty-one cents on the dollar - Flickr - jlodder.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Stack of coins 0214.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up"
+        }
+      ]
+    },
+    {
+      "narration": "It's mostly copper. And it has cost more than its face value for twenty years running.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Extension Tube Test -1 (8041464990).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "commons",
+          "file": "File:Here's my nickle's worth... (34078130032).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "It's the nickel. Thirteen cents to make a five-cent coin.",
+      "reveal": true,
+      "stat": {
+        "value": 13.3,
+        "decimals": 1,
+        "suffix": "¢",
+        "label": "to make and ship one nickel, 2025",
+        "at_word": "Thirteen"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:$4.95 more for a 5, 5 dollar, 5 dollar footlong (4091374936).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.48
+        },
+        {
+          "src": "commons",
+          "file": "File:2006 Nickel Unc Rev.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And in 2026, the Mint struck more than 900 million of them.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gfp-nickels.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "commons",
+          "file": "File:1995 US Nickel Philadelphia Mint (5651941981).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "So if losing money is what killed the penny,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Lincoln Cents, 1941-1974.png",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Fiscal 2025 unit cost of producing and distributing: penny $0.0302, nickel $0.1331 (FY2024: $0.0369 and $0.1378); Treasury suspended penny production in FY2025",
+      "citation": "US Treasury Office of Inspector General, OIG-26-021 (US Mint FY2025 financial statements)",
+      "url": "https://oig.treasury.gov/system/files/2026-03/OIG-26-021-%28secured%29.pdf"
+    },
+    {
+      "claim": "Final circulating one-cent coin struck 12 November 2025 in Philadelphia, ending a 232-year production run; pennies remain legal tender",
+      "citation": "United States Mint press release, 12 Nov 2025",
+      "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
+    },
+    {
+      "claim": "Fiscal 2025 was the 20th consecutive year the nickel cost more than its face value",
+      "citation": "Payments Dive, 27 Aug 2026, citing the US Mint annual report",
+      "url": "https://www.paymentsdive.com/news/is-the-nickel-nearing-a-revamp/828935/"
+    },
+    {
+      "claim": "914.6 million nickels struck January to November 2026",
+      "citation": "CoinNews, 14 Dec 2026, from US Mint production figures",
+      "url": "https://www.coinnews.net/2026/12/14/coin-production-dimes-top-1-billion/"
+    },
+    {
+      "claim": "The five-cent coin is 75% copper, 25% nickel",
+      "citation": "United States Mint, Coin Specifications",
+      "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "The penny died for losing money. This coin loses more. #shorts",
+      "description": "The last penny made for circulation was struck in Philadelphia on 12 November 2025, ending a 232-year run. In fiscal 2025 each penny cost about 3 cents to make and distribute. A nickel cost 13.3 cents, and the Mint struck more than 900 million of them in the first 11 months of 2026. Pennies are still legal tender.\n\nSources:\n- US Treasury OIG, US Mint FY2025 financial statements: https://oig.treasury.gov/system/files/2026-03/OIG-26-021-%28secured%29.pdf\n- US Mint press release: https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin\n- Payments Dive: https://www.paymentsdive.com/news/is-the-nickel-nearing-a-revamp/828935/\n- CoinNews: https://www.coinnews.net/2026/12/14/coin-production-dimes-top-1-billion/\n- US Mint coin specifications: https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications\n\nResearch, not financial advice.",
+      "tags": [
+        "penny",
+        "nickel",
+        "coins",
+        "money facts",
+        "us mint",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The US stopped making pennies because each one cost about 3 cents. A nickel costs 13.3 cents, and it is still being made. Sources: US Treasury OIG, US Mint. #money #coins #penny #nickel #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why did America stop making pennies?\n\nEach one cost about 3 cents to make and ship. But a nickel cost 13.3 cents in fiscal 2025, and the Mint struck more than 900 million of them in the first 11 months of 2026.\n\nSources: US Treasury OIG; US Mint; CoinNews. Research, not financial advice.\n\n#money #coins #penny #nickel #strangecurve"
+    },
+    "facebook": {
+      "caption": "The US ended the penny because each one cost about 3 cents to make. A nickel costs 13.3 cents, and it is still being made. Sources: US Treasury OIG, US Mint. #money #coins #history"
+    }
+  },
+  "created_by": "daily editor (new topic, 22 Dec 2026)",
+  "notes": "Verified 22 Dec 2026. Penny figure is FY2025 (3.02 cents); the widely quoted 3.69 cents is FY2024. 'Loses even more' is per coin (about 8 cents vs 2). Costs are production plus distribution, hence 'make and ship'. Nickel total is Jan-Nov 2026. Common Cents Act signed 20 Nov 2026 made the penny's end permanent (House Financial Services Committee); not needed in narration. All Commons images viewed, PD / CC0 / CC BY 2.0. Rejected: 'Centsless people' (writing on negative), Jefferson-Nickel-crop (ragged cut-out), LincolnCentGalvanoObv (poor scan), NARA child photo (identifiable child)."
+}
