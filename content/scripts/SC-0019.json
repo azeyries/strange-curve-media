@@ -1,7 +1,7 @@
 {
   "id": "SC-0019",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "mysteries",
   "topic_key": "roanoke-croatoan-carving-agreed-code-no-cross-1590",
   "title": "The Roanoke clue wasn't a riddle",
@@ -266,5 +266,6 @@
     }
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
-  "notes": "Verified 22 Dec 2026 against White's own text and NPS/NCpedia. The colonists' fate stays open: script says only what the carving meant to White. 'Overjoyed' paraphrases 'I greatly joyed'. White also saw signs the settlement had been abandoned for some time and his buried chests dug up; omitted for length. All images viewed. Hook engraving is cropped right to avoid its printed caption. Rejected: Croatoan.jpg (licence 'No restrictions' blocked by fetcher), Fort Raleigh reconstruction (figure caption), Invincible Armada.jpg (same painting as BHC0262), Arrival of Englishmen (too small), iss007e07842 (modern housing, caption strip)."
+  "notes": "Verified 22 Dec 2026 against White's own text and NPS/NCpedia. The colonists' fate stays open: script says only what the carving meant to White. 'Overjoyed' paraphrases 'I greatly joyed'. White also saw signs the settlement had been abandoned for some time and his buried chests dug up; omitted for length. All images viewed. Hook engraving is cropped right to avoid its printed caption. Rejected: Croatoan.jpg (licence 'No restrictions' blocked by fetcher), Fort Raleigh reconstruction (figure caption), Invincible Armada.jpg (same painting as BHC0262), Arrival of Englishmen (too small), iss007e07842 (modern housing, caption strip).",
+  "produced_at": "2026-12-22T21:48:53+00:00"
 }
