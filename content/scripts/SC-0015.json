@@ -1,7 +1,7 @@
 {
   "id": "SC-0015",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "apollo-laser-ranging-retroreflectors-moon-receding-3-8cm",
   "title": "Why are lasers still hitting the Moon?",
@@ -250,5 +250,6 @@
     }
   },
   "created_by": "daily editor (new topic, 21 Dec 2026)",
-  "notes": "Verified 21 Dec 2026. NASA 2019: Apollo 11, 14, 15 arrays; 100 corner cubes (11, 14), 300 (15); 3.8 cm/yr; still returns fresh data. JPL 1999: no power needed; one photon every few seconds under good conditions; ~2 cm accuracy; McDonald (Texas) and Grasse (France). GSFC eclipse page: ~3 cm, one photon every few seconds, 3.8 cm/yr. Narration says 'observatories on Earth' (not naming stations, since the 1999 list may be dated) and 'maybe one photon every few seconds' (1999/GSFC figure; modern stations can collect more, hence 'maybe'). 'More than fifty years later' = 1969 to 2026. Goddard laser photos show a laser ranging session aimed at LRO, not the Apollo reflectors: marked illustrative and said so in the YouTube description. NASA ids viewed and accepted (no text, no third-party credit). Rejected: PIA13037 (labelled LRO image), PIA13227 (caption text burned in). No ai, no proc shots planned."
+  "notes": "Verified 21 Dec 2026. NASA 2019: Apollo 11, 14, 15 arrays; 100 corner cubes (11, 14), 300 (15); 3.8 cm/yr; still returns fresh data. JPL 1999: no power needed; one photon every few seconds under good conditions; ~2 cm accuracy; McDonald (Texas) and Grasse (France). GSFC eclipse page: ~3 cm, one photon every few seconds, 3.8 cm/yr. Narration says 'observatories on Earth' (not naming stations, since the 1999 list may be dated) and 'maybe one photon every few seconds' (1999/GSFC figure; modern stations can collect more, hence 'maybe'). 'More than fifty years later' = 1969 to 2026. Goddard laser photos show a laser ranging session aimed at LRO, not the Apollo reflectors: marked illustrative and said so in the YouTube description. NASA ids viewed and accepted (no text, no third-party credit). Rejected: PIA13037 (labelled LRO image), PIA13227 (caption text burned in). No ai, no proc shots planned.",
+  "produced_at": "2026-12-22T10:11:20+00:00"
 }

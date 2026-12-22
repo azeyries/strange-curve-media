@@ -17,3 +17,4 @@
 {"id": "SC-0012", "title": "Mars wouldn't let a song arrive whole", "pillar": "science", "produced_at": "2026-12-20T21:57:36+00:00", "duration": 35.507, "seconds_to_produce": 254.0, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0016", "title": "The Mary Celeste story you know is partly fiction", "pillar": "mysteries", "produced_at": "2026-12-21T10:23:47+00:00", "duration": 38.358, "seconds_to_produce": 338.6, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0014", "title": "The tulip crash that didn't ruin anyone", "pillar": "money", "produced_at": "2026-12-21T21:53:25+00:00", "duration": 38.042, "seconds_to_produce": 332.2, "qc_passed": true, "fails": 0, "warnings": 0}
+{"id": "SC-0015", "title": "Why are lasers still hitting the Moon?", "pillar": "science", "produced_at": "2026-12-22T10:11:20+00:00", "duration": 34.086, "seconds_to_produce": 236.1, "qc_passed": true, "fails": 0, "warnings": 0}
