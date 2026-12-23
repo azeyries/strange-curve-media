@@ -1,7 +1,7 @@
 {
   "id": "SC-0017",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "money",
   "topic_key": "us-penny-ended-nickel-costs-13-cents-2025",
   "title": "The penny died for losing money. This coin loses more.",
@@ -258,5 +258,6 @@
     }
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
-  "notes": "Verified 22 Dec 2026. Penny figure is FY2025 (3.02 cents); the widely quoted 3.69 cents is FY2024. 'Loses even more' is per coin (about 8 cents vs 2). Costs are production plus distribution, hence 'make and ship'. Nickel total is Jan-Nov 2026. Common Cents Act signed 20 Nov 2026 made the penny's end permanent (House Financial Services Committee); not needed in narration. All Commons images viewed, PD / CC0 / CC BY 2.0. Rejected: 'Centsless people' (writing on negative), Jefferson-Nickel-crop (ragged cut-out), LincolnCentGalvanoObv (poor scan), NARA child photo (identifiable child)."
+  "notes": "Verified 22 Dec 2026. Penny figure is FY2025 (3.02 cents); the widely quoted 3.69 cents is FY2024. 'Loses even more' is per coin (about 8 cents vs 2). Costs are production plus distribution, hence 'make and ship'. Nickel total is Jan-Nov 2026. Common Cents Act signed 20 Nov 2026 made the penny's end permanent (House Financial Services Committee); not needed in narration. All Commons images viewed, PD / CC0 / CC BY 2.0. Rejected: 'Centsless people' (writing on negative), Jefferson-Nickel-crop (ragged cut-out), LincolnCentGalvanoObv (poor scan), NARA child photo (identifiable child).",
+  "produced_at": "2026-12-23T10:12:20+00:00"
 }

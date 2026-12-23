@@ -20,3 +20,4 @@
 {"id": "SC-0015", "title": "Why are lasers still hitting the Moon?", "pillar": "science", "produced_at": "2026-12-22T10:11:20+00:00", "duration": 34.086, "seconds_to_produce": 236.1, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0019", "title": "The Roanoke clue wasn't a riddle", "pillar": "mysteries", "produced_at": "2026-12-22T21:48:53+00:00", "duration": 34.039, "seconds_to_produce": 240.0, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0011", "title": "Voyager 1 was built to last 5 years. It's still talking.", "pillar": "science", "produced_at": "2026-12-23T05:16:47+00:00", "duration": 503.789, "seconds_to_produce": 2873.3, "qc_passed": false, "fails": 1, "warnings": 2}
+{"id": "SC-0017", "title": "The penny died for losing money. This coin loses more.", "pillar": "money", "produced_at": "2026-12-23T10:12:20+00:00", "duration": 30.451, "seconds_to_produce": 279.7, "qc_passed": true, "fails": 0, "warnings": 0}
