@@ -1,0 +1,253 @@
+{
+  "id": "SC-0021",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "reindeer-eyes-tapetum-gold-to-blue-winter-stokkan-2013",
+  "title": "Why do reindeer eyes turn blue in winter?",
+  "hook": "Why do reindeer eyes turn blue in winter?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "blue",
+    "gold",
+    "mirror",
+    "cat's",
+    "weeks",
+    "sixty",
+    "less",
+    "terrible",
+    "pressure",
+    "squeezing",
+    "sensitive",
+    "blurrier"
+  ],
+  "scenes": [
+    {
+      "narration": "Why do reindeer eyes turn blue in winter?",
+      "headline": "GOLD IN SUMMER, *BLUE IN WINTER*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Rangifer tarandus fennicus (juvenile).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.68
+        }
+      ]
+    },
+    {
+      "narration": "In summer, a mirror behind the retina shines gold. It's the same kind of layer that makes a cat's eyes glow.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Reindeer at Kirkenes Norway Near The Arctic Ocean - NOAA Photo Library.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6
+        },
+        {
+          "src": "commons",
+          "file": "File:Rentier fws 1.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "focusX": 0.62
+        },
+        {
+          "src": "commons",
+          "file": "File:Eyeshine in Felis catus (domestic cat) 3.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.84
+        }
+      ]
+    },
+    {
+      "narration": "Then the Arctic sun sets, and stays down for weeks. The mirror turns deep blue.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "iss042e215971",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "label": "Scandinavia by night, from orbit"
+        },
+        {
+          "src": "commons",
+          "file": "File:Aurora borealis over Eielson Air Force Base, Alaska.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But blue reflects about sixty percent less light. In the dark, that sounds like a terrible trade.",
+      "stat": {
+        "value": 60,
+        "decimals": 0,
+        "prefix": "-",
+        "suffix": "%",
+        "label": "light reflected, winter vs summer",
+        "at_word": "sixty"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Close-up of three reindeer on a snowcovered plain.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.55
+        },
+        {
+          "src": "commons",
+          "file": "File:Caribou Rangifer tarandus caribou (47796957741).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5
+        }
+      ]
+    },
+    {
+      "narration": "Researchers think wide pupils raise the pressure inside the eye, squeezing the mirror's fibres together. The light that doesn't escape scatters across the retina, and their eyes become more sensitive.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Norvegia-2024-A-1000000-A-1000000-A-10000 08.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.3
+        },
+        {
+          "src": "commons",
+          "file": "File:Sørsame (8220918846).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.78
+        },
+        {
+          "src": "commons",
+          "file": "File:Aurora over the boreal forest (57be20e1-a3cf-453e-9632-2d38df39b643).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Caribou (16272522662).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "The catch: probably blurrier vision. So if anyone asks,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Norvegia-2024-A-1000000-A-1000000-A-10000 06.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.35
+        },
+        {
+          "src": "commons",
+          "file": "File:Porsanger, Norway - panoramio (6).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.6
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Reindeer tapetum lucidum reflects gold in summer and deep blue in winter; winter eyes reflected about 60% less light; retinal sensitivity was significantly higher in winter; proposed mechanism is dilated pupils raising intraocular pressure and compressing collagen spacing; reduced acuity is a likely trade-off",
+      "citation": "Stokkan et al., Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280: 20132451 (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3826237/"
+    },
+    {
+      "claim": "Blue light is scattered more, stimulating more photoreceptors; the image is more blurred in winter",
+      "citation": "UiT The Arctic University of Norway, Rudolph's eyes turn blue for Christmas (2013)",
+      "url": "https://en.uit.no/go/target/355402"
+    },
+    {
+      "claim": "Follow-up work supports fibril packing as the cause of the colour shift, but whether the change is an adaptation or a side effect of pupil dilation is still questioned",
+      "citation": "Commentary on Fosbury & Jeffery (2022), PMC9489282",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9489282"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Why do reindeer eyes turn blue in winter? #shorts",
+      "description": "Behind a reindeer's retina sits a reflective layer, the tapetum lucidum, like the one that makes a cat's eyes shine. In summer it reflects gold. In the dark Arctic winter it reflects deep blue, sending about 60% less light back out, while the retina becomes more sensitive. Researchers think pressure from permanently wide pupils squeezes the layer's fibres together. It is the reflection that changes, not the iris, and scientists still debate whether the change is an adaptation or a side effect.\n\nSources:\n- Stokkan et al. (2013), Proc. R. Soc. B: https://pmc.ncbi.nlm.nih.gov/articles/PMC3826237/\n- UiT The Arctic University of Norway: https://en.uit.no/go/target/355402\n- Commentary (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9489282\n\nReindeer and caribou are the same species. Aurora pictures are illustrative.",
+      "tags": [
+        "reindeer",
+        "christmas",
+        "animal facts",
+        "arctic",
+        "science",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The mirror behind a reindeer's retina is gold in summer and deep blue in winter, and its eyes get more sensitive in the dark. Source: Stokkan et al., Proc. R. Soc. B 2013. #reindeer #christmas #science #animals #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why do reindeer eyes turn blue in winter?\n\nThe reflective layer behind the retina shifts from gold to deep blue in the Arctic dark, and the eye becomes more sensitive to light.\n\nSource: Stokkan et al., Proc. R. Soc. B 2013; UiT The Arctic University of Norway.\n\n#reindeer #christmas #science #arctic #strangecurve"
+    },
+    "facebook": {
+      "caption": "Reindeer eyes reflect gold in summer and deep blue in winter, and they become more sensitive in the Arctic dark. Source: Stokkan et al., Proc. R. Soc. B 2013. #reindeer #christmas #science"
+    }
+  },
+  "created_by": "daily editor (new topic, 22 Dec 2026)",
+  "notes": "Verified 22 Dec 2026. The colour change is in the tapetum reflection, not the iris (stated as \"a mirror behind the retina\" and in the description). Mechanism is hedged with \"researchers think\": the 2013 paper says it did not prove the functional link, and the 2022 commentary raises a side-effect explanation. Sensitivity increase was measured. \"Probably blurrier\" = the authors infer lower acuity. No accepted-licence photo of the blue or gold reindeer tapetum was available, so no shot claims to show it. Caribou photos are the same species (Rangifer tarandus). Seasonal: best posted before the end of December. All images viewed; PD / CC0 / CC BY / NASA. Rejected: CC BY-SA files, race photo (identifiable people), scans with visible frames."
+}
