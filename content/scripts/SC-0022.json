@@ -52,7 +52,8 @@
           "proc": {
             "kind": "paper"
           },
-          "move": "pan_up"
+          "move": "pan_up",
+          "focusX": 0.36
         },
         {
           "src": "commons",
