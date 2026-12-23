@@ -1,7 +1,7 @@
 {
   "id": "SC-0018",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "saturn-ring-rain-losing-rings-odonoghue-2018",
   "title": "Saturn is losing its rings",
@@ -234,5 +234,6 @@
     }
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
-  "notes": "Verified 22 Dec 2026 against the NASA 2018 release and the PIA14943 caption. Age of the rings left out on purpose: the 2018 release favours young rings (<100M years) but Hyodo et al. (Nature Geoscience, Dec 2024) argue they may be about as old as Saturn. The <100M years remaining figure is presented as a 2018 estimate. Last line runs into the first line for the loop. All NASA images viewed; PIA16842 is an artist concept and labelled. Rejected: ARC-1981-AC81-7069 (callouts), PIA11674 (two-panel), PIA08329/PIA17172 (near-identical wide mosaics)."
+  "notes": "Verified 22 Dec 2026 against the NASA 2018 release and the PIA14943 caption. Age of the rings left out on purpose: the 2018 release favours young rings (<100M years) but Hyodo et al. (Nature Geoscience, Dec 2024) argue they may be about as old as Saturn. The <100M years remaining figure is presented as a 2018 estimate. Last line runs into the first line for the loop. All NASA images viewed; PIA16842 is an artist concept and labelled. Rejected: ARC-1981-AC81-7069 (callouts), PIA11674 (two-panel), PIA08329/PIA17172 (near-identical wide mosaics).",
+  "produced_at": "2026-12-23T21:49:06+00:00"
 }
