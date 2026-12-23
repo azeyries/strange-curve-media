@@ -1,0 +1,246 @@
+{
+  "id": "SC-0022",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "racetrack-playa-sailing-stones-ice-norris-2014",
+  "title": "These rocks move when nobody is watching",
+  "hook": "These rocks move when nobody is watching.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "move",
+    "nobody",
+    "trails",
+    "1940s",
+    "never",
+    "GPS",
+    "sixty",
+    "ice",
+    "windowpane",
+    "breeze",
+    "slowly"
+  ],
+  "scenes": [
+    {
+      "narration": "These rocks move when nobody is watching.",
+      "headline": "DEATH VALLEY'S *MOVING ROCKS*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sailing Stones (3992378748).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch"
+        }
+      ]
+    },
+    {
+      "narration": "They sit on a dry lake bed in Death Valley, at the end of long trails in the mud.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:National Park Service (48754084298).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up"
+        },
+        {
+          "src": "commons",
+          "file": "File:Racetrack, Death Valley National Park.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52
+        }
+      ]
+    },
+    {
+      "narration": "Since the 1940s, scientists blamed dust devils, fierce winds, even ice. But no one had seen one move.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sliding rocks by John Fowler 2.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.68
+        },
+        {
+          "src": "commons",
+          "file": "File:Racetrack Playa (Pirate Scott).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "commons",
+          "file": "File:Racing rock at Racetrack Playa, 2011.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.3
+        }
+      ]
+    },
+    {
+      "narration": "So one team fitted rocks with GPS, and waited.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Mysterious Roving Rocks of Racetrack Playa (4882084693).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "commons",
+          "file": "File:Sailing Stone (3979385396).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6
+        }
+      ]
+    },
+    {
+      "narration": "Then, one day in December 2013, more than sixty rocks slid.",
+      "stat": {
+        "value": 60,
+        "decimals": 0,
+        "suffix": "+",
+        "label": "rocks moved on 20 December 2013",
+        "at_word": "sixty"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Racetrack playa at sunrise - panoramio.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Racetrack playa 2013-12-20.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "label": "Fresh trails, 20 December 2013"
+        }
+      ]
+    },
+    {
+      "narration": "A shallow pond had frozen overnight, thin as a windowpane. As it broke up, a light breeze pushed the ice, and the ice pushed the rocks.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sliding-Rocks-on-Racetrack-Playa-Death-Valley-National-Park-First-Observation-of-Rocks-in-Motion-pone.0105948.g004.jpg",
+          "min_side": 650,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "label": "One of the GPS rocks"
+        },
+        {
+          "src": "commons",
+          "file": "File:Sliding rocks by John Fowler.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "commons",
+          "file": "File:Racetrack 2013 (35436407496).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.2
+        }
+      ]
+    },
+    {
+      "narration": "So slowly, you could easily miss it. That's why",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:A lone rock with its trail on the Racetrack playa. (bafbecc6-178c-43d7-aa49-d4501fa5ca8a).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.72
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "First direct observation of rocks in motion; movement mechanism debated since the 1940s (dust devils, very high winds, ice and other ideas); 15 GPS-instrumented rocks; more than 60 rocks moved on 20 December 2013; 3-6 mm \"windowpane\" ice; light winds of about 4-5 m/s; 2-5 m per minute; low speed makes movement hard to detect by casual observation",
+      "citation": "Norris, Norris, Lorenz, Ray & Jackson, Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion, PLOS ONE 9(8): e105948 (2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553/"
+    },
+    {
+      "claim": "First direct observations of the sailing stones moving, pushed by floating ice sheets under light winds of about 10 mph after a shallow pond formed in December 2013",
+      "citation": "National Park Service, Death Valley National Park news release (2014)",
+      "url": "https://nps.gov/deva/learn/news/racetrack.htm"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "These rocks move when nobody is watching #shorts",
+      "description": "The sailing stones of Racetrack Playa in Death Valley leave long trails in the mud, and their movement was debated from the 1940s. In December 2013 a research team with GPS-fitted rocks finally caught them moving: thin floating ice, pushed by a light breeze, shoved more than 60 rocks along on one day, at a few metres per minute.\n\nPlease stay off the playa when it is wet and never move the rocks.\n\nSources:\n- Norris et al. (2014), PLOS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553/\n- National Park Service: https://nps.gov/deva/learn/news/racetrack.htm",
+      "tags": [
+        "death valley",
+        "sailing stones",
+        "racetrack playa",
+        "mystery",
+        "geology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Death Valley's rocks leave trails in the mud, and nobody had seen one move until December 2013. Thin ice and a light breeze did it. Source: Norris et al., PLOS ONE 2014. #deathvalley #mystery #geology #nature #didyouknow"
+    },
+    "instagram": {
+      "caption": "These rocks move when nobody is watching.\n\nScientists debated Death Valley's sailing stones from the 1940s. In December 2013 a team caught them in motion: windowpane-thin ice, pushed by a light breeze, slid more than 60 rocks in one day.\n\nSource: Norris et al., PLOS ONE 2014; National Park Service.\n\n#deathvalley #sailingstones #mystery #geology #strangecurve"
+    },
+    "facebook": {
+      "caption": "Death Valley's rocks leave long trails in the mud. In December 2013 scientists finally caught them moving, pushed by thin sheets of ice in a light breeze. Sources: PLOS ONE 2014, National Park Service. #deathvalley #geology #mystery"
+    }
+  },
+  "created_by": "daily editor (new topic, 22 Dec 2026)",
+  "notes": "Verified 22 Dec 2026 against the PLOS ONE paper (PMC4146553) and the NPS release. \"Fierce winds\" covers the earlier very-high-wind hypotheses; ice was itself an old hypothesis, hence \"even ice\". \"No one had ever seen one move\" = the paper is titled first observation of rocks in motion. \"20 December 2013\" photo is the Norris et al. image of the fresh trails; the g004 figure shows one of their GPS rocks. Other photos show the same playa at other times. All images viewed; PD / CC0 / CC BY. Rejected: g002 and g008 (multi-panel, labels), intern photos (identifiable people), rock with hat and sunglasses."
+}
