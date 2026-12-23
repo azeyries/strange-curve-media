@@ -1,0 +1,257 @@
+{
+  "id": "SC-0020",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "yap-stone-money-sunk-at-sea-furness-friedman-fed-gold-1932",
+  "title": "The family whose fortune sat on the ocean floor",
+  "hook": "This fortune is on the ocean floor.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "fortune",
+    "ocean",
+    "stone",
+    "hundreds",
+    "storm",
+    "sank",
+    "still",
+    "money",
+    "rich",
+    "1932",
+    "gold",
+    "never",
+    "drawers",
+    "agrees"
+  ],
+  "scenes": [
+    {
+      "narration": "This fortune is on the ocean floor.",
+      "headline": "RICH FROM A *SUNKEN STONE*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:\"fei\" = Yap Stone Money (2849026175).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "label": "Stone money, Yap"
+        }
+      ]
+    },
+    {
+      "narration": "On the Pacific island of Yap, money was giant stone discs, carved hundreds of miles away.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Yap stone money 3.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Community house of Yorlap (Yap Islands) with stone money made in Palau NOAA.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.35
+        }
+      ]
+    },
+    {
+      "narration": "One man was bringing home an enormous one when a storm hit. It sank.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:HH1883 pg125 Hafen von Jap.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.76,
+          "label": "Yap harbour, 1880s print"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "iss043e183985",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.4
+        }
+      ]
+    },
+    {
+      "narration": "But everyone agreed: it was still his, and still money.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ancient Yapese stone money.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Îles Yap, pierres prêtes au transport, Die Hamburger Südsee-Expedition 1908-1910.tif",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.45
+        }
+      ]
+    },
+    {
+      "narration": "Generations later, no one alive had seen it. His family was still rich.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "iss056e097560",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.66
+        },
+        {
+          "src": "commons",
+          "file": "File:Traditional Yapese meeting house.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up"
+        }
+      ]
+    },
+    {
+      "narration": "Sound strange? In 1932, France asked New York's Federal Reserve to turn its dollars into gold.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Financial district rooftops III in Manhattan in 1938.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "commons",
+          "file": "File:Federal Reserve Bldg., Manhattan (NYPL b13668355-482832).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "label": "Federal Reserve Bank of New York"
+        }
+      ]
+    },
+    {
+      "narration": "Economist Milton Friedman wrote that the gold never left. It just moved to drawers marked French.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:West Point gold.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "illustrative": true,
+          "focusX": 0.35
+        },
+        {
+          "src": "commons",
+          "file": "File:Photograph of a vault with gold bars - NARA - 296609.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true,
+          "focusX": 0.75
+        }
+      ]
+    },
+    {
+      "narration": "Money works because everyone agrees it does. Even when",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Yap stone money 1.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.6
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Yap stone money (fei) was quarried on the Pelao (Palau) islands, about 400 miles away; an ancestor of one family lost an enormous stone in a storm two or three generations earlier; no one, not even the family, had seen it, yet its ownership and purchasing power were acknowledged by everyone",
+      "citation": "William Henry Furness 3rd, The Island of Stone Money: Uap of the Carolines (1910), via Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/72830/pg72830-images.html"
+    },
+    {
+      "claim": "In 1932-33 the Bank of France asked the New York Fed to convert its dollar assets into gold and hold it; the gold was moved to separate, labelled drawers in the same vault",
+      "citation": "Milton Friedman, The Island of Stone Money (Hoover Institution, 1991; reprinted in Money Mischief, 1992), text reproduced online",
+      "url": "https://makingfriendsandenemies.blogspot.com/2010/09/island-of-stone-money.html"
+    },
+    {
+      "claim": "The New York Fed holds gold for other account holders, and ownership transfers are moves between vault compartments",
+      "citation": "Federal Reserve Bank of New York, Gold Vault",
+      "url": "https://www.newyorkfed.org/aboutthefed/goldvault.html"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "The family whose fortune sat on the ocean floor #shorts",
+      "description": "On the island of Yap, money was giant stone discs. One family's stone sank in a storm, and according to a 1910 account by William Henry Furness, everyone agreed it still counted, generations after anyone had seen it. Economist Milton Friedman compared it to 1932-33, when the New York Fed converted French dollars into gold by moving bars to labelled drawers in the same vault.\n\nSources:\n- W. H. Furness, The Island of Stone Money (1910): https://www.gutenberg.org/cache/epub/72830/pg72830-images.html\n- Milton Friedman, The Island of Stone Money (1991), reproduced here: https://makingfriendsandenemies.blogspot.com/2010/09/island-of-stone-money.html\n- New York Fed, Gold Vault: https://www.newyorkfed.org/aboutthefed/goldvault.html\n\nStorm, ocean and gold pictures are illustrative. Research, not financial advice.",
+      "tags": [
+        "yap",
+        "stone money",
+        "history of money",
+        "gold",
+        "federal reserve",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "A family on Yap stayed rich thanks to a giant stone nobody alive had seen, because it was at the bottom of the sea. Sources: W. H. Furness (1910), Milton Friedman (1991). #money #history #yap #gold #didyouknow"
+    },
+    "instagram": {
+      "caption": "This fortune is on the ocean floor.\n\nOn Yap, money was giant stone discs. One sank in a storm, and everyone agreed it still counted. Milton Friedman saw the same idea in New York's gold vault.\n\nSources: W. H. Furness (1910); Milton Friedman (1991). Research, not financial advice.\n\n#money #history #yap #gold #strangecurve"
+    },
+    "facebook": {
+      "caption": "On the island of Yap, one family's fortune was a giant stone at the bottom of the sea, and everyone agreed it still counted. Sources: W. H. Furness (1910), Milton Friedman (1991). #money #history #gold"
+    }
+  },
+  "created_by": "daily editor (new topic, 22 Dec 2026)",
+  "notes": "Verified 22 Dec 2026. The sunken stone is a story Furness was told on Yap (published 1910), so descriptions attribute it. The 1932 gold detail is Friedman's account and is attributed to him in narration; the primary Hoover paper was not opened, only an online reproduction. New York Fed page confirms ownership transfers happen as moves between compartments. \"Hundreds of miles\" = Furness's 400. Typhoon photo is Noul (2015), which brushed Yap; gold photos are West Point and a US Mint vault, not the New York Fed, so marked illustrative. All images viewed; PD / CC0 / CC BY / NASA. Rejected: Hibiya Park and museum stones (not on Yap), Furness 1903 plate (printed caption), New York Fed vault photo (534 px)."
+}
