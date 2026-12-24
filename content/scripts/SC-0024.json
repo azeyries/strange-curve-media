@@ -1,0 +1,252 @@
+{
+  "id": "SC-0024",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "moondust-gunpowder-smell-apollo-no-smell-on-earth",
+  "title": "Moondust smelled like gunpowder. Then it stopped.",
+  "hook": "The Moon smells like gunpowder.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "gunpowder",
+    "dust",
+    "cabin",
+    "carbine",
+    "no",
+    "glass",
+    "stranger",
+    "smell",
+    "oxygen",
+    "burn",
+    "seals",
+    "over",
+    "proved"
+  ],
+  "scenes": [
+    {
+      "narration": "The Moon smells like gunpowder.",
+      "headline": "APOLLO CREWS *SMELLED IT*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-44-6667",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch"
+        }
+      ]
+    },
+    {
+      "narration": "Nobody could smell it outside. But dust clung to the Apollo spacesuits, and came back into the cabin.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as17-134-20426",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.2
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-137-20979",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-134-20481",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_up",
+          "focusX": 0.8,
+          "label": "Apollo 17, 1972"
+        }
+      ]
+    },
+    {
+      "narration": "Gene Cernan said it was like someone had just fired a carbine.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "AS17-145-22224",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "label": "Gene Cernan, after a moonwalk"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-134-20530",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Harrison Schmitt, Apollo 17"
+        }
+      ]
+    },
+    {
+      "narration": "Yet there's no gunpowder in it. Almost half is glass, made by meteoroid impacts.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "S73-15171",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 17 soil, magnified"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-137-20990",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "Stranger still: back on Earth, the dust had no smell at all.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "S69-39996",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "label": "Apollo 11 samples arrive, 1969"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S71-43050",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Apollo 15 sample"
+        }
+      ]
+    },
+    {
+      "narration": "One theory: fresh moondust reacts with oxygen, like a very slow burn. The sharp grains cut their containers' seals, so the reaction may have been over before anyone checked.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5877",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.55
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-45002",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-40749",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.45
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "s72-56362",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45
+        }
+      ]
+    },
+    {
+      "narration": "Nobody has proved it. But the astronauts kept reporting it:",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as16-106-17340",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.25,
+          "label": "John Young, Apollo 16"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Apollo crews said moondust in the cabin smelled like gunpowder; Cernan: \"smells like someone just fired a carbine in here\"; almost half is silicon dioxide glass created by meteoroids; on Earth it has no smell; jagged dust cut container seals and let in oxygen and water vapor; oxidation is one of several proposed explanations",
+      "citation": "Science@NASA (Dr. Tony Phillips), The Mysterious Smell of Moondust (2006), republished by Phys.org",
+      "url": "https://phys.org/news/2006-02-mysterious-moondust.pdf"
+    },
+    {
+      "claim": "The question of why moondust smells like gunpowder remains open",
+      "citation": "Science News, The Mysterious Smell of Moondust (2006)",
+      "url": "https://www.sciencenews.org/article/mysterious-smell-moondust"
+    },
+    {
+      "claim": "Astronauts from every landed Apollo mission reported the smell",
+      "citation": "Jillian Scudder, The Moon Smells Like Gunpowder, Nautilus",
+      "url": "https://nautil.us/the-moon-smells-like-gunpowder-261483"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Moondust smelled like gunpowder. Then it stopped. #shorts",
+      "description": "Apollo astronauts said the dust they tracked into the lunar module smelled like spent gunpowder. It isn't gunpowder: almost half of it is glass made by meteoroid impacts. Back on Earth, the samples had no smell. One proposed explanation is slow oxidation that finished before the samples were studied; others include moisture and trapped solar wind gases. None has been proven.\n\nSources:\n- Science@NASA, The Mysterious Smell of Moondust (2006), via Phys.org: https://phys.org/news/2006-02-mysterious-moondust.pdf\n- Science News: https://www.sciencenews.org/article/mysterious-smell-moondust\n- Nautilus: https://nautil.us/the-moon-smells-like-gunpowder-261483\n\nPhotos: NASA, from Apollo 11, 15, 16 and 17.",
+      "tags": [
+        "moon",
+        "apollo",
+        "nasa",
+        "moondust",
+        "space facts",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Apollo astronauts said moondust smelled like spent gunpowder. Back on Earth the smell was gone. Source: Science@NASA. #moon #apollo #nasa #space #didyouknow"
+    },
+    "instagram": {
+      "caption": "The Moon smells like gunpowder.\n\nAt least that's what Apollo crews reported from inside the cabin. By the time the dust was studied on Earth, the smell was gone, and nobody has proved why.\n\nSource: Science@NASA (2006). Photos: NASA.\n\n#moon #apollo #nasa #space #strangecurve"
+    },
+    "facebook": {
+      "caption": "Apollo astronauts said moondust smelled like spent gunpowder. Back on Earth, the smell was gone. Source: Science@NASA. #moon #apollo #nasa"
+    }
+  },
+  "created_by": "daily editor (new topic, 23 Dec 2026)",
+  "notes": "Verified 23 Dec 2026. Cernan line is a paraphrase of his recorded quote. The oxidation idea is Gary Lofgren's (NASA JSC) and is presented as one theory; the article lists others and says the question is open. The original NASA page was not opened, only the Phys.org republication. All images viewed, all NASA. S73-15171 is the Apollo 17 orange soil, so it is labelled as Apollo 17 soil, not typical dust."
+}
