@@ -1,7 +1,7 @@
 {
   "id": "SC-0011",
   "format": "long",
-  "status": "qc_failed",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "voyager-1-longform-49-years-one-light-day",
   "title": "Voyager 1 was built to last 5 years. It's still talking.",
@@ -311,9 +311,16 @@
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_in",
-          "label": "Earth and Moon, Sept 18, 1977",
-          "fit": true
+          "move": "zoom_out",
+          "label": "Earth and Moon, Sept 18, 1977 (rotated)",
+          "rotate": 90,
+          "crop": [
+            0,
+            0.05,
+            1,
+            0.65
+          ],
+          "mat": 0.12
         }
       ]
     },
@@ -1348,17 +1355,26 @@
       ]
     },
     {
-      "narration": "On December 8th, engineering data came back. What caused the failure is still unknown, and the science data is still paused.",
+      "narration": "On December 8th, engineering data came back. On December 19th, the first science data did too. Engineers are still studying the computers' memory, looking for what went wrong.",
       "shots": [
         {
           "src": "nasa",
-          "nasa_id": "PIA00013",
+          "nasa_id": "PIA26150",
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_out",
-          "label": "Earth and Moon from Voyager 1, 1977",
-          "fit": true
+          "move": "zoom_in",
+          "label": "Goldstone at sunset",
+          "focusX": 0.3
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA13320",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Antenna work, Goldstone"
         }
       ]
     },
@@ -1486,12 +1502,17 @@
       "claim": "Voyager 1 down to two working science instruments",
       "citation": "Scientific American, NASA's Voyager 1 spacecraft down to just two working science instruments (Apr 2026)",
       "url": "https://www.scientificamerican.com/article/nasas-voyager-1-spacecraft-down-to-just-two-working-science-instruments/"
+    },
+    {
+      "claim": "Science data commanded on Dec 17, first received Dec 19 2026; memory readouts from two of three onboard computers are being analyzed",
+      "citation": "NASA Voyager blog (22 Dec 2026)",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
     }
   ],
   "platform_copy": {
     "youtube": {
       "title": "Voyager 1 Was Built for 5 Years. It's Still Talking.",
-      "description": "In November 2026, NASA's Voyager 1 went silent four days before becoming the first spacecraft one full light-day from Earth. This is the 49-year story of how a probe built for a five-year trip kept going: the once-in-175-years planetary alignment, the first volcano found on another world, the Titan gamble, the Pale Blue Dot, the Golden Record, the jump into interstellar space, a memory chip that died 15 billion miles away, and a power supply that shrinks every year.\n\nSources:\n- NASA news release, Voyager 1 one light-day (19 Nov 2026): https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/\n- NASA Voyager blog (10 Dec 2026): https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/\n- NASA Voyager 1 mission page: https://science.nasa.gov/mission/voyager/voyager-1/\n- NASA, The Planetary Voyage: https://science.nasa.gov/mission/voyager/planetary-voyage\n- NASA Photojournal, Volcanic Eruptions on Io: https://science.nasa.gov/photojournal/volcanic-eruptions-on-io/\n- NASA, 10 things about the Pale Blue Dot: https://science.nasa.gov/solar-system/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/\n- NASA, Golden Record contents: https://science.nasa.gov/mission/voyager/golden-record-contents/images/\n- NASA JPL (Apr 2024): https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth\n- NASA (Mar 2025): https://www.nasa.gov/missions/voyager-program/nasa-turns-off-2-voyager-science-instruments-to-extend-mission/\n- NASA JPL (Apr 2026): https://www.jpl.nasa.gov/news/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/\n\nSpacecraft renderings are artist's concepts. Some images are from Voyager 2, Galileo, Cassini and Spitzer and are labelled on screen.",
+      "description": "In November 2026, NASA's Voyager 1 went silent four days before becoming the first spacecraft one full light-day from Earth. This is the 49-year story of how a probe built for a five-year trip kept going: the once-in-175-years planetary alignment, the first volcano found on another world, the Titan gamble, the Pale Blue Dot, the Golden Record, the jump into interstellar space, a memory chip that died 15 billion miles away, and a power supply that shrinks every year.\n\nSources:\n- NASA news release, Voyager 1 one light-day (19 Nov 2026): https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/\n- NASA Voyager blog (10 Dec 2026): https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/\n- NASA Voyager blog (22 Dec 2026): https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/\n- NASA Voyager 1 mission page: https://science.nasa.gov/mission/voyager/voyager-1/\n- NASA, The Planetary Voyage: https://science.nasa.gov/mission/voyager/planetary-voyage\n- NASA Photojournal, Volcanic Eruptions on Io: https://science.nasa.gov/photojournal/volcanic-eruptions-on-io/\n- NASA, 10 things about the Pale Blue Dot: https://science.nasa.gov/solar-system/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/\n- NASA, Golden Record contents: https://science.nasa.gov/mission/voyager/golden-record-contents/images/\n- NASA JPL (Apr 2024): https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth\n- NASA (Mar 2025): https://www.nasa.gov/missions/voyager-program/nasa-turns-off-2-voyager-science-instruments-to-extend-mission/\n- NASA JPL (Apr 2026): https://www.jpl.nasa.gov/news/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/\n\nSpacecraft renderings are artist's concepts. Some images are from Voyager 2, Galileo, Cassini and Spitzer and are labelled on screen.",
       "tags": [
         "voyager 1",
         "nasa",
@@ -1505,6 +1526,6 @@
     }
   },
   "created_by": "long-form thread (19 Dec 2026), first long-form script; test-rendered at 8:23 before PR 16 landed",
-  "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters.",
-  "produced_at": "2026-12-23T05:16:47+00:00"
+  "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters. 24 Dec 2026: replaced two near-black shots that failed QC. Final render passed QC and a start-to-end visual check; cleared for auto-publish. Ending updated 24 Dec: science data resumed 19 Dec (NASA, 22 Dec).",
+  "produced_at": "2026-12-24T08:38:32+00:00"
 }
