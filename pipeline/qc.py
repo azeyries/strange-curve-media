@@ -8,7 +8,6 @@ import re
 import subprocess
 from pathlib import Path
 
-from . import narration_qc
 from .config import SCRIPTS, is_long, pipeline_config, video_spec
 from .visuals import ALLOWED_LICENSES
 
@@ -98,6 +97,7 @@ def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]
         add("audio.true_peak", float(pk[-1]) <= ac["true_peak_max"], f"{pk[-1]} dBTP")
     # the narration has the right pitch and is all there, at the right speed, in the finished file
     if voice_wav:
+        from . import narration_qc  # needs numpy, which the publish workflow does not install
         for row in narration_qc.check(voice_wav, video, voice_id):
             add(*row)
     # silence gaps > 1.5 s inside the video
