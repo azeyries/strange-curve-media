@@ -1,0 +1,101 @@
+{
+  "id": "SC-0027",
+  "style": "3d",
+  "renderer": "3d",
+  "scene3d": "skyscraper",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "citicorp-center-1978-night-welding",
+  "title": "They welded this skyscraper in secret, at night",
+  "hook": "They welded this skyscraper in secret, at night.",
+  "experiment": "look:3d",
+  "topic_source": "own",
+  "voice": {
+    "id": "am_michael",
+    "speed": 1.16
+  },
+  "voice_fixed": true,
+  "source_label": "LeMessurier/Duke, NIST",
+  "emphasis": [
+    "welded",
+    "secret",
+    "night",
+    "stilts",
+    "church",
+    "braces",
+    "weld",
+    "bolts",
+    "corners",
+    "160",
+    "4",
+    "200",
+    "joints",
+    "1995",
+    "less"
+  ],
+  "scenes": [
+    {
+      "narration": "They welded this skyscraper in secret, at night."
+    },
+    {
+      "narration": "It opened in New York in 1977, standing on stilts. They're not at the corners, because a church owned one of them."
+    },
+    {
+      "narration": "Inside, giant V-shaped braces carry the wind down to those stilts."
+    },
+    {
+      "narration": "The plan said to weld them. The builders used bolts."
+    },
+    {
+      "narration": "Then the engineer checked wind hitting the corners. The load on some bolts jumped by 160 percent."
+    },
+    {
+      "narration": "So in 1978, welders worked until 4 a.m., sealing over 200 joints under steel plates.",
+      "reveal": true
+    },
+    {
+      "narration": "The public found out in 1995. A later study says the wind was less of a threat than they feared."
+    },
+    {
+      "narration": "But back then, nobody was told why"
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Mid-side stilts because of St. Peter's Church; chevron braces; bolts replaced welds; quartering wind raised brace load 40% and bolt load 160%; welding 8 p.m. to 4 a.m.; 2-inch plates over more than 200 joints; 1995 disclosure",
+      "citation": "Joe Morgenstern, The Fifty-Nine-Story Crisis, The New Yorker (1995), hosted by Duke University",
+      "url": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm"
+    },
+    {
+      "claim": "Later NIST reassessment found quartering winds were not the threat they were thought to be",
+      "citation": "Citicorp Center engineering crisis (overview with NIST reference)",
+      "url": "https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "They welded this skyscraper in secret, at night #shorts",
+      "description": "New York's Citicorp Center stands on four stilts at the middle of its sides. In 1978 its engineer worried that corner winds could overload the bolted joints, and welders reinforced more than 200 of them at night. The public only learned about it in 1995. A later NIST study found the wind was less of a threat than feared.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Joe Morgenstern, The Fifty-Nine-Story Crisis, The New Yorker (1995), hosted by Duke University: https://people.duke.edu/~hpgavin/cee421/citicorp1.htm\n- Citicorp Center engineering crisis (overview with NIST reference): https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis",
+      "tags": [
+        "citicorp center",
+        "skyscraper",
+        "engineering",
+        "new york",
+        "history",
+        "3d animation",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "In 1978, welders secretly reinforced a New York skyscraper at night. The public found out in 1995. #engineering #newyork #skyscraper #history #didyouknow"
+    },
+    "instagram": {
+      "caption": "They welded this skyscraper in secret, at night.\n\nIn 1978, welders secretly reinforced a New York skyscraper at night. The public found out in 1995.\n\n#engineering #newyork #skyscraper #history #didyouknow #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1978, welders secretly reinforced a New York skyscraper at night. The public found out in 1995. #engineering #newyork #skyscraper #history #didyouknow"
+    }
+  },
+  "created_by": "3D Shorts test (24 Dec 2026)",
+  "notes": "NIST caveat included on purpose: the danger may have been overstated."
+}

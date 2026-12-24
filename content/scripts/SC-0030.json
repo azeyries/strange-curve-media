@@ -1,0 +1,105 @@
+{
+  "id": "SC-0030",
+  "style": "3d",
+  "renderer": "3d",
+  "scene3d": "undercity",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "derinkuyu-underground-city",
+  "title": "What did this man find behind his basement wall?",
+  "hook": "What did this man find behind his basement wall?",
+  "experiment": "look:3d",
+  "topic_source": "own",
+  "voice": {
+    "id": "am_michael",
+    "speed": 1.16
+  },
+  "voice_fixed": true,
+  "source_label": "Big Think, History.com",
+  "emphasis": [
+    "behind",
+    "basement",
+    "wall",
+    "1963",
+    "tunnel",
+    "room",
+    "stairs",
+    "city",
+    "stables",
+    "cellars",
+    "church",
+    "air",
+    "wells",
+    "stones",
+    "inside",
+    "hide",
+    "85",
+    "20000",
+    "first"
+  ],
+  "scenes": [
+    {
+      "narration": "What did this man find behind his basement wall?"
+    },
+    {
+      "narration": "In 1963, in the Turkish town of Derinkuyu, he knocked it down, and found a tunnel."
+    },
+    {
+      "narration": "The tunnel led to a room. Then another. Then stairs, going down."
+    },
+    {
+      "narration": "It was an entire city, carved into soft volcanic rock, with stables, cellars and a church."
+    },
+    {
+      "narration": "Narrow shafts carried fresh air down. Some of them were also wells."
+    },
+    {
+      "narration": "And in the tunnels, huge round stones could be rolled shut, from the inside. This was a place to hide.",
+      "reveal": true
+    },
+    {
+      "narration": "It goes about 85 metres down, with room for up to 20,000 people."
+    },
+    {
+      "narration": "Nobody is sure who dug it first. But it all started with one question."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "1963 basement wall; about 280 feet deep; about 20,000 people; air shafts, some doubling as wells; closed from the inside with rolling stones; builders uncertain; mainly a refuge",
+      "citation": "Frank Jacobs, Big Think, Derinkuyu underground city",
+      "url": "https://bigthink.com/strange-maps/derinkuyu-underground-city/"
+    },
+    {
+      "claim": "1963 discovery during a home expansion; stables, cellars, churches; 280 feet; up to 20,000 people",
+      "citation": "History.com, Derinkuyu underground city",
+      "url": "https://www.history.com/articles/derinkuyu-turkey-underground-city"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "What did this man find behind his basement wall? #shorts",
+      "description": "In 1963, a man in Derinkuyu, Turkey, knocked down a basement wall and found a tunnel. Behind it was an underground city about 85 metres deep, with room for up to 20,000 people and stone doors that closed from the inside.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Frank Jacobs, Big Think, Derinkuyu underground city: https://bigthink.com/strange-maps/derinkuyu-underground-city/\n- History.com, Derinkuyu underground city: https://www.history.com/articles/derinkuyu-turkey-underground-city",
+      "tags": [
+        "derinkuyu",
+        "underground city",
+        "turkey",
+        "cappadocia",
+        "mystery",
+        "3d animation",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "He knocked down a basement wall and found an underground city. #derinkuyu #turkey #mystery #history #undergroundcity"
+    },
+    "instagram": {
+      "caption": "What did this man find behind his basement wall?\n\nHe knocked down a basement wall and found an underground city.\n\n#derinkuyu #turkey #mystery #history #undergroundcity #strangecurve"
+    },
+    "facebook": {
+      "caption": "He knocked down a basement wall and found an underground city. #derinkuyu #turkey #mystery #history #undergroundcity"
+    }
+  },
+  "created_by": "3D Shorts test (24 Dec 2026)",
+  "notes": "Depth from History.com and Big Think (280 feet). Room layout on screen is simplified."
+}

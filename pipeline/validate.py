@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import sys
 
-from .config import SCRIPTS, load_json
+from .config import ROOT, SCRIPTS, load_json
 from .qc import check_script
 
 REQUIRED = ["id", "status", "pillar", "topic_key", "title", "scenes", "sources", "platform_copy"]
@@ -20,7 +20,12 @@ def validate(d: dict) -> list[str]:
         errs.append(f"bad status {d['status']}")
     if d.get("format") not in (None, "short", "long"):
         errs.append(f"bad format {d.get('format')}")
-    if d.get("style") == "v2" or d.get("format") == "long":
+    if d.get("renderer") == "3d":
+        if not (ROOT / "renderer3d" / "scenes" / f"{d.get('scene3d')}.js").exists():
+            errs.append(f"no 3D scene file for scene3d={d.get('scene3d')}")
+        if not d.get("source_label"):
+            errs.append("3D scripts need a source_label (shown on screen)")
+    if d.get("style") in ("v2", "3d") or d.get("format") == "long":
         if d["scenes"] and d["scenes"][-1].get("endcard"):
             errs.append("v2 and long-form scripts end on narration, not an endcard")
     elif not d["scenes"] or not d["scenes"][-1].get("endcard"):

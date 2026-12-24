@@ -1,0 +1,102 @@
+{
+  "id": "SC-0028",
+  "style": "3d",
+  "renderer": "3d",
+  "scene3d": "vault",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "ny-fed-gold-vault-cylinder",
+  "title": "How do you lock a gold vault with no door?",
+  "hook": "How do you lock a gold vault with no door?",
+  "experiment": "look:3d",
+  "topic_source": "own",
+  "voice": {
+    "id": "am_michael",
+    "speed": 1.16
+  },
+  "voice_fixed": true,
+  "source_label": "New York Fed, Minneapolis Fed",
+  "emphasis": [
+    "lock",
+    "no",
+    "door",
+    "eighty",
+    "bedrock",
+    "507000",
+    "gold",
+    "bars",
+    "122",
+    "countries",
+    "tunnel",
+    "90ton",
+    "turns",
+    "wall",
+    "airtight",
+    "clocks"
+  ],
+  "scenes": [
+    {
+      "narration": "How do you lock a gold vault with no door?"
+    },
+    {
+      "narration": "This one sits 80 feet under Manhattan, on solid bedrock."
+    },
+    {
+      "narration": "Inside are about 507,000 gold bars. The bank upstairs owns none of them."
+    },
+    {
+      "narration": "They sit in 122 locked compartments, and most belong to other countries and their central banks."
+    },
+    {
+      "narration": "So where's the door? There isn't one. The only way in is a short tunnel."
+    },
+    {
+      "narration": "But the tunnel is cut through a 90-ton steel cylinder. To lock up, the whole thing turns, and the tunnel faces solid wall.",
+      "reveal": true
+    },
+    {
+      "narration": "Then it drops a fraction of an inch, and seals airtight. Time clocks hold it shut until the next business day."
+    },
+    {
+      "narration": "So, if anyone ever asks you,"
+    }
+  ],
+  "sources": [
+    {
+      "claim": "80 feet below street level on bedrock; about 507,000 bars (2024); none owned by the New York Fed; 122 compartments; 90-ton cylinder in a 140-ton frame; airtight and watertight; time clocks until next business day",
+      "citation": "Federal Reserve Bank of New York, Gold Vault",
+      "url": "https://www.newyorkfed.org/aboutthefed/goldvault.html"
+    },
+    {
+      "claim": "There are no doors into the gold vault; 10-foot passageway through the cylinder; rotates 90 degrees, lowered about three-eighths of an inch; most gold belongs to foreign central banks and international organizations",
+      "citation": "Federal Reserve Bank of Minneapolis, The world's goldkeeper",
+      "url": "https://www.minneapolisfed.org/article/1991/the-worlds-goldkeeper"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "How do you lock a gold vault with no door? #shorts",
+      "description": "Eighty feet under Manhattan, about 507,000 gold bars sit behind something stranger than a door: a 90-ton steel cylinder with a tunnel through it. To lock the vault, the whole cylinder turns.\n\nResearch, not financial advice.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Federal Reserve Bank of New York, Gold Vault: https://www.newyorkfed.org/aboutthefed/goldvault.html\n- Federal Reserve Bank of Minneapolis, The world's goldkeeper: https://www.minneapolisfed.org/article/1991/the-worlds-goldkeeper",
+      "tags": [
+        "gold vault",
+        "federal reserve",
+        "new york",
+        "gold bars",
+        "how it works",
+        "3d animation",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The New York Fed's gold vault has no door. It has a 90-ton steel cylinder that turns. Research, not financial advice. #gold #newyork #howitworks #money #didyouknow"
+    },
+    "instagram": {
+      "caption": "How do you lock a gold vault with no door?\n\nThe New York Fed's gold vault has no door. It has a 90-ton steel cylinder that turns. Research, not financial advice.\n\n#gold #newyork #howitworks #money #didyouknow #strangecurve"
+    },
+    "facebook": {
+      "caption": "The New York Fed's gold vault has no door. It has a 90-ton steel cylinder that turns. Research, not financial advice. #gold #newyork #howitworks #money #didyouknow"
+    }
+  },
+  "created_by": "3D Shorts test (24 Dec 2026)",
+  "notes": "Bar count is the New York Fed's 2024 figure."
+}
