@@ -1,0 +1,267 @@
+{
+  "id": "SC-0023",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "ikea-effect-origami-bids-norton-mochon-ariely-2012",
+  "title": "Why would you overpay for your own bad origami?",
+  "hook": "Why pay more for your own bad origami?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "origami",
+    "money",
+    "worthless",
+    "five",
+    "twenty-three",
+    "experts",
+    "effort",
+    "apart",
+    "faded",
+    "half",
+    "finished"
+  ],
+  "scenes": [
+    {
+      "narration": "Why pay more for your own bad origami?",
+      "headline": "MAKERS BID *4X AS MUCH*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Aluminum (14080420593).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.55,
+          "thumb": true,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Researchers had people fold a paper crane or frog, then bid real money to keep it.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Selection of origami - chiyogami - washi papers.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Traditional-origami-2025.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Hiden Senbazuru Orikata.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "label": "Crane book, Japan, 1797"
+        }
+      ]
+    },
+    {
+      "narration": "Other people bid too. To them, it was nearly worthless: about five cents.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Crumpled tissue paper.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusY": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Pile of Pennies 3 (25890504285).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But the people who folded it bid twenty-three.",
+      "stat": {
+        "value": 23,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "¢",
+        "label": "average bid for their own origami",
+        "at_word": "twenty-three"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cranes (3760953238).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "That's almost what others bid for origami made by experts.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Origami Cranes folded by Takako Shimizu from Hiroshima (11050456756).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.42,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Golden (8667566014).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So, do we just love effort? Not quite.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Flimsy paper origami.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In other tests, when builders took their work apart, the effect faded. And people stopped just before the end bid less than half as much.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Free crumpled paper texture for layers (2978651767).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Allen keys.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Stack of coins 0214.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "We don't just love what we make. We love what we finished.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cranes made by Origami paper.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.65,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Origami experiment (N=106): builders bid $0.23 on average for their own origami, non-builders bid $0.05 for the same pieces and $0.27 for expert-made origami",
+      "citation": "Norton, Mochon & Ariely, The IKEA effect: When labor leads to love, Journal of Consumer Psychology 22(3), 453-460 (2012), doi:10.1016/j.jcps.2011.08.002 (Harvard DASH)",
+      "url": "https://dash.harvard.edu/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/download"
+    },
+    {
+      "claim": "Lego experiment: builders bid $0.84 for their own set vs $0.42 for a partner's; after building and unbuilding the gap was no longer significant. Box experiment: people who finished bid $1.46 on average, people stopped before the last two steps $0.59",
+      "citation": "Norton, Mochon & Ariely (2012), experiments 2 and 3 (author manuscript, Harvard DASH)",
+      "url": "https://dash.harvard.edu/entities/publication/73120378-ce76-6bd4-e053-0100007fdf3b"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "Why would you overpay for your own bad origami? #shorts",
+      "description": "In a 2012 paper on the \"IKEA effect\", people who folded their own paper crane or frog bid 23 cents on average to keep it. Others bid about 5 cents for the same pieces, and 27 cents for origami made by experts. In separate tests with Lego sets and a storage box, the effect faded when people took their work apart, and people stopped before the last steps bid far less than those who finished.\n\nSource:\n- Norton, Mochon & Ariely (2012), Journal of Consumer Psychology: https://dash.harvard.edu/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/download\n\nThese were small lab experiments with small sums. Pictures are illustrative, not from the study. Research, not financial advice.",
+      "tags": [
+        "ikea effect",
+        "psychology",
+        "behavioral economics",
+        "origami",
+        "money",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "People bid over 4x as much for origami they folded themselves as others would pay for it. Source: Norton, Mochon & Ariely 2012, J. Consumer Psychology. #psychology #money #ikeaeffect #origami #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why pay more for your own bad origami?\n\nPeople bid 23 cents for the crane or frog they folded. Others bid 5. But the effect depended on finishing the job.\n\nSource: Norton, Mochon & Ariely (2012), Journal of Consumer Psychology. Research, not financial advice.\n\n#psychology #money #ikeaeffect #origami #strangecurve"
+    },
+    "facebook": {
+      "caption": "People bid 23 cents for origami they folded themselves. Others offered about 5 cents for the same pieces. Source: Norton, Mochon & Ariely (2012), Journal of Consumer Psychology. #psychology #money #ikeaeffect"
+    }
+  },
+  "created_by": "daily editor (new topic, 23 Dec 2026)",
+  "notes": "Verified 23 Dec 2026 against the author manuscript. 0.23/0.05 = 4.6, stated as \"4x as much\" / \"over 4x\". The take-apart result is from the Lego experiment and the unfinished result ($0.59 vs $1.46, different groups) from the IKEA box experiment, hence \"in other tests\". The \"finished\" line is the authors' completion interpretation. Images illustrative; all viewed; PD / CC0 / CC BY. Rejected: PaperFrogs.jpg (burnt-in phone watermark), memorial-event crane photos with identifiable people, Hiroshima memorial cranes, CC BY-SA files."
+}
