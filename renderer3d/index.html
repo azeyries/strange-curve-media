@@ -5,4 +5,8 @@
 @font-face{font-family:'JetBrains Mono';font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}</style>
 <canvas id="out" width="1080" height="1920"></canvas>
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
-<script type="module" src="scene.js"></script>
+<script type="module">
+import * as kit from "./kit.js";
+window.begin = async (scene, timing, meta) => { await kit.start(await import(`./scenes/${scene}.js`), timing, meta); window.frame = kit.frame; };
+window.ready = true;
+</script>

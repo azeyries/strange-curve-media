@@ -14,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import audio, compose, qc, render, tts, visuals
+from . import audio, compose, qc, render, render3d, tts, visuals
 from .config import BUILD, LOGS, SCRIPTS, brand, is_long, load_json, pipeline_config, save_json, video_spec
 
 STYLE = ("cinematic documentary photograph, dramatic lighting, shallow depth of field, rich colour grade, "
@@ -53,16 +53,17 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
     print(f"[produce] {sid}: narration ({voice['id']} @ {voice['speed']})")
     long = is_long(script)
     spec = video_spec(script)
-    v2 = script.get("style") == "v2" or long
+    is3d = script.get("renderer") == "3d"  # one 3D scene instead of photos (renderer3d/)
+    v2 = script.get("style") in ("v2", "3d") or long
     # v2: tighter pauses and a short tail so the last line runs straight back into the hook (loop)
     gaps = (dict(sentence_gap=0.3, scene_gap=0.5, lead_in=0.3, end_gap=1.5) if long
             else dict(sentence_gap=0.2, scene_gap=0.24, lead_in=0.05, end_gap=0.35) if v2 else {})
     timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav", **gaps)
     save_json(work / "timing.json", timing)
     print(f"[produce] narration {timing['duration']}s; resolving visuals")
-    assets = [[visuals.resolve(s, STYLE_LONG if long else STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]
+    assets = [[] for _ in script["scenes"]] if is3d else [[visuals.resolve(s, STYLE_LONG if long else STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]
     save_json(work / "assets.json", assets)
-    shots = compose.build_shots(script, timing, assets)
+    shots = [] if is3d else compose.build_shots(script, timing, assets)
     cuts = [s["start"] for s in shots[1:]]
     stats = []
     for i, sc in enumerate(script["scenes"]):
@@ -80,9 +81,12 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
         audio.mix_v2(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], reveal_at, seed=seed)
     else:
         audio.mix(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], cuts, stats, seed=seed)
-    proj = compose.write_project(script, timing, shots, assets, work / "mix.wav", work / "project", b)
     final = work / f"{sid}.mp4"
-    render.render(proj, work / "mix.wav", final, timeout=6000 if long else 1800, size=(spec["width"], spec["height"]))
+    if is3d:
+        render3d.render(script, b, work, work / "mix.wav", final)
+    else:
+        proj = compose.write_project(script, timing, shots, assets, work / "mix.wav", work / "project", b)
+        render.render(proj, work / "mix.wav", final, timeout=6000 if long else 1800, size=(spec["width"], spec["height"]))
     results = pre + qc.check_video(final, script, timing, assets)
     summary = qc.summarise(results)
     render.contact_sheet(final, work / f"{sid}_contact.jpg", n=24 if long else 12, landscape=long)

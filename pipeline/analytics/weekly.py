@@ -27,7 +27,7 @@ FLOOR = 0.2           # every pillar keeps at least 20%
 MIN_MATURE = 6        # mature posts needed before weights move at all
 MIN_N = 5             # posts per group before a feature comparison counts
 P_MAX = 0.10
-COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "experiment")
+COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "experiment")
 
 
 def _views(plat: str, m: dict) -> int:
