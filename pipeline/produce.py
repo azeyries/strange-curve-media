@@ -16,6 +16,7 @@ from pathlib import Path
 
 from . import audio, compose, qc, render, tts, visuals
 from .config import BUILD, LOGS, SCRIPTS, brand, is_long, load_json, pipeline_config, save_json, video_spec
+from .voices import pick_voice
 
 STYLE = ("cinematic documentary photograph, dramatic lighting, shallow depth of field, rich colour grade, "
          "vertical composition, highly detailed, no text, no watermark, no logos")
@@ -49,7 +50,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
     pre = qc.check_script(script)
     if any(r["status"] == "fail" for r in pre):
         raise SystemExit(f"[produce] {sid} failed editorial checks: {[r for r in pre if r['status'] == 'fail']}")
-    voice = script.get("voice", b["voice"])
+    voice = pick_voice(script, [load_json(p) for p in SCRIPTS.glob("SC-*.json")], b)
     print(f"[produce] {sid}: narration ({voice['id']} @ {voice['speed']})")
     long = is_long(script)
     spec = video_spec(script)
@@ -83,7 +84,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
     proj = compose.write_project(script, timing, shots, assets, work / "mix.wav", work / "project", b)
     final = work / f"{sid}.mp4"
     render.render(proj, work / "mix.wav", final, timeout=6000 if long else 1800, size=(spec["width"], spec["height"]))
-    results = pre + qc.check_video(final, script, timing, assets)
+    results = pre + qc.check_video(final, script, timing, assets, voice_wav=work / "voice.wav", voice_id=voice["id"])
     summary = qc.summarise(results)
     render.contact_sheet(final, work / f"{sid}_contact.jpg", n=24 if long else 12, landscape=long)
     if long:
@@ -94,7 +95,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
             print(f"::warning::[produce] thumbnail failed: {e}")
     credits = sorted({a["credit"] for g in assets for a in g if a.get("credit") and a["type"] != "proc"})
     report = {
-        "id": sid, "title": script["title"], "pillar": script["pillar"],
+        "id": sid, "title": script["title"], "pillar": script["pillar"], "voice": voice,
         "produced_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "duration": timing["duration"], "seconds_to_produce": round(time.time() - t0, 1),
         "qc": summary, "asset_credits": credits,
@@ -106,7 +107,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
     LOGS.mkdir(exist_ok=True)
     with open(LOGS / "production_log.jsonl", "a", encoding="utf-8") as f:
         f.write(json.dumps({k: report[k] for k in ("id", "title", "pillar", "produced_at", "duration", "seconds_to_produce")}
-                           | {"qc_passed": summary["passed"], "fails": summary["fails"], "warnings": summary["warnings"]}) + "\n")
+                           | {"voice": voice["id"], "qc_passed": summary["passed"], "fails": summary["fails"], "warnings": summary["warnings"]}) + "\n")
     print(json.dumps({"id": sid, "qc_passed": summary["passed"], "fails": [r for r in results if r["status"] == "fail"],
                       "warnings": [r for r in results if r["status"] == "warn"]}, indent=1, ensure_ascii=False))
     return report
@@ -128,6 +129,7 @@ def main(argv=None):
         s = load_json(path)
         s["status"] = "produced" if rep["qc"]["passed"] else "qc_failed"
         s["produced_at"] = rep["produced_at"]
+        s["voice"] = rep["voice"]  # what was actually used; the stats and the rotation read this
         save_json(path, s)
     return 0 if rep["qc"]["passed"] else 2
 

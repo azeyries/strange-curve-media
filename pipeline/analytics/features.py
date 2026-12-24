@@ -46,6 +46,7 @@ def features(script: dict, duration: float | None = None) -> dict:
         "pillar": script.get("pillar"),
         "format": script.get("format", "short"),
         "style": script.get("style", "v1"),
+        "voice": (script.get("voice") or {}).get("id"),
         "hook": hook,
         "hook_type": hook_type(hook),
         "hook_words": len(hook.split()),
