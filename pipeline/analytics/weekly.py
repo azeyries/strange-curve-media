@@ -27,7 +27,7 @@ FLOOR = 0.2           # every pillar keeps at least 20%
 MIN_MATURE = 6        # mature posts needed before weights move at all
 MIN_N = 5             # posts per group before a feature comparison counts
 P_MAX = 0.10
-COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "experiment")
+COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "voice", "experiment")
 
 
 def _views(plat: str, m: dict) -> int:
@@ -186,13 +186,13 @@ def main():
 
     L = [f"# Weekly review {week}", "", f"Snapshot {snaps[-1]['date']}. {len(posts)} posts tracked, {len(mature)} are 7+ days old.",
          "Views are compared at day 7 (day 2 shown for young posts). Lifetime totals are not used for decisions.", "",
-         "## Posts (best day-7 score first)", "", "| Video | Platform | Pillar | Hook type | Day 2 | Day 7 | Now | Avg watched | <50% at | Note |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         "## Posts (best day-7 score first)", "", "| Video | Platform | Pillar | Voice | Hook type | Day 2 | Day 7 | Now | Avg watched | <50% at | Note |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
     for p in sorted(posts, key=lambda p: (p["score"] is None, -(p["score"] or 0), -(p["views_now"]))):
         f = p["features"]
         note = "outlier (5x median), do not copy blindly" if p["outlier"] else ("too young" if p["score"] is None else "")
         ret = f"{p['retention_pct']}%" if p["retention_pct"] is not None else "-"
-        L.append(f"| {p['id']} | {p['platform']} | {f['pillar']} | {f['hook_type']} | {p['views_d2'] if p['views_d2'] is not None else '-'} | "
+        L.append(f"| {p['id']} | {p['platform']} | {f['pillar']} | {f['voice'] or '-'} | {f['hook_type']} | {p['views_d2'] if p['views_d2'] is not None else '-'} | "
                  f"{p['views_d7'] if p['views_d7'] is not None else '-'} | {p['views_now']} | {ret} | {p['drop50'] or '-'} | {note} |")
     L += ["", "## Hooks (for the analyst to judge wording)", ""]
     seen = set()
