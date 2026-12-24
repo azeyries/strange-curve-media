@@ -22,10 +22,7 @@
 {"id": "SC-0011", "title": "Voyager 1 was built to last 5 years. It's still talking.", "pillar": "science", "produced_at": "2026-12-23T05:16:47+00:00", "duration": 503.789, "seconds_to_produce": 2873.3, "qc_passed": false, "fails": 1, "warnings": 2}
 {"id": "SC-0017", "title": "The penny died for losing money. This coin loses more.", "pillar": "money", "produced_at": "2026-12-23T10:12:20+00:00", "duration": 30.451, "seconds_to_produce": 279.7, "qc_passed": true, "fails": 0, "warnings": 0}
 {"id": "SC-0018", "title": "Saturn is losing its rings", "pillar": "science", "produced_at": "2026-12-23T21:49:06+00:00", "duration": 33.262, "seconds_to_produce": 180.5, "qc_passed": true, "fails": 0, "warnings": 0}
-<<<<<<< HEAD
 {"id": "SC-0011", "title": "Voyager 1 was built to last 5 years. It's still talking.", "pillar": "science", "produced_at": "2026-12-24T04:09:33+00:00", "duration": 503.789, "seconds_to_produce": 3544.7, "qc_passed": true, "fails": 0, "warnings": 1}
 {"id": "SC-0011", "title": "Voyager 1 was built to last 5 years. It's still talking.", "pillar": "science", "produced_at": "2026-12-24T05:25:42+00:00", "duration": 503.793, "seconds_to_produce": 3645.1, "qc_passed": true, "fails": 0, "warnings": 1}
 {"id": "SC-0011", "title": "Voyager 1 was built to last 5 years. It's still talking.", "pillar": "science", "produced_at": "2026-12-24T06:55:13+00:00", "duration": 507.044, "seconds_to_produce": 2998.4, "voice": "af_heart", "qc_passed": true, "fails": 0, "warnings": 1}
-=======
 {"id": "SC-0027", "title": "They welded this skyscraper in secret, at night", "pillar": "science", "produced_at": "2026-12-24T06:04:13+00:00", "duration": 40.935, "seconds_to_produce": 2225.7, "voice": "am_michael", "qc_passed": true, "fails": 0, "warnings": 0}
->>>>>>> origin/main
