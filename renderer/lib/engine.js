@@ -536,7 +536,8 @@
     let html = "";
     if (s.headline) {
       html += `<div class="headline ${s.headline_pos || "top"}">` +
-        s.headline.split(" ").map((w, k) => `<span class="hw" data-k="${k}">${w.replace(/\*(.+?)\*/g, "<em>$1</em>")}</span>`).join(" ") + "</div>";
+        // *two words* -> *two* *words*: each word is animated on its own, so each needs its own markers
+        s.headline.replace(/\*([^*]+)\*/g, (_, t) => t.split(" ").map((x) => `*${x}*`).join(" ")).split(" ").map((w, k) => `<span class="hw" data-k="${k}">${w.replace(/\*(.+?)\*/g, "<em>$1</em>")}</span>`).join(" ") + "</div>";
     }
     if (s.stat) {
       html += `<div class="stat"><div class="stat-num">0</div><div class="stat-label">${s.stat.label || ""}</div></div>`;
