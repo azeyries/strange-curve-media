@@ -47,6 +47,7 @@ def features(script: dict, duration: float | None = None) -> dict:
         "format": script.get("format", "short"),
         "style": script.get("style", "v1"),
         "voice": (script.get("voice") or {}).get("id"),
+        "look": "3d" if script.get("renderer") == "3d" else "photo",
         "hook": hook,
         "hook_type": hook_type(hook),
         "hook_words": len(hook.split()),

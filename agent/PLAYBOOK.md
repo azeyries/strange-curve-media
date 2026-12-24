@@ -41,6 +41,13 @@ Rules of the game:
 - Narrator alternates `af_heart` / `am_michael` from one rendered Short to the next. See feature `voice` in
   the comparisons. All Shorts rendered before 24 Dec use af_heart, so judge the voice only on Shorts rendered
   since, and check that hook form, pillar and posting slot are split evenly between the voices first.
+- 3D against photo. Five Shorts drawn as one 3D scene (`"renderer": "3d"`, SC-0026 to SC-0030) against the five
+  photo Shorts SC-0021 to SC-0025. Same pillars in both sets (2 science, 2 mysteries, 1 money) and nearly the same
+  hook forms. Voices are meant to be 2 Heart and 3 Michael in each set: check the `voice` field after rendering.
+  `scripts/publishable_ids.py` posts one of each look per day. Read feature `look` in the comparisons once
+  every one of the ten is 7+ days old, and compare only these ten. With 5 per side only a large difference can
+  show; a small one means "no answer yet", not "no difference". Not a second script-writing experiment:
+  daily scripts keep alternating `hook_form`.
 
 ## Experiment queue (analyst reorders using market data)
 1. Title packaging: number in title vs no number.

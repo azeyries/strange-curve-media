@@ -1,0 +1,107 @@
+{
+  "id": "SC-0026",
+  "style": "3d",
+  "renderer": "3d",
+  "scene3d": "pisa",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "pisa-soil-extraction-3d",
+  "title": "They saved this tower by digging underneath it",
+  "hook": "They saved this tower by digging underneath it.",
+  "experiment": "look:3d",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "voice_fixed": true,
+  "source_label": "Ingenia, ICE",
+  "emphasis": [
+    "digging",
+    "underneath",
+    "pisa",
+    "1990",
+    "fall",
+    "silt",
+    "clay",
+    "south",
+    "deeper",
+    "600",
+    "lead",
+    "barely",
+    "collapse",
+    "other",
+    "soil",
+    "high",
+    "back",
+    "half",
+    "degree",
+    "200",
+    "prop"
+  ],
+  "scenes": [
+    {
+      "narration": "They saved this tower by digging underneath it."
+    },
+    {
+      "narration": "By 1990, the Tower of Pisa leaned so far, it had to close. Experts feared it could fall."
+    },
+    {
+      "narration": "Slice it open, and you see why. It stands on soft silt and clay, and the south side sank deeper."
+    },
+    {
+      "narration": "Engineers stacked 600 tonnes of lead on the high side. It helped, but barely."
+    },
+    {
+      "narration": "Touching the sinking side could trigger a collapse. So they went to the other one."
+    },
+    {
+      "narration": "They drilled under the high side, and pulled out soil, a little at a time. The ground closed up, and the tower eased back.",
+      "reveal": true
+    },
+    {
+      "narration": "Only half a degree. But that should keep it safe for at least 200 years."
+    },
+    {
+      "narration": "So no, they didn't prop it up."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "5.5 degree lean in 1990; closure; soil layers; 600 tonnes of lead moved it about one arc-minute; risk of disturbing the south side; soil extraction reduced the lean by about half a degree",
+      "citation": "Ingenia (Royal Academy of Engineering), The stabilisation of the Leaning Tower of Pisa",
+      "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+    },
+    {
+      "claim": "South lean, soil extraction under the north side, secure for at least 200 years",
+      "citation": "Institution of Civil Engineers, Stabilising the Leaning Tower of Pisa",
+      "url": "https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/stabilising-the-leaning-tower-of-pisa/"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "They saved this tower by digging underneath it #shorts",
+      "description": "In 1990 the Leaning Tower of Pisa was closed because engineers feared it could fall. The fix was not to prop it up. They took small amounts of soil out from under the high side, and the tower eased back by about half a degree.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Ingenia (Royal Academy of Engineering), The stabilisation of the Leaning Tower of Pisa: https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/\n- Institution of Civil Engineers, Stabilising the Leaning Tower of Pisa: https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/stabilising-the-leaning-tower-of-pisa/",
+      "tags": [
+        "leaning tower of pisa",
+        "engineering",
+        "how it works",
+        "history",
+        "italy",
+        "3d animation",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Engineers saved the Leaning Tower of Pisa by digging under it, on the side nobody expected. #pisa #engineering #history #howitworks #didyouknow"
+    },
+    "instagram": {
+      "caption": "They saved this tower by digging underneath it.\n\nEngineers saved the Leaning Tower of Pisa by digging under it, on the side nobody expected.\n\n#pisa #engineering #history #howitworks #didyouknow #strangecurve"
+    },
+    "facebook": {
+      "caption": "Engineers saved the Leaning Tower of Pisa by digging under it, on the side nobody expected. #pisa #engineering #history #howitworks #didyouknow"
+    }
+  },
+  "created_by": "3D Shorts test (24 Dec 2026)",
+  "notes": "Test approved by the owner on 24 Dec 2026."
+}

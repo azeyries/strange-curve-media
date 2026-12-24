@@ -1,0 +1,1 @@
+{"name":"renderer3d","private":true,"dependencies":{"@fontsource/jetbrains-mono":"^5","@fontsource/montserrat":"^5","@fontsource/oswald":"^5","playwright-core":"1.63.0","three":"0.170.0"}}

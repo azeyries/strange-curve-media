@@ -1,0 +1,103 @@
+{
+  "id": "SC-0029",
+  "style": "3d",
+  "renderer": "3d",
+  "scene3d": "pyramid",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "great-pyramid-big-void-muons",
+  "title": "What is this space inside the Great Pyramid?",
+  "hook": "What is this space inside the Great Pyramid?",
+  "experiment": "look:3d",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "voice_fixed": true,
+  "source_label": "Nature 2017 (ScanPyramids)",
+  "emphasis": [
+    "space",
+    "great",
+    "pyramid",
+    "kings",
+    "queens",
+    "grand",
+    "gallery",
+    "drilling",
+    "space",
+    "muons",
+    "stops",
+    "months",
+    "gap",
+    "30",
+    "three",
+    "nobody",
+    "4500"
+  ],
+  "scenes": [
+    {
+      "narration": "What is this space inside the Great Pyramid?"
+    },
+    {
+      "narration": "We know about the King's Chamber, the Queen's Chamber, and the tall Grand Gallery between them."
+    },
+    {
+      "narration": "But how do you search solid stone without drilling?"
+    },
+    {
+      "narration": "You use particles from the sky. Muons rain down all day long, and thick rock stops many of them."
+    },
+    {
+      "narration": "So scientists put detectors inside the pyramid, and outside it, then counted for months."
+    },
+    {
+      "narration": "Too many got through in one place. Above the Grand Gallery, there's a hidden gap, at least 30 metres long.",
+      "reveal": true
+    },
+    {
+      "narration": "Three separate methods found it. But nobody has been inside, and nobody knows what it's for."
+    },
+    {
+      "narration": "So after about 4,500 years, we're still asking,"
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Void at least 30 m long above the Grand Gallery, similar cross-section; found with nuclear emulsion films, scintillator hodoscopes and gas detectors; months of exposure; role unknown",
+      "citation": "Morishima et al., Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons, Nature (2017)",
+      "url": "https://ar5iv.arxiv.org/html/1711.01576"
+    },
+    {
+      "claim": "King's Chamber and Grand Gallery dimensions and positions",
+      "citation": "F. Doernenburg / cheops-pyramide.ch, The Great Pyramid",
+      "url": "https://www.cheops-pyramide.ch/khufu-pyramid/print/cheops-great-pyramid.html"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "What is this space inside the Great Pyramid? #shorts",
+      "description": "In 2017, three teams used cosmic-ray particles called muons to find a hidden space at least 30 metres long above the Grand Gallery of the Great Pyramid. Its exact shape and purpose are still unknown.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Morishima et al., Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons, Nature (2017): https://ar5iv.arxiv.org/html/1711.01576\n- F. Doernenburg / cheops-pyramide.ch, The Great Pyramid: https://www.cheops-pyramide.ch/khufu-pyramid/print/cheops-great-pyramid.html",
+      "tags": [
+        "great pyramid",
+        "egypt",
+        "mystery",
+        "muons",
+        "archaeology",
+        "3d animation",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Scientists used particles from space to find a hidden gap inside the Great Pyramid. Nobody knows what it's for. #pyramid #egypt #mystery #archaeology #science"
+    },
+    "instagram": {
+      "caption": "What is this space inside the Great Pyramid?\n\nScientists used particles from space to find a hidden gap inside the Great Pyramid. Nobody knows what it's for.\n\n#pyramid #egypt #mystery #archaeology #science #strangecurve"
+    },
+    "facebook": {
+      "caption": "Scientists used particles from space to find a hidden gap inside the Great Pyramid. Nobody knows what it's for. #pyramid #egypt #mystery #archaeology #science"
+    }
+  },
+  "created_by": "3D Shorts test (24 Dec 2026)",
+  "notes": "Shape of the void on screen is approximate and labelled so."
+}
