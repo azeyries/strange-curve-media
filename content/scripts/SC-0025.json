@@ -1,0 +1,259 @@
+{
+  "id": "SC-0025",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "tunguska-1908-no-crater-kulik-standing-trees-airburst",
+  "title": "What flattened a Siberian forest without a crater?",
+  "hook": "What flattened this forest without leaving a crater?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "flattened",
+    "crater",
+    "fireball",
+    "millions",
+    "nineteen",
+    "meteorite",
+    "standing",
+    "clue",
+    "above",
+    "asteroid",
+    "six",
+    "whole"
+  ],
+  "scenes": [
+    {
+      "narration": "What flattened this forest without leaving a crater?",
+      "headline": "*830 SQUARE MILES* OF DAMAGE",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Tunguska Ereignis-1.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.45,
+          "label": "Tunguska, Siberia"
+        }
+      ]
+    },
+    {
+      "narration": "June 1908, Siberia. A fireball crosses the sky, and an explosion knocks down millions of trees.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Untere Tunguska.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "label": "Lower Tunguska river"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "NHQ202108110001",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:036ash and down forest resize (22049729121).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "label": "Mount St. Helens, 1980 (comparison)",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It takes nineteen years for scientists to reach the site. Leonid Kulik expects a giant meteorite.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Krasnoyarsk Taiga.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.75,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:1958 CPA 2196.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "label": "Leonid Kulik, 1958 stamp"
+        },
+        {
+          "src": "commons",
+          "file": "File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.35,
+          "label": "Tunguska bogs, published 1931"
+        }
+      ]
+    },
+    {
+      "narration": "But there's no crater. And at the center, the trees are still standing, scorched and stripped of their branches.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA03212",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.9,
+          "focusY": 0.6,
+          "label": "A real one: Meteor Crater, Arizona",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Эвенкия. - panoramio.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "label": "Evenkia, Siberia",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "That was the clue. Farther out, trunks point away from the middle.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:037MSH80 blowdown singe 08-22-80 resize (21418659653).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "label": "Mount St. Helens, 1980 (comparison)",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The blast came from above. Scientists think an asteroid, maybe 130 feet wide, blew apart about six miles up. It never hit the ground whole.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00069",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.35,
+          "label": "Asteroid Ida (for illustration)",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "NHQ202108110005",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:040jackstrawed timber resize (22039809615).jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "label": "Mount St. Helens, 1980 (comparison)",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Which answers the question:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ergaki, Taiga in Siberia, Dark coniferous forest, Sayan Mountains, Russia.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.3,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "30 June 1908 explosion over Siberia; millions of trees knocked over; 830 square miles of destruction; first scientific expedition reached the area in 1927; trees near the epicenter remained standing, stripped and burned; asteroid estimated by some scientists at 130 feet, exploding at about 6 miles",
+      "citation": "NASA History, 115 Years Ago: The Tunguska Asteroid Impact Event",
+      "url": "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
+    },
+    {
+      "claim": "Kulik was surprised to find no impact crater; scorched, branchless trees stood upright at the center and others fell away in a radial pattern; strong consensus today for an asteroid-like body",
+      "citation": "American Physical Society, APS News: June 30, 1908: The Tunguska Event",
+      "url": "https://aps.org/apsnews/2018/06/tunguska-event"
+    }
+  ],
+  "platform_copy": {
+    "youtube": {
+      "title": "What flattened a Siberian forest without a crater? #shorts",
+      "description": "On 30 June 1908 an explosion over Siberia damaged about 830 square miles of forest near the Tunguska river. When Leonid Kulik's expedition reached the area in 1927, there was no crater, and trees near the center were still upright, scorched and stripped. The leading explanation is an asteroid, estimated by some scientists at about 130 feet wide, that exploded about 6 miles up. Size and height estimates vary, and other ideas such as a comet have been proposed.\n\nSources:\n- NASA History: https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/\n- American Physical Society: https://aps.org/apsnews/2018/06/tunguska-event\n\nPictures from Mount St. Helens (1980) show similar tree blowdown for comparison. Night sky, asteroid, Arizona crater and modern forest pictures are illustrative.",
+      "tags": [
+        "tunguska",
+        "mystery",
+        "asteroid",
+        "siberia",
+        "history",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "In 1908 something flattened a huge Siberian forest and left no crater. The trees still standing in the middle were the clue. Sources: NASA, American Physical Society. #tunguska #mystery #asteroid #history #didyouknow"
+    },
+    "instagram": {
+      "caption": "What flattened this forest without leaving a crater?\n\nIn 1908 an explosion over Siberia knocked down millions of trees. The ones still standing in the middle were the clue.\n\nSources: NASA History; American Physical Society.\n\n#tunguska #mystery #asteroid #history #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1908 an explosion flattened a Siberian forest and left no crater. The trees still standing at the center were the clue. Sources: NASA, American Physical Society. #tunguska #mystery #history"
+    }
+  },
+  "created_by": "daily editor (new topic, 23 Dec 2026)",
+  "notes": "Verified 23 Dec 2026. Avoids the popular \"80 million trees\" figure, which rests on an overstated early area estimate. Explanation hedged with \"scientists think\"; estimates of size and height vary. Mount St. Helens blowdown photos are labelled as comparison on screen. Ida is far larger than the Tunguska object and is marked as illustration. All images viewed; PD / CC0 / CC BY / NASA. Rejected: PIA16828 (third-party photo), Moscow State University exhibit photos (captions in frame), labelled Landsat map, CC BY-SA Chelyabinsk photos."
+}
