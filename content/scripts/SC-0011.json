@@ -1513,6 +1513,6 @@
   },
   "created_by": "long-form thread (19 Dec 2026), first long-form script; test-rendered at 8:23 before PR 16 landed",
   "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters. 24 Dec 2026: replaced two near-black shots that failed QC. \"test\": true keeps it from auto-publishing until the owner approves the video; remove it to publish.",
-  "produced_at": "2026-12-24T04:09:33+00:00",
+  "produced_at": "2026-12-24T05:25:42+00:00",
   "test": true
 }
