@@ -311,9 +311,16 @@
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_in",
-          "label": "Earth and Moon, Sept 18, 1977",
-          "fit": true
+          "move": "zoom_out",
+          "label": "Earth and Moon, Sept 18, 1977 (rotated)",
+          "rotate": 90,
+          "crop": [
+            0,
+            0.05,
+            1,
+            0.65
+          ],
+          "mat": 0.12
         }
       ]
     },
@@ -1352,13 +1359,13 @@
       "shots": [
         {
           "src": "nasa",
-          "nasa_id": "PIA00013",
+          "nasa_id": "PIA26150",
           "proc": {
             "kind": "orbit"
           },
-          "move": "zoom_out",
-          "label": "Earth and Moon from Voyager 1, 1977",
-          "fit": true
+          "move": "zoom_in",
+          "label": "Goldstone at sunset",
+          "focusX": 0.3
         }
       ]
     },
@@ -1505,6 +1512,7 @@
     }
   },
   "created_by": "long-form thread (19 Dec 2026), first long-form script; test-rendered at 8:23 before PR 16 landed",
-  "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters.",
-  "produced_at": "2026-12-23T05:16:47+00:00"
+  "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters. 24 Dec 2026: replaced two near-black shots that failed QC. \"test\": true keeps it from auto-publishing until the owner approves the video; remove it to publish.",
+  "produced_at": "2026-12-23T05:16:47+00:00",
+  "test": true
 }
