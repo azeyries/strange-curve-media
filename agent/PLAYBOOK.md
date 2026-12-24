@@ -37,6 +37,11 @@ Rules of the game:
   feature `experiment`). Then write the result here (signal or no difference), move the winner to
   "Current rules" if it is a signal, and start the next experiment from the queue.
 
+## Running alongside (owner's choice, 24 Dec 2026)
+- Narrator alternates `af_heart` / `am_michael` from one rendered Short to the next. See feature `voice` in
+  the comparisons. All Shorts rendered before 24 Dec use af_heart, so judge the voice only on Shorts rendered
+  since, and check that hook form, pillar and posting slot are split evenly between the voices first.
+
 ## Experiment queue (analyst reorders using market data)
 1. Title packaging: number in title vs no number.
 2. Length: 28-33 s vs 36-42 s.

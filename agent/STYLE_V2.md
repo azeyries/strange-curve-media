@@ -5,6 +5,8 @@ DAILY_EDITOR.md steps 5-6 follow this guide.
 
 Script
 - 85-100 words, 30-40 s, voice speed 1.05-1.08.
+- The narrator is set at render time: Shorts alternate af_heart and am_michael (owner, 24 Dec 2026), so the
+  `voice` id in a queued script is ignored. Only its speed is used. To force a voice, add `"voice_fixed": true`.
 - Line 1 (<= 8 words) only makes sense if you keep watching ("It won't hear you until tomorrow.").
   Put the plain fact in the scene-0 `headline` for muted viewers.
 - Setup, then a "but" turn at ~40%, payoff in the last 25%. Mark the payoff scene `"reveal": true`

@@ -8,6 +8,7 @@ import re
 import subprocess
 from pathlib import Path
 
+from . import narration_qc
 from .config import SCRIPTS, is_long, pipeline_config, video_spec
 from .visuals import ALLOWED_LICENSES
 
@@ -69,7 +70,8 @@ def check_script(script: dict, cfg: dict | None = None) -> list[dict]:
     return res
 
 
-def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]], cfg: dict | None = None) -> list[dict]:
+def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]], cfg: dict | None = None,
+                voice_wav: Path | None = None, voice_id: str = "") -> list[dict]:
     cfg = cfg or pipeline_config()
     vc, ac = video_spec(script, cfg), cfg["audio"]
     res = []
@@ -94,6 +96,10 @@ def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]
     add("audio.loudness", abs(lufs - ac["target_lufs"]) <= ac["lufs_tolerance"], f"{lufs} LUFS")
     if pk:
         add("audio.true_peak", float(pk[-1]) <= ac["true_peak_max"], f"{pk[-1]} dBTP")
+    # the narration has the right pitch and is all there, at the right speed, in the finished file
+    if voice_wav:
+        for row in narration_qc.check(voice_wav, video, voice_id):
+            add(*row)
     # silence gaps > 1.5 s inside the video
     sil = _ffmpeg_filter(video, af="silencedetect=noise=-45dB:d=1.5")
     gaps = re.findall(r"silence_start: ([\d.]+)", sil)

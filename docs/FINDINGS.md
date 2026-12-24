@@ -3,7 +3,7 @@
 | Component | Verdict | Evidence / limits |
 |---|---|---|
 | HyperFrames (HeyGen) | **Used** for rendering | Apache 2.0, "no per-render fees or commercial-use thresholds"; renders HTML/canvas to MP4 via headless Chrome + FFmpeg. Tested here: 1080x1920 30 fps renders. Telemetry disabled. |
-| Kokoro-82M (kokoro-onnx 0.4.9) | **Used** for narration | Apache 2.0 weights and voices. CPU-only, ~1 min per video. Voice `af_heart` (owner's choice). |
+| Kokoro-82M (kokoro-onnx 0.4.9) | **Used** for narration | Apache 2.0 weights and voices. CPU-only, ~1 min per video. Voices `af_heart` and `am_michael`, alternating per Short (owner's choice). |
 | FFmpeg | **Used** | mux, loudness, QC probes. |
 | GSAP | bundled with HyperFrames | GSAP "Standard no-charge licence" (commercial use allowed). |
 | Agnes AI video | **Not used** | Free API exists but no published commercial-use terms; Video 2.0 free offer ended; output 1152x768 landscape (poor for 9:16). Re-check later. |
