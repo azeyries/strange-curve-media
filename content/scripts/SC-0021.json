@@ -1,7 +1,7 @@
 {
   "id": "SC-0021",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "reindeer-eyes-tapetum-gold-to-blue-winter-stokkan-2013",
   "title": "Why do reindeer eyes turn blue in winter?",
@@ -9,7 +9,7 @@
   "experiment": "hook_form:question",
   "topic_source": "own",
   "voice": {
-    "id": "af_heart",
+    "id": "am_michael",
     "speed": 1.06
   },
   "emphasis": [
@@ -249,5 +249,6 @@
     }
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
-  "notes": "Verified 22 Dec 2026. The colour change is in the tapetum reflection, not the iris (stated as \"a mirror behind the retina\" and in the description). Mechanism is hedged with \"researchers think\": the 2013 paper says it did not prove the functional link, and the 2022 commentary raises a side-effect explanation. Sensitivity increase was measured. \"Probably blurrier\" = the authors infer lower acuity. No accepted-licence photo of the blue or gold reindeer tapetum was available, so no shot claims to show it. Caribou photos are the same species (Rangifer tarandus). Seasonal: best posted before the end of December. All images viewed; PD / CC0 / CC BY / NASA. Rejected: CC BY-SA files, race photo (identifiable people), scans with visible frames."
+  "notes": "Verified 22 Dec 2026. The colour change is in the tapetum reflection, not the iris (stated as \"a mirror behind the retina\" and in the description). Mechanism is hedged with \"researchers think\": the 2013 paper says it did not prove the functional link, and the 2022 commentary raises a side-effect explanation. Sensitivity increase was measured. \"Probably blurrier\" = the authors infer lower acuity. No accepted-licence photo of the blue or gold reindeer tapetum was available, so no shot claims to show it. Caribou photos are the same species (Rangifer tarandus). Seasonal: best posted before the end of December. All images viewed; PD / CC0 / CC BY / NASA. Rejected: CC BY-SA files, race photo (identifiable people), scans with visible frames.",
+  "produced_at": "2026-12-24T10:12:25+00:00"
 }
