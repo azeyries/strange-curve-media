@@ -1,7 +1,7 @@
 {
   "id": "SC-0020",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "money",
   "topic_key": "yap-stone-money-sunk-at-sea-furness-friedman-fed-gold-1932",
   "title": "The family whose fortune sat on the ocean floor",
@@ -253,5 +253,6 @@
     }
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
-  "notes": "Verified 22 Dec 2026. The sunken stone is a story Furness was told on Yap (published 1910), so descriptions attribute it. The 1932 gold detail is Friedman's account and is attributed to him in narration; the primary Hoover paper was not opened, only an online reproduction. New York Fed page confirms ownership transfers happen as moves between compartments. \"Hundreds of miles\" = Furness's 400. Typhoon photo is Noul (2015), which brushed Yap; gold photos are West Point and a US Mint vault, not the New York Fed, so marked illustrative. All images viewed; PD / CC0 / CC BY / NASA. Rejected: Hibiya Park and museum stones (not on Yap), Furness 1903 plate (printed caption), New York Fed vault photo (534 px)."
+  "notes": "Verified 22 Dec 2026. The sunken stone is a story Furness was told on Yap (published 1910), so descriptions attribute it. The 1932 gold detail is Friedman's account and is attributed to him in narration; the primary Hoover paper was not opened, only an online reproduction. New York Fed page confirms ownership transfers happen as moves between compartments. \"Hundreds of miles\" = Furness's 400. Typhoon photo is Noul (2015), which brushed Yap; gold photos are West Point and a US Mint vault, not the New York Fed, so marked illustrative. All images viewed; PD / CC0 / CC BY / NASA. Rejected: Hibiya Park and museum stones (not on Yap), Furness 1903 plate (printed caption), New York Fed vault photo (534 px).",
+  "produced_at": "2026-12-24T21:50:02+00:00"
 }
