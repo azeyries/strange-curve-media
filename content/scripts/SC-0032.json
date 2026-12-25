@@ -1,0 +1,280 @@
+{
+  "id": "SC-0032",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "blood-falls-taylor-glacier-clear-brine-iron-oxidizes-red",
+  "title": "This Antarctic glacier looks like it's bleeding",
+  "hook": "This glacier looks like it's bleeding.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "bleeding",
+    "1911",
+    "red",
+    "algae",
+    "wrong",
+    "seawater",
+    "freezing",
+    "wasn't",
+    "clear",
+    "iron",
+    "oxygen",
+    "air",
+    "rust"
+  ],
+  "scenes": [
+    {
+      "narration": "This glacier looks like it's bleeding.",
+      "headline": "*BLOOD* *FALLS*, ANTARCTICA",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Blood Falls by Peter Rejcek.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.63,
+          "label": "Blood Falls, Antarctica"
+        }
+      ]
+    },
+    {
+      "narration": "In 1911, explorers in Antarctica found a red stain spilling down the ice. The early guess was red algae.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Taylor Glacier 2013 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "label": "Taylor Glacier"
+        },
+        {
+          "src": "commons",
+          "file": "File:Blood Falls 2010-12-14.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.65
+        },
+        {
+          "src": "commons",
+          "file": "File:Blood Falls aerial view 2013-12-21.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.68
+        }
+      ]
+    },
+    {
+      "narration": "That guess was wrong. The stain comes from salty water trapped under the glacier, probably ancient seawater. It's so salty, it stays liquid below freezing.",
+      "stat": {
+        "value": 5,
+        "decimals": 0,
+        "prefix": "-",
+        "suffix": "°C",
+        "label": "and the brine is still liquid",
+        "at_word": "liquid"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Taylor Glacier 1958 04.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "focusX": 0.6,
+          "label": "Foot of Taylor Glacier, 1958"
+        },
+        {
+          "src": "commons",
+          "file": "File:Ice Flow in the McMurdo Dry Valleys in Antarctica (30279240524).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Blood Falls aerial view 2014-11-21 03.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.35
+        },
+        {
+          "src": "commons",
+          "file": "File:Lake Bonney 2015 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "label": "Lake Bonney, below the glacier"
+        }
+      ]
+    },
+    {
+      "narration": "But when scientists caught that water fresh, it wasn't red.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Blood Falls in the McMurdo Dry Valleys in Antarctica (30877662646).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6
+        },
+        {
+          "src": "commons",
+          "file": "File:Blood Falls 2010 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.75
+        }
+      ]
+    },
+    {
+      "narration": "It was clear. The water is full of iron, and under the ice there's almost no oxygen. Once it meets the air, that iron oxidizes, a lot like rust, and the red slowly spreads.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Blood Falls 2014 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.52
+        },
+        {
+          "src": "commons",
+          "file": "File:Blood Falls showing brine run-off.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "focusX": 0.35,
+          "focusY": 0.75
+        },
+        {
+          "src": "commons",
+          "file": "File:\"Tatort\" Blood Falls (16293969810).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.46
+        },
+        {
+          "src": "commons",
+          "file": "File:Blood Falls aerial view 2014-11-21 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.62
+        }
+      ]
+    },
+    {
+      "narration": "So it's only iron. And still,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Helikopter vor den Blood Falls (16481405085).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.22
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The brine flows out clear and the outflow fan reddens with time; the colour comes from oxidized iron in amorphous, iron-rich nanospheres rather than crystalline iron oxides",
+      "citation": "Sklute et al., A Multi-Technique Analysis of Surface Materials From Blood Falls, Antarctica, Frontiers in Astronomy and Space Sciences 9 (2022)",
+      "url": "https://www.frontiersin.org/article/10.3389/fspas.2022.843174"
+    },
+    {
+      "claim": "Early explorers guessed red algae; the sampled brine was an extremely salty, clear liquid without oxygen; its iron reacts with oxygen at the surface to form rust-like compounds",
+      "citation": "Arizona State University, on Mikucki et al., Science 324 (17 April 2009)",
+      "url": "https://news.asu.edu/content/unlikely-life-thriving-antarctica%E2%80%99s-blood-falls"
+    },
+    {
+      "claim": "Discovered in 1911 by Griffith Taylor; fed by a large source of salty water that may have been trapped under Taylor Glacier for more than 1 million years",
+      "citation": "US Antarctic Program / NSF, on Badgeley et al., Journal of Glaciology (2017)",
+      "url": "https://usap.gov/news/4536"
+    },
+    {
+      "claim": "The water is at about -5 C and does not freeze because it is so salty",
+      "citation": "National Geographic, Blood Falls (on Mikucki et al. 2009)",
+      "url": "https://www.nationalgeographic.com/science/article/blood-falls-bacteria-thrive-for-millions-of-years-beneath-a-rusty-antarctic-glacier"
+    },
+    {
+      "claim": "The brine is most likely ancient seawater trapped beneath the glacier",
+      "citation": "Live Science, on a Nature Geoscience study published 3 August 2026",
+      "url": "https://www.livescience.com/planet-earth/antarctica/scientists-uncover-big-clue-as-to-how-antarcticas-mysterious-blood-falls-came-to-be"
+    }
+  ],
+  "created_by": "daily editor (new topic, 25 Dec 2026 UTC)",
+  "notes": "Verified 25 Dec 2026. 'A lot like rust': ASU calls the compounds rust-like; the 2022 paper shows amorphous iron-rich nanospheres, not crystalline rust. Brine origin hedged with 'probably'. All images viewed; every one shows Blood Falls, Taylor Glacier or Lake Bonney itself. PD (US Antarctic Program, State Dept) or CC BY 2.0.",
+  "platform_copy": {
+    "youtube": {
+      "title": "This Antarctic glacier looks like it's bleeding #shorts",
+      "description": "In 1911 Griffith Taylor found a red stain on an Antarctic glacier. Early explorers guessed red algae. It is iron: salty, almost oxygen-free water trapped under Taylor Glacier flows out clear, then its iron oxidizes in the air and the ice turns red. A 2022 study found the colour sits in tiny iron-rich spheres rather than ordinary crystalline rust. The brine is thought to be ancient seawater.\n\nSources:\n- Sklute et al., A Multi-Technique Analysis of Surface Materials From Blood Falls, Antarctica, Frontiers in Astronomy and Space Sciences 9 (2022): https://www.frontiersin.org/article/10.3389/fspas.2022.843174\n- Arizona State University, on Mikucki et al., Science 324 (17 April 2009): https://news.asu.edu/content/unlikely-life-thriving-antarctica%E2%80%99s-blood-falls\n- US Antarctic Program / NSF, on Badgeley et al., Journal of Glaciology (2017): https://usap.gov/news/4536\n- National Geographic, Blood Falls (on Mikucki et al. 2009): https://www.nationalgeographic.com/science/article/blood-falls-bacteria-thrive-for-millions-of-years-beneath-a-rusty-antarctic-glacier\n- Live Science, on a Nature Geoscience study published 3 August 2026: https://www.livescience.com/planet-earth/antarctica/scientists-uncover-big-clue-as-to-how-antarcticas-mysterious-blood-falls-came-to-be",
+      "tags": [
+        "blood falls",
+        "antarctica",
+        "glacier",
+        "science",
+        "geology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Blood Falls in Antarctica comes out of the ice clear, then turns red. Sources: Frontiers in Astronomy and Space Sciences 2022, Arizona State University, US Antarctic Program. #bloodfalls #antarctica #science #glacier #didyouknow"
+    },
+    "instagram": {
+      "caption": "This glacier looks like it's bleeding.\n\nThe water of Blood Falls comes out clear. Then its iron meets the air.\n\nSources: Sklute et al. 2022; Arizona State University; US Antarctic Program.\n\n#bloodfalls #antarctica #science #glacier #strangecurve"
+    },
+    "facebook": {
+      "caption": "Explorers guessed the red stain on this Antarctic glacier was algae. The water actually comes out clear, and its iron turns red in the air. Sources: Sklute et al. 2022, Arizona State University, US Antarctic Program. #bloodfalls #antarctica #science"
+    }
+  }
+}
