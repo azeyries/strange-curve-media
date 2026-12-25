@@ -1,0 +1,265 @@
+{
+  "id": "SC-0031",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "endowed-progress-car-wash-loyalty-card-nunes-dreze-2006",
+  "title": "Why did more people finish the longer loyalty card?",
+  "hook": "Why did the longer card win?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "longer",
+    "free",
+    "eight",
+    "ten",
+    "thirty-four",
+    "nineteen",
+    "two",
+    "already",
+    "started",
+    "same"
+  ],
+  "scenes": [
+    {
+      "narration": "Why did the longer card win?",
+      "headline": "SAME CAR WASH, *TWO* *CARDS*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Auto wash interior.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "illustrative": true,
+          "focusX": 0.42
+        }
+      ]
+    },
+    {
+      "narration": "In 2004, a car wash handed out three hundred loyalty cards. Fill yours with stamps, and you get a free wash.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Car Wash Cross Process (digital lomo) (7174759587).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:At The Car Wash.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Stempelkarussel.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true,
+          "focusX": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "Half the cards had eight spaces. The other half had ten, so they looked like more work.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Dirty back car window - 49757773438.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:Dirty side mirror on a black car parked in a sunny urban area.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "illustrative": true,
+          "focusX": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "But people finished thirty-four percent of the long cards, and only nineteen percent of the short ones.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Car Spa Visit ... - Flickr - JFGryphon.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.4
+        },
+        {
+          "src": "proc",
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "8 SPACES",
+              "value": 19,
+              "display": "19%"
+            },
+            {
+              "label": "10 SPACES",
+              "value": 34,
+              "display": "34%",
+              "highlight": true
+            }
+          ],
+          "note": "cards completed, 150 of each"
+        },
+        {
+          "src": "commons",
+          "file": "File:At The Car Wash - 49724054402.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.4
+        }
+      ]
+    },
+    {
+      "narration": "Here's the trick. The long card came with two stamps already on it. Both cards needed exactly eight more washes. The researchers' explanation: people try harder when a job feels already started.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Date ink stamp.jpg",
+          "min_side": 700,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "illustrative": true,
+          "focusX": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:A person operates a pressure washer to clean a black car, surrounded by bright sunlight at an outdoor car wash.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.4
+        },
+        {
+          "src": "commons",
+          "file": "File:Another carwash haiku - Flickr - Robert Couse-Baker.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.45
+        },
+        {
+          "src": "commons",
+          "file": "File:Car washing activity at a residential driveway.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "illustrative": true,
+          "focusX": 0.4
+        }
+      ]
+    },
+    {
+      "narration": "Same washes. Same prize. So,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Effetto acqua su vetro ad autolavaggio.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true,
+          "focusX": 0.6
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Field experiment, April to September 2004: 300 cards, 150 needing 8 stamps with none given and 150 needing 10 with 2 already attached; 34% of the 10-stamp cards were redeemed versus 19% of the 8-stamp cards",
+      "citation": "Nunes & Drèze, The Endowed Progress Effect: How Artificial Advancement Increases Effort, Journal of Consumer Research 32(4), 504-512 (2006), doi:10.1086/500480",
+      "url": "https://www.researchgate.net/publication/23547282_The_Endowed_Progress_Effect_How_Artificial_Advancement_Increases_Effort"
+    },
+    {
+      "claim": "Artificial progress makes people more likely to finish and faster; the authors attribute it to the task being seen as already begun rather than to avoiding waste",
+      "citation": "Abstract of Nunes & Drèze (2006), RePEc",
+      "url": "https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html"
+    },
+    {
+      "claim": "300 car wash customers were given either an eight-purchase card or a ten-purchase card with two purchases already credited, for the same reward",
+      "citation": "Knowledge at Wharton, interview on customer loyalty programs",
+      "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/the-lowdown-on-customer-loyalty-programs-which-are-the-most-effective-and-why/"
+    }
+  ],
+  "created_by": "daily editor (new topic, 25 Dec 2026 UTC)",
+  "notes": "Verified 25 Dec 2026 against the paper's text on ResearchGate (300 cards, 34% vs 19%, chi-square p<.01), read through a page reader. One field study at one car wash; the description says so. Mechanism is attributed to the researchers. Findings only, no advice. No photo shows the actual car wash, so every photo is marked illustrative. All images viewed; CC BY / PD / CC0. Rejected: Audi foam photo (readable licence plate, person in swimwear), river car wash, soldiers stamping papers.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Why did more people finish the longer loyalty card? #shorts",
+      "description": "In a 2004 field experiment, a car wash gave out 300 loyalty cards. Half needed eight stamps. Half needed ten, but came with two already on them, so both took eight washes to fill. 34% of the ten-stamp cards were completed, against 19% of the eight-stamp cards. The researchers call it the endowed progress effect: a task that feels already started pulls people to finish it. This was one study at one car wash.\n\nResearch, not financial advice.\n\nSources:\n- Nunes & Drèze, The Endowed Progress Effect: How Artificial Advancement Increases Effort, Journal of Consumer Research 32(4), 504-512 (2006), doi:10.1086/500480: https://www.researchgate.net/publication/23547282_The_Endowed_Progress_Effect_How_Artificial_Advancement_Increases_Effort\n- Abstract of Nunes & Drèze (2006), RePEc: https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html\n- Knowledge at Wharton, interview on customer loyalty programs: https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/the-lowdown-on-customer-loyalty-programs-which-are-the-most-effective-and-why/\n\nPictures are illustrative and do not show the car wash in the study.",
+      "tags": [
+        "endowed progress effect",
+        "psychology",
+        "loyalty cards",
+        "behavioral economics",
+        "money psychology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Two loyalty cards, both eight washes from a free one. One got finished far more often. Source: Nunes & Drèze, Journal of Consumer Research 2006. Research, not financial advice. #psychology #money #behavior #marketing #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why did the longer card win?\n\nBoth cards took eight washes to fill. One came with two stamps already on it.\n\nSource: Nunes & Drèze, Journal of Consumer Research, 2006. Research, not financial advice.\n\n#psychology #money #behavioraleconomics #marketing #strangecurve"
+    },
+    "facebook": {
+      "caption": "A car wash tested two loyalty cards that took the same eight washes to fill. 34% of one kind got finished, and only 19% of the other. Source: Nunes & Drèze, Journal of Consumer Research, 2006. Research, not financial advice. #psychology #money #behavior"
+    }
+  }
+}
