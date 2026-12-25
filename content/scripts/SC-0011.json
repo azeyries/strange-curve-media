@@ -1,7 +1,7 @@
 {
   "id": "SC-0011",
   "format": "long",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "voyager-1-longform-49-years-one-light-day",
   "title": "Voyager 1 was built to last 5 years. It's still talking.",
@@ -1527,5 +1527,8 @@
   },
   "created_by": "long-form thread (19 Dec 2026), first long-form script; test-rendered at 8:23 before PR 16 landed",
   "notes": "Facts verified 19 Dec 2026 against the NASA/JPL pages in sources. 'Overtook its twin by mid-December' = Dec 15 1977 (mission page). Image labels mark non-Voyager-1 imagery (Voyager 2, Galileo, Cassini, Spitzer) and artist's concepts. Ten chapters (guide says 4-6): each is ~50 s, fine for YouTube chapters. 24 Dec 2026: replaced two near-black shots that failed QC. Final render passed QC and a start-to-end visual check; cleared for auto-publish. Ending updated 24 Dec: science data resumed 19 Dec (NASA, 22 Dec).",
-  "produced_at": "2026-12-24T08:38:32+00:00"
+  "produced_at": "2026-12-24T08:38:32+00:00",
+  "published": {
+    "youtube": "MgMOtf80PNk"
+  }
 }
