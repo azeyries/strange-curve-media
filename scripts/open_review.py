@@ -11,7 +11,7 @@ b = Path("build") / sid
 rep = json.loads((b / "report.json").read_text())
 script = json.loads(Path(f"content/scripts/{sid}.json").read_text())
 tag = f"video-{sid}" if mode == "review" else f"test-{sid}"
-files = [str(p) for p in [b / f"{sid}.mp4", b / f"{sid}_contact.jpg", b / "report.json"] if p.exists()]
+files = [str(p) for p in [b / f"{sid}.mp4", b / f"{sid}_contact.jpg", b / f"{sid}_thumb.jpg", b / "report.json"] if p.exists()]
 subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag"], capture_output=True)
 subprocess.run(["gh", "release", "create", tag, *files, "--prerelease", "--title", f"{sid} {script['title']}",
                 "--notes", "Rendered by the produce workflow. Not published anywhere until approved."], check=True)
