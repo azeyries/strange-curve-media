@@ -1,0 +1,270 @@
+{
+  "id": "SC-0034",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "used-car-odometer-left-digit-bias-lacetera-pope-sydnor-2011",
+  "title": "One extra mile can knock down a car's price",
+  "hook": "One mile just made this car cheaper.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "One",
+    "mile",
+    "cheaper",
+    "million",
+    "ten",
+    "eighty",
+    "dropped",
+    "first",
+    "digit",
+    "every"
+  ],
+  "scenes": [
+    {
+      "narration": "One mile just made this car cheaper.",
+      "headline": "*79,999* VS *80,000* MILES",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Time to Turn the Dials (5933905854).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.5
+        }
+      ]
+    },
+    {
+      "narration": "Economists studied more than twenty-two million used cars sold at dealer auctions.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Used car dealer, Beacon Road, Summercourt, Cornwall - February 2024.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Spencer-Auto-Sale-tn1.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "crop": [
+            0.35,
+            0.45,
+            1,
+            1
+          ],
+          "focusX": 0.75,
+          "label": "Used-car lot",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Below eighty thousand miles, an extra hundred on the clock barely mattered. It cost about ten dollars.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:95-05 Grand Marquis dashboard.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:20250913 151628 Selling Suzuki Swift.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Volvo V40 Key.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But just past eighty thousand, the price dropped by about two hundred and ten.",
+      "stat": {
+        "value": 210,
+        "decimals": 0,
+        "prefix": "-$",
+        "suffix": "",
+        "label": "just past 80,000 miles",
+        "at_word": "dropped"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:78 Chrysler New Yorker Brougham (8133727507).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:The People's Car Company 4668 US Route 5 Westminster VT January 2026.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Almost no extra wear. So what changed?",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ignition (3489625168).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.68,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The first digit. The researchers think buyers lock onto the number on the left and half ignore the rest. Similar drops showed up at every ten thousand miles, all the way to a hundred thousand.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:2011 Road Odyssey (5933347173).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Keys with pink background.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Red Dog at 150k (15485740028).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.53,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Flickr - Nicholas T - Enduring.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So when that digit rolls over,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Camry Speed Odometer.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Over 22 million wholesale used-car auction transactions; cars at 79,900-79,999 miles sold for about $210 more than cars at 80,000-80,100 but only about $10 less than cars at 79,800-79,899; drops of roughly $150-$200 at each 10,000-mile threshold from 10,000 to 100,000; pattern attributed mainly to inattention by final retail buyers",
+      "citation": "NBER Digest, Limited Attention in the Car Market (September 2011)",
+      "url": "https://www.nber.org/digest/sep11/limited-attention-car-market"
+    },
+    {
+      "claim": "Original study: sales from January 2002 to September 2008; partial inattention to digits by final customers",
+      "citation": "Lacetera, Pope & Sydnor, Heuristic Thinking and Limited Attention in the Car Market, NBER Working Paper 17030 (2011)",
+      "url": "https://nber.org/papers/w17030"
+    }
+  ],
+  "created_by": "daily editor (new topic, 26 Dec 2026 UTC)",
+  "notes": "Verified 26 Dec 2026 against NBER Digest and working paper. $210 and $10 compare 100-mile bins around 80,000 miles in wholesale auctions, so narration says 'just past' and 'an extra hundred'. The authors attribute it mainly to final customers, not dealers; hedged with 'researchers think'. Findings only, no buying or selling advice. Odometer photos are real but not from the study. Rejected: CC BY-SA lot photos, branded Ferrari keys, a blurry 1970s Queens lot photo.",
+  "platform_copy": {
+    "youtube": {
+      "title": "One extra mile can knock down a car's price #shorts",
+      "description": "Economists studied more than 22 million used cars sold at wholesale auctions. Cars showing 79,900 to 79,999 miles sold for about $210 more than cars just past 80,000, but only about $10 less than cars 100 miles lower. Similar drops appeared at every 10,000-mile mark up to 100,000. The authors attribute it mainly to final buyers paying partial attention to the digits after the first. Research, not financial advice. Photos are illustrative.\n\nSources:\n- NBER Digest, Limited Attention in the Car Market (September 2011): https://www.nber.org/digest/sep11/limited-attention-car-market\n- Lacetera, Pope & Sydnor, Heuristic Thinking and Limited Attention in the Car Market, NBER Working Paper 17030 (2011): https://nber.org/papers/w17030",
+      "tags": [
+        "behavioral economics",
+        "left digit bias",
+        "used cars",
+        "psychology",
+        "odometer",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Used cars got about $210 cheaper just past 80,000 miles. The reason is one digit. Source: Lacetera, Pope & Sydnor, NBER. Research, not financial advice. #psychology #cars #money #economics #didyouknow"
+    },
+    "instagram": {
+      "caption": "One mile just made this car cheaper.\n\nIn 22 million used-car sales, prices dropped just past 80,000 miles, with almost no extra wear.\n\nSource: Lacetera, Pope & Sydnor, NBER. Research, not financial advice.\n\n#psychology #cars #money #economics #strangecurve"
+    },
+    "facebook": {
+      "caption": "Across 22 million used-car auction sales, prices fell about $210 just past 80,000 miles. The researchers point to one digit. Source: Lacetera, Pope & Sydnor, NBER. Research, not financial advice. #psychology #cars #economics"
+    }
+  }
+}
