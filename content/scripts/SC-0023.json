@@ -1,7 +1,7 @@
 {
   "id": "SC-0023",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "money",
   "topic_key": "ikea-effect-origami-bids-norton-mochon-ariely-2012",
   "title": "Why would you overpay for your own bad origami?",
@@ -9,7 +9,7 @@
   "experiment": "hook_form:question",
   "topic_source": "own",
   "voice": {
-    "id": "af_heart",
+    "id": "am_michael",
     "speed": 1.06
   },
   "emphasis": [
@@ -263,5 +263,6 @@
     }
   },
   "created_by": "daily editor (new topic, 23 Dec 2026)",
-  "notes": "Verified 23 Dec 2026 against the author manuscript. 0.23/0.05 = 4.6, stated as \"4x as much\" / \"over 4x\". The take-apart result is from the Lego experiment and the unfinished result ($0.59 vs $1.46, different groups) from the IKEA box experiment, hence \"in other tests\". The \"finished\" line is the authors' completion interpretation. Images illustrative; all viewed; PD / CC0 / CC BY. Rejected: PaperFrogs.jpg (burnt-in phone watermark), memorial-event crane photos with identifiable people, Hiroshima memorial cranes, CC BY-SA files."
+  "notes": "Verified 23 Dec 2026 against the author manuscript. 0.23/0.05 = 4.6, stated as \"4x as much\" / \"over 4x\". The take-apart result is from the Lego experiment and the unfinished result ($0.59 vs $1.46, different groups) from the IKEA box experiment, hence \"in other tests\". The \"finished\" line is the authors' completion interpretation. Images illustrative; all viewed; PD / CC0 / CC BY. Rejected: PaperFrogs.jpg (burnt-in phone watermark), memorial-event crane photos with identifiable people, Hiroshima memorial cranes, CC BY-SA files.",
+  "produced_at": "2026-12-26T09:59:03+00:00"
 }
