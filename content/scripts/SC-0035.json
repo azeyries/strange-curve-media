@@ -1,0 +1,254 @@
+{
+  "id": "SC-0035",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "wombat-cube-feces-intestine-stiffness-yang-hu-2021",
+  "title": "Why do wombats poop in cubes?",
+  "hook": "Why does this animal poop in cubes?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "cubes",
+    "wombat",
+    "hundred",
+    "square",
+    "round",
+    "inside",
+    "end",
+    "stiff",
+    "soft",
+    "faster",
+    "corners",
+    "rocks"
+  ],
+  "scenes": [
+    {
+      "narration": "Why does this animal poop in cubes?",
+      "headline": "*WOMBAT* POOP IS *CUBED*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Fauna de Tasmania11.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.42,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It's a wombat, and it can drop up to a hundred of them a day.",
+      "stat": {
+        "value": 100,
+        "decimals": 0,
+        "prefix": "up to ",
+        "suffix": "",
+        "label": "cubes a day",
+        "at_word": "hundred"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wombat Faeces.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Real wombat droppings",
+          "illustrative": false
+        },
+        {
+          "src": "commons",
+          "file": "File:Vombatus ursinus -Tasmania, Australia -side-8.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.4,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The exit must be square, right? But it's round, like every other animal's.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sugar Cubes (7164573186).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Sugar cubes, for comparison",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Vombatus ursinus (41736494474).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So scientists looked inside. For most of the trip, there are no cubes at all.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wombats-drawing.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Vombatus ursinus -Tasmania, Australia -front-8.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.53,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "They form near the very end of the gut.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wombat burrow.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Wombat burrow",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "There, the gut wall is part stiff, part soft. The stiff parts squeeze faster. Some forty thousand squeezes later, the drying poop has corners.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wombat 1.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.52,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fauna de Tasmania10.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Wombat Poop Uncropped.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.48,
+          "label": "Real wombat droppings",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "narration": "And cubes don't easily roll off rocks, which may explain:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Lasiorhinus latifrons (42811731230).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "80-100 cubic feces a day; anus is round, as in all other animals; cubes form within the last 17 percent of the intestine; corners arise from faster contraction in stiff regions of the intestinal wall; cubic shape widely hypothesized to stop feces rolling off raised surfaces",
+      "citation": "Yang, P. J. et al. (2021), Intestines of non-uniform stiffness mold the corners of wombat feces, Soft Matter 17, 475-488, doi:10.1039/D0SM01230K (author copy, Georgia Tech)",
+      "url": "https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf"
+    },
+    {
+      "claim": "Up to 100 cubes a day; corners become more accentuated over 40,000 contractions (co-author David Hu)",
+      "citation": "Smithsonian Magazine, Scientists Have Solved the Mystery of How Wombats Poop Cubes (2021)",
+      "url": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/"
+    },
+    {
+      "claim": "Wombats are the only known animals that poop in cubes; droppings dry as they form; no complete consensus on why",
+      "citation": "PBS NOVA, Wombats poop in cubes",
+      "url": "https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes"
+    }
+  ],
+  "created_by": "daily editor (new topic, 27 Dec 2026 UTC)",
+  "notes": "Verified 27 Dec 2026. The mechanism rests on dissections plus a mathematical model, so the description says so. The reason for the shape is a hypothesis: narration says 'may explain'. 40,000 is co-author David Hu's figure via Smithsonian. Study animals were common (bare-nosed) wombats; two photos show southern hairy-nosed wombats, as illustration.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Why do wombats poop in cubes? #shorts",
+      "description": "Wombats are the only animals known to produce cube-shaped droppings, up to about 100 a day. The exit is round. Researchers who studied wombat intestines and modelled how they contract found the corners form near the end of the gut, where stiff and soft regions of the wall squeeze at different speeds. Why wombats evolved this is still debated; one idea is that cubes stay put on rocks and logs.\n\nSources:\n- Yang et al. (2021), Soft Matter 17, 475-488: https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf\n- Smithsonian Magazine: https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\n- PBS NOVA: https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes",
+      "tags": [
+        "wombat",
+        "animal facts",
+        "weird science",
+        "australia",
+        "biology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Wombats poop in cubes, and the exit is not square. Sources: Yang et al. 2021 (Soft Matter), Smithsonian, PBS NOVA. #wombat #animals #weirdscience #australia #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why does this animal poop in cubes?\n\nThe exit is round. The corners are made further up, near the end of the gut.\n\nSources: Yang et al. 2021, Soft Matter; Smithsonian Magazine; PBS NOVA.\n\n#wombat #animalfacts #weirdscience #australia #strangecurve"
+    },
+    "facebook": {
+      "caption": "A wombat can drop up to a hundred cube-shaped poops a day, and the exit is round. Scientists found where the corners come from. Sources: Yang et al. 2021 (Soft Matter), Smithsonian, PBS NOVA. #wombat #animals #science"
+    }
+  }
+}
