@@ -1,0 +1,274 @@
+{
+  "id": "SC-0036",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "wow-signal-1977-big-ear-72-second-beam-window",
+  "title": "The Wow! signal lasted 72 seconds, then vanished",
+  "hook": "It lasted 72 seconds. It never came back.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "72",
+    "never",
+    "1977",
+    "thirty",
+    "Wow",
+    "nothing",
+    "hydrogen",
+    "unproven",
+    "telescope's",
+    "Earth",
+    "longer"
+  ],
+  "scenes": [
+    {
+      "narration": "It lasted 72 seconds. It never came back.",
+      "headline": "THE *WOW!* SIGNAL, 1977",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:The Milky Way over ALMA.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 1977, an Ohio radio telescope caught a burst thirty times stronger than the background.",
+      "stat": {
+        "value": 30,
+        "decimals": 0,
+        "prefix": "~",
+        "suffix": "x",
+        "label": "stronger than background",
+        "at_word": "thirty"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Radio telescope The Dish.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "label": "A different radio telescope (for illustration)",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Night sky radio towers.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_up",
+          "focusX": 0.72,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "An astronomer circled it on the printout and wrote one word: Wow!",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wow signal.jpg",
+          "min_side": 500,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "crop": [
+            0,
+            0,
+            0.62,
+            1
+          ],
+          "fit": true,
+          "label": "The original printout, 1977",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "narration": "But when astronomers listened again, there was nothing. Decades later, still nothing.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:ALMA and the centre of the Milky Way.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_up",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Under the Spell of the Magellanic Clouds.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "One idea: a cold hydrogen cloud that suddenly flared. It's unproven.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e000226",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001955",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And the 72 seconds? That was the telescope's limit. It sat still while Earth turned, and any spot in the sky drifted out of view in about 72 seconds. The signal may have lasted longer.",
+      "reveal": true,
+      "stat": {
+        "value": 72,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": " s",
+        "label": "the telescope's viewing window",
+        "at_word": "limit"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Milky Way above the ALMA array (ann14029a).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "iss073e0818308",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Milky Way 2005.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "label": "Our galaxy (artist's concept)",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA15413",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So all we can really say is:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wow signal (large).jpg",
+          "min_side": 800,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "fit": true,
+          "label": "The full printout page",
+          "illustrative": false
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Detected 15 Aug 1977; lasted the full 72-second window of the telescope's fixed-beam scan; named after Jerry Ehman's 'Wow!' annotation; not observed again despite extensive searches; small cold hydrogen clouds can produce similar narrowband signals",
+      "citation": "Mendez et al. (2025), Arecibo Wow! II: Revised Properties of the Wow! Signal from Archival Ohio SETI Data, arXiv:2508.10657",
+      "url": "https://arxiv.org/abs/2508.10657v1"
+    },
+    {
+      "claim": "Hypothesis: sudden brightening of the hydrogen line in a small cold cloud, triggered by a strong transient source; observed clouds are about 100 times fainter",
+      "citation": "Mendez et al. (2024), Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal, arXiv:2408.08513",
+      "url": "https://arxiv.org/html/2408.08513v2"
+    },
+    {
+      "claim": "Ohio State's Big Ear telescope; about 30 times stronger than background; Ehman circled the printout and wrote 'Wow!'; no definitive explanation, and some astronomers favour human-made interference",
+      "citation": "National Geographic, This mysterious radio signal has puzzled astronomers for nearly 50 years",
+      "url": "https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery"
+    }
+  ],
+  "created_by": "daily editor (new topic, 27 Dec 2026 UTC)",
+  "notes": "Verified 27 Dec 2026. The hydrogen cloud idea is a preprint hypothesis and narration calls it unproven. Human-made interference is the other candidate and is named in the description. 'May have lasted longer' follows from the signal filling the whole 72 s beam window; Big Ear had two beams minutes apart and only one saw it, so not much longer. No free photo of Big Ear found: other telescopes shown are labelled or illustrative. Both printout images are the real, public domain scans.",
+  "platform_copy": {
+    "youtube": {
+      "title": "The Wow! signal lasted 72 seconds and never came back #shorts",
+      "description": "On 15 August 1977, Ohio State's Big Ear radio telescope recorded a strong narrowband burst. Astronomer Jerry Ehman wrote \"Wow!\" beside it. It has never been detected again. The famous 72 seconds is how long any fixed point in the sky stayed in the telescope's view as Earth turned. A 2024 hypothesis points to a cold hydrogen cloud that briefly brightened; others suspect human-made interference. There is no confirmed explanation. Telescope and space pictures are illustrative; the printouts are real.\n\nSources:\n- Mendez et al. (2025), arXiv:2508.10657: https://arxiv.org/abs/2508.10657v1\n- Mendez et al. (2024), arXiv:2408.08513: https://arxiv.org/html/2408.08513v2\n- National Geographic: https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery",
+      "tags": [
+        "wow signal",
+        "space mystery",
+        "radio telescope",
+        "astronomy",
+        "seti",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The Wow! signal: 72 seconds in 1977, then silence. Still no confirmed explanation. Sources: Mendez et al. 2024 and 2025 (arXiv), National Geographic. #wowsignal #space #mystery #astronomy #didyouknow"
+    },
+    "instagram": {
+      "caption": "It lasted 72 seconds. It never came back.\n\nBut the 72 seconds belonged to the telescope, not the signal.\n\nSources: Mendez et al. 2024 and 2025 (arXiv); National Geographic.\n\n#wowsignal #space #mystery #astronomy #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1977 a radio telescope in Ohio caught a burst so strong that an astronomer wrote \"Wow!\" on the printout. Nobody has heard it since, and nobody has confirmed what it was. Sources: Mendez et al. 2024 and 2025 (arXiv), National Geographic. #wowsignal #space #mystery"
+    }
+  }
+}
