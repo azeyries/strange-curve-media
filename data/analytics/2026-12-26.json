@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-26",
+  "platforms": {
+    "youtube": {
+      "error": "HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+    },
+    "instagram": {},
+    "facebook": {
+      "1162101459869413": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "30193336176925251": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1683227263542330": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1718736266275373": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1913212760016404": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1704736714786871": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1149276781071457": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "2308688820531487": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1151588300843269": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1464808838967416": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "2258982028831584": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1216454264053545": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1177014198039492": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1842650270359529": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "1238411765515797": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      },
+      "920083361163675": {
+        "error": "HTTP 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+      }
+    },
+    "facebook_photo": {
+      "1472496712620099_122101035939586763": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/rev"
+      },
+      "1472496712620099_122103585057586763": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps"
+      },
+      "1472496712620099_122104642647586763": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/rev"
+      },
+      "1472496712620099_122105786727586763": {
+        "error": "HTTP 400: {\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/rev"
+      }
+    },
+    "tiktok": {
+      "skipped": "missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN"
+    }
+  },
+  "post_index": [
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:00+00:00",
+      "platform": "youtube",
+      "post_id": "F4MJQIH2klM",
+      "url": "https://youtube.com/shorts/F4MJQIH2klM",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:03+00:00",
+      "platform": "youtube",
+      "post_id": "eFhl1FzhHt0",
+      "url": "https://youtube.com/shorts/eFhl1FzhHt0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T03:52:05+00:00",
+      "platform": "youtube",
+      "post_id": "MOy0Ww6MaPs",
+      "url": "https://youtube.com/shorts/MOy0Ww6MaPs",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:08+00:00",
+      "platform": "youtube",
+      "post_id": "48y4XV1v5v8",
+      "url": "https://youtube.com/shorts/48y4XV1v5v8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0005",
+      "topic": "13 masterpieces stolen in 81 minutes. The frames still hang",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:10+00:00",
+      "platform": "youtube",
+      "post_id": "EVyRV1UEges",
+      "url": "https://youtube.com/shorts/EVyRV1UEges",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0006",
+      "topic": "The Beale ciphers: one solved, two unbroken since 1885",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T03:52:12+00:00",
+      "platform": "youtube",
+      "post_id": "rhT75-4LkO0",
+      "url": "https://youtube.com/shorts/rhT75-4LkO0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0007",
+      "topic": "Patients knew the pills were fake. They still helped.",
+      "pillar": "science",
+      "published_at": "2026-12-19T03:52:14+00:00",
+      "platform": "youtube",
+      "post_id": "y_bkXkyc990",
+      "url": "https://youtube.com/shorts/y_bkXkyc990",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0009",
+      "topic": "Does hot water really freeze faster than cold?",
+      "pillar": "science",
+      "published_at": "2026-12-19T03:52:16+00:00",
+      "platform": "youtube",
+      "post_id": "kmtp9z7N0s8",
+      "url": "https://youtube.com/shorts/kmtp9z7N0s8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:34:14+00:00",
+      "platform": "facebook",
+      "post_id": "1162101459869413",
+      "url": "https://www.facebook.com/reel/1162101459869413",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:42:39+00:00",
+      "platform": "facebook",
+      "post_id": "30193336176925251",
+      "url": "https://www.facebook.com/reel/30193336176925251",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-19T04:42:49+00:00",
+      "platform": "facebook",
+      "post_id": "1683227263542330",
+      "url": "https://www.facebook.com/reel/1683227263542330",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:42:59+00:00",
+      "platform": "facebook",
+      "post_id": "1718736266275373",
+      "url": "https://www.facebook.com/reel/1718736266275373",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0005",
+      "topic": "13 masterpieces stolen in 81 minutes. The frames still hang",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:43:08+00:00",
+      "platform": "facebook",
+      "post_id": "1913212760016404",
+      "url": "https://www.facebook.com/reel/1913212760016404",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0006",
+      "topic": "The Beale ciphers: one solved, two unbroken since 1885",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T04:43:15+00:00",
+      "platform": "facebook",
+      "post_id": "1704736714786871",
+      "url": "https://www.facebook.com/reel/1704736714786871",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0007",
+      "topic": "Patients knew the pills were fake. They still helped.",
+      "pillar": "science",
+      "published_at": "2026-12-19T04:43:22+00:00",
+      "platform": "facebook",
+      "post_id": "1149276781071457",
+      "url": "https://www.facebook.com/reel/1149276781071457",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0009",
+      "topic": "Does hot water really freeze faster than cold?",
+      "pillar": "science",
+      "published_at": "2026-12-19T04:43:31+00:00",
+      "platform": "facebook",
+      "post_id": "2308688820531487",
+      "url": "https://www.facebook.com/reel/2308688820531487",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0004",
+      "topic": "A boy found the hijacker's cash buried on a riverbank",
+      "pillar": "mysteries",
+      "published_at": "2026-12-19T05:53:34+00:00",
+      "platform": "facebook_photo",
+      "post_id": "1472496712620099_122101035939586763",
+      "url": "https://www.facebook.com/1472496712620099_122101035939586763",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0010",
+      "topic": "Voyager 1 won't hear you until tomorrow",
+      "pillar": "science",
+      "published_at": "2026-12-20T02:03:01+00:00",
+      "platform": "youtube",
+      "post_id": "bMIqHhamtUk",
+      "url": "https://youtube.com/shorts/bMIqHhamtUk",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0012",
+      "topic": "Mars wouldn't let a song arrive whole",
+      "pillar": "science",
+      "published_at": "2026-12-21T01:50:34+00:00",
+      "platform": "youtube",
+      "post_id": "581g0XJM4e8",
+      "url": "https://youtube.com/shorts/581g0XJM4e8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0013",
+      "topic": "Why can't anyone read the Voynich manuscript?",
+      "pillar": "mysteries",
+      "published_at": "2026-12-21T01:51:16+00:00",
+      "platform": "youtube",
+      "post_id": "cNKuymGGVCU",
+      "url": "https://youtube.com/shorts/cNKuymGGVCU",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0010",
+      "topic": "Voyager 1 won't hear you until tomorrow",
+      "pillar": "science",
+      "published_at": "2026-12-21T02:23:19+00:00",
+      "platform": "facebook",
+      "post_id": "1151588300843269",
+      "url": "https://www.facebook.com/reel/1151588300843269",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0012",
+      "topic": "Mars wouldn't let a song arrive whole",
+      "pillar": "science",
+      "published_at": "2026-12-21T02:23:27+00:00",
+      "platform": "facebook",
+      "post_id": "1464808838967416",
+      "url": "https://www.facebook.com/reel/1464808838967416",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0001",
+      "topic": "People spent quarters faster than a dollar bill",
+      "pillar": "money",
+      "published_at": "2026-12-21T16:06:19+00:00",
+      "platform": "facebook_photo",
+      "post_id": "1472496712620099_122103585057586763",
+      "url": "https://www.facebook.com/1472496712620099_122103585057586763",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0013",
+      "topic": "Why can't anyone read the Voynich manuscript?",
+      "pillar": "mysteries",
+      "published_at": "2026-12-22T00:15:53+00:00",
+      "platform": "facebook",
+      "post_id": "2258982028831584",
+      "url": "https://www.facebook.com/reel/2258982028831584",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0014",
+      "topic": "The tulip crash that didn't ruin anyone",
+      "pillar": "money",
+      "published_at": "2026-12-22T00:15:55+00:00",
+      "platform": "youtube",
+      "post_id": "sBRm2HGyYz0",
+      "url": "https://youtube.com/shorts/sBRm2HGyYz0",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0014",
+      "topic": "The tulip crash that didn't ruin anyone",
+      "pillar": "money",
+      "published_at": "2026-12-22T00:16:06+00:00",
+      "platform": "facebook",
+      "post_id": "1216454264053545",
+      "url": "https://www.facebook.com/reel/1216454264053545",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0016",
+      "topic": "The Mary Celeste story you know is partly fiction",
+      "pillar": "mysteries",
+      "published_at": "2026-12-22T00:16:08+00:00",
+      "platform": "youtube",
+      "post_id": "XsBku7Ixk6A",
+      "url": "https://youtube.com/shorts/XsBku7Ixk6A",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0002",
+      "topic": "Paying by card, they bid more than double",
+      "pillar": "money",
+      "published_at": "2026-12-22T16:07:29+00:00",
+      "platform": "facebook_photo",
+      "post_id": "1472496712620099_122104642647586763",
+      "url": "https://www.facebook.com/1472496712620099_122104642647586763",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0003",
+      "topic": "Owning a mug made people value it more than double",
+      "pillar": "money",
+      "published_at": "2026-12-23T16:07:24+00:00",
+      "platform": "facebook_photo",
+      "post_id": "1472496712620099_122105786727586763",
+      "url": "https://www.facebook.com/1472496712620099_122105786727586763",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0015",
+      "topic": "Why are lasers still hitting the Moon?",
+      "pillar": "science",
+      "published_at": "2026-12-23T17:44:37+00:00",
+      "platform": "youtube",
+      "post_id": "KhI1pvlb648",
+      "url": "https://youtube.com/shorts/KhI1pvlb648",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0015",
+      "topic": "Why are lasers still hitting the Moon?",
+      "pillar": "science",
+      "published_at": "2026-12-23T17:44:48+00:00",
+      "platform": "facebook",
+      "post_id": "1177014198039492",
+      "url": "https://www.facebook.com/reel/1177014198039492",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0016",
+      "topic": "The Mary Celeste story you know is partly fiction",
+      "pillar": "mysteries",
+      "published_at": "2026-12-23T17:44:58+00:00",
+      "platform": "facebook",
+      "post_id": "1842650270359529",
+      "url": "https://www.facebook.com/reel/1842650270359529",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0017",
+      "topic": "The penny died for losing money. This coin loses more.",
+      "pillar": "money",
+      "published_at": "2026-12-23T17:44:59+00:00",
+      "platform": "youtube",
+      "post_id": "D_CcnrvPEQ8",
+      "url": "https://youtube.com/shorts/D_CcnrvPEQ8",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0017",
+      "topic": "The penny died for losing money. This coin loses more.",
+      "pillar": "money",
+      "published_at": "2026-12-25T17:16:29+00:00",
+      "platform": "facebook",
+      "post_id": "1238411765515797",
+      "url": "https://www.facebook.com/reel/1238411765515797",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0011",
+      "topic": "Voyager 1 was built to last 5 years. It's still talking.",
+      "pillar": "science",
+      "published_at": "2026-12-25T17:16:34+00:00",
+      "platform": "youtube",
+      "post_id": "MgMOtf80PNk",
+      "url": "https://youtube.com/watch?v=MgMOtf80PNk",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0026",
+      "topic": "They saved this tower by digging underneath it",
+      "pillar": "science",
+      "published_at": "2026-12-25T17:16:35+00:00",
+      "platform": "youtube",
+      "post_id": "GCGjKecz1pM",
+      "url": "https://youtube.com/shorts/GCGjKecz1pM",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    },
+    {
+      "video_id": "SC-0026",
+      "topic": "They saved this tower by digging underneath it",
+      "pillar": "science",
+      "published_at": "2026-12-25T17:16:44+00:00",
+      "platform": "facebook",
+      "post_id": "920083361163675",
+      "url": "https://www.facebook.com/reel/920083361163675",
+      "status": "published",
+      "error": "",
+      "retries": "0"
+    }
+  ]
+}

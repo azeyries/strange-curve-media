@@ -12,6 +12,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q pytest pillow
+      - run: pip install -q pytest pillow numpy soundfile
       - run: python -m pipeline.validate
       - run: python -m pytest -q tests

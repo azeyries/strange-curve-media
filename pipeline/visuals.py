@@ -191,6 +191,28 @@ def pexels(shot: dict) -> dict:
             "credit": f"{v['user']['name']} / Pexels", "title": shot["q"], "source_url": v["url"]}
 
 
+def _reframe(res: dict, shot: dict) -> dict:
+    """Optional reframing for space photos that are nearly all black sky (they fail the black-frame check):
+    `"rotate"` degrees clockwise (90/180/270), then `"crop"` [left, top, right, bottom] as fractions, then
+    `"mat"`, a light print-style border as a fraction of the width."""
+    rot, box, mat = int(shot.get("rotate", 0)) % 360, shot.get("crop"), float(shot.get("mat", 0))
+    if res.get("type") != "image" or not (rot or box or mat):
+        return res
+    from PIL import Image
+
+    src = Path(res["path"])
+    out = src.with_name(f"{src.stem}.{_key('reframe', rot, box, mat)}.jpg")
+    if not out.exists():
+        im = Image.open(src).convert("RGB").rotate(-rot, expand=True)
+        if box:
+            im = im.crop(tuple(round(f * d) for f, d in zip(box, (im.width, im.height) * 2)))
+        m = round(im.width * mat)
+        canvas = Image.new("RGB", (im.width + 2 * m, im.height + 2 * m), (176, 180, 186))
+        canvas.paste(im, (m, m))
+        canvas.save(out, quality=93)
+    return {**res, "path": str(out)}
+
+
 def resolve(shot: dict, style: str) -> dict:
     src = shot.get("src", "proc")
     chain = [shot] + ([shot["fallback"]] if shot.get("fallback") else [])
@@ -198,9 +220,9 @@ def resolve(shot: dict, style: str) -> dict:
         s = spec.get("src", src)
         try:
             if s == "nasa":
-                return nasa(spec)
+                return _reframe(nasa(spec), spec)
             if s == "commons":
-                return commons(spec)
+                return _reframe(commons(spec), spec)
             if s == "ai":
                 return ai(spec, style)
             if s == "pexels":

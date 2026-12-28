@@ -133,6 +133,18 @@ def _place(bus, clip, at):
     bus[s:e] += clip[: e - s]
 
 
+def _load_voice(voice_wav: Path) -> np.ndarray:
+    """Read the narration as mono at SR. Band-limited (FFT) resampling: linear interpolation
+    mirrors the voice above the source's Nyquist (12 kHz for Kokoro), heard as a thin, tinny fizz."""
+    v, sr = sf.read(voice_wav, dtype="float32")
+    if v.ndim > 1:
+        v = v.mean(axis=1)
+    if sr != SR:
+        n = int(len(v) * SR / sr)
+        v = np.fft.irfft(np.fft.rfft(v), n=n) * (n / len(v))
+    return v
+
+
 # ---------------- v2 sound (Dec 2026 retention rework) ----------------
 # v1 problems found by analysis of SC-0006: a sub-bass boom under the first word, a noise
 # "tick" on every 8th note, a kick on every beat, and a whoosh on every cut (~20 per minute).
@@ -211,12 +223,7 @@ def soft_hit(length=1.6) -> np.ndarray:
 
 def mix_v2(voice_wav: Path, out_wav: Path, duration: float, pillar: str, reveal_at: float | None,
            seed: int = 1, music_db=-21.0, duck_db=-7.0) -> dict:
-    v, sr = sf.read(voice_wav, dtype="float32")
-    if v.ndim > 1:
-        v = v.mean(axis=1)
-    if sr != SR:
-        idx = np.arange(int(len(v) * SR / sr)) * sr / SR
-        v = np.interp(idx, np.arange(len(v)), v)
+    v = _load_voice(voice_wav)
     n = int(duration * SR)
     voice = np.zeros(n)
     voice[: min(n, len(v))] = v[:n]
@@ -251,13 +258,7 @@ def mix_v2(voice_wav: Path, out_wav: Path, duration: float, pillar: str, reveal_
 
 def mix(voice_wav: Path, out_wav: Path, duration: float, pillar: str, cuts: list[float],
         stats: list[float], seed: int = 1, music_db=-17.0, duck_db=-11.0) -> dict:
-    v, sr = sf.read(voice_wav, dtype="float32")
-    if v.ndim > 1:
-        v = v.mean(axis=1)
-    # resample voice 24k -> 48k
-    if sr != SR:
-        idx = np.arange(int(len(v) * SR / sr)) * sr / SR
-        v = np.interp(idx, np.arange(len(v)), v)
+    v = _load_voice(voice_wav)
     n = int(duration * SR)
     voice = np.zeros(n)
     voice[: min(n, len(v))] = v[:n]

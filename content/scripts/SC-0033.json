@@ -1,0 +1,296 @@
+{
+  "id": "SC-0033",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "bloop-1997-noaa-hydrophones-icequake-not-sea-monster",
+  "title": "What was loud enough to cross an ocean?",
+  "hook": "What was loud enough to cross an ocean?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "loud",
+    "ocean",
+    "1997",
+    "Bloop",
+    "three",
+    "whale",
+    "squid",
+    "monster",
+    "Antarctica",
+    "ice",
+    "icequake",
+    "iceberg",
+    "cracking"
+  ],
+  "scenes": [
+    {
+      "narration": "What was loud enough to cross an ocean?",
+      "headline": "*THE* *BLOOP*, 1997",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Wea00816.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 1997, underwater microphones in the Pacific picked up a strange, powerful sound. Scientists called it the Bloop.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Launching a hydrophone node (13465945213).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "label": "Underwater microphones (for illustration)",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Ship1258 - Flickr - NOAA Photo Library.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "sts054-72-056",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Sensors more than three thousand miles apart heard it. Even a blue whale isn't that loud.",
+      "stat": {
+        "value": 3000,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "+ mi",
+        "label": "between sensors that heard it",
+        "at_word": "thousand"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:CINMS blue whales (48765952588).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "label": "Blue whales",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Bluewhale2 noaa.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "People started guessing. A giant squid? Some sea monster?",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Giant squid - La Nature, 9 June 1883.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.6,
+          "label": "Engraving, 1883",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Giant squid attacking a boat by Victor Nehlig.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "crop": [
+            0.02,
+            0.02,
+            0.98,
+            0.93
+          ],
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But NOAA scientists kept listening, closer to Antarctica. And they heard sounds just like it.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Iceberg at Elephant Island.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "label": "Elephant Island, Antarctica",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e000909",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001311",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It was ice. The Bloop matches an icequake: a huge iceberg cracking and breaking apart. No monster. Frozen water, splitting loudly enough to be heard thousands of miles away.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001867",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "label": "Crack in Pine Island Glacier, Antarctica",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fish8213 (27924465241).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001605",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001600",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "pan_right",
+          "focusX": 0.4,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Which finally answers the question:",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001612",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Loud, unusual underwater sound recorded on hydrophones in 1997 in the southern Pacific; as PMEL deployed hydrophones closer to Antarctica, in 2005 it traced the sound to an icequake, an iceberg cracking and breaking away from an Antarctic glacier",
+      "citation": "NOAA National Ocean Service, What is the Bloop?",
+      "url": "https://oceanservice.noaa.gov/facts/bloop.html"
+    },
+    {
+      "claim": "The 1997 sounds are consistent with icequakes from large icebergs cracking and fracturing; hydrophones in the Scotia Sea recorded similar icequakes; detectable at ranges over 5,000 km",
+      "citation": "NOAA PMEL Acoustics Program, Icequakes (Bloop)",
+      "url": "https://pmel.noaa.gov/acoustics/sounds/bloop.html"
+    },
+    {
+      "claim": "Picked up by sensors over 3,000 miles apart; much louder than a blue whale; people speculated about a giant squid or sea monster",
+      "citation": "Popular Science, The sea monster goes bloop, or does it?",
+      "url": "https://www.popsci.com/environment/sea-monster-bloop-sound/"
+    }
+  ],
+  "created_by": "daily editor (new topic, 26 Dec 2026 UTC)",
+  "notes": "Verified 26 Dec 2026. No photo of the event exists; every image is illustrative (NOAA/NASA/PD/CC BY). NOAA PMEL words the match as 'consistent with icequakes', NOAA Ocean Service states it as identified, so narration says 'matches an icequake'. The hydrophone photo shows a different project's hardware and is labelled as illustration. 3,000+ miles and the whale comparison rest on Popular Science; PMEL gives 5,000 km range for icequakes.",
+  "platform_copy": {
+    "youtube": {
+      "title": "What was loud enough to cross an ocean? #shorts",
+      "description": "In 1997, underwater microphones in the Pacific recorded a sound so powerful that sensors more than 3,000 miles apart picked it up. It was nicknamed the Bloop, and people wondered about giant squid and sea monsters. NOAA later found it consistent with an icequake: a large iceberg cracking and breaking up near Antarctica. Pictures are illustrative.\n\nSources:\n- NOAA National Ocean Service, What is the Bloop?: https://oceanservice.noaa.gov/facts/bloop.html\n- NOAA PMEL Acoustics Program, Icequakes (Bloop): https://pmel.noaa.gov/acoustics/sounds/bloop.html\n- Popular Science, The sea monster goes bloop, or does it?: https://www.popsci.com/environment/sea-monster-bloop-sound/",
+      "tags": [
+        "the bloop",
+        "ocean mystery",
+        "iceberg",
+        "antarctica",
+        "noaa",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The Bloop crossed an ocean in 1997. The source was not a sea monster. Sources: NOAA, Popular Science. #thebloop #ocean #mystery #antarctica #didyouknow"
+    },
+    "instagram": {
+      "caption": "What was loud enough to cross an ocean?\n\nIn 1997 sensors more than 3,000 miles apart heard the same sound. The answer was near Antarctica.\n\nSources: NOAA Ocean Service; NOAA PMEL; Popular Science.\n\n#thebloop #ocean #mystery #antarctica #strangecurve"
+    },
+    "facebook": {
+      "caption": "In 1997 a sound in the Pacific was picked up by sensors more than 3,000 miles apart. People guessed sea monster. NOAA found something colder. Sources: NOAA, Popular Science. #thebloop #ocean #mystery"
+    }
+  }
+}
