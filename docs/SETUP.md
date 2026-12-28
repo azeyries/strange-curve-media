@@ -42,7 +42,8 @@ account and **linked to the Strange Curve Facebook Page**.
 1. developers.facebook.com -> My Apps -> Create app -> type *Business* (owned by you).
 2. Add use cases: *Manage everything on your Page* and *Manage messaging & content on Instagram*.
 3. Tools -> Graph API Explorer -> select the app -> User token with: `pages_show_list`,
-   `pages_read_engagement`, `pages_manage_posts`, `read_insights`, `instagram_basic`,
+   `pages_read_engagement`, `pages_manage_posts`, `pages_manage_engagement`, `read_insights`,
+   `pages_read_user_content`, `instagram_basic`,
    `instagram_content_publish`, `instagram_manage_insights`, `business_management`.
 4. Access Token Debugger -> "Extend Access Token" (60-day user token). Back in the Explorer
    with that token, run `me/accounts?fields=id,name,access_token,instagram_business_account`.

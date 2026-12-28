@@ -27,6 +27,7 @@ FLOOR = 0.2           # every pillar keeps at least 20%
 MIN_MATURE = 6        # mature posts needed before weights move at all
 MIN_N = 5             # posts per group before a feature comparison counts
 P_MAX = 0.10
+AGE_SLACK = 2         # days a day-2 / day-7 reading may be late (missed snapshot) and still count
 COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "voice", "experiment")
 
 
@@ -79,7 +80,8 @@ def collect_posts(snaps: list[dict], scripts: dict, durs: dict) -> list[dict]:
         pub = dt.date.fromisoformat(r["published_at"][:10])
         pts.sort(key=lambda x: x[0])
         def at(age):
-            return next((_views(plat, m) for d, m in pts if (d - pub).days >= age), None)
+            # Only a reading close to that age counts: after an outage, a day-20 total is not a day-7 score.
+            return next((_views(plat, m) for d, m in pts if age <= (d - pub).days <= age + AGE_SLACK), None)
         last_d, last = pts[-1]
         dur = durs.get(r["video_id"])
         posts.append({

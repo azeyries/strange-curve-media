@@ -114,3 +114,33 @@ def test_api_errors_are_not_zero_views():
     snap["platforms"]["facebook"] = {"fb0": {"error": "HTTP 403: read_insights permission missing"}}
     posts = weekly.collect_posts([snap], _scripts(2, lambda i: "science"), {})
     assert {p["platform"] for p in posts} == {"youtube"}
+
+
+def test_late_first_reading_is_not_a_day7_score():
+    def views_d7(date):
+        snap = _snap("2026-12-09", [100])
+        snap["post_index"] = [{"video_id": "SC-0000", "platform": "facebook", "post_id": "fb0",
+                               "pillar": "science", "published_at": "2026-12-01T00:00:00+00:00"}]
+        snap["date"], snap["platforms"] = date, {"facebook": {"fb0": {"fb_reels_total_plays": 40}}}
+        return weekly.collect_posts([snap], _scripts(1, lambda i: "science"), {})[0]["views_d7"]
+    assert views_d7("2026-12-09") == 40
+    assert views_d7("2026-12-20") is None
+
+
+def test_facebook_metrics_fall_back_but_permission_errors_do_not(monkeypatch):
+    from pipeline.analytics import collect
+    monkeypatch.setenv("META_PAGE_TOKEN", "t")
+    calls = []
+
+    def fake(error):
+        def http(method, url, **k):
+            calls.append(url)
+            if "&metric=" in url:
+                raise RuntimeError(error)
+            return 200, {}, {"data": [{"name": "fb_reels_total_plays", "values": [{"value": 7}]}]}
+        return http
+    monkeypatch.setattr(collect, "http", fake("(#100) invalid metric"))
+    assert collect.facebook([{"post_id": "1"}]) == {"1": {"fb_reels_total_plays": 7}}
+    calls.clear()
+    monkeypatch.setattr(collect, "http", fake("(#200) read_insights permission missing"))
+    assert "error" in collect.facebook([{"post_id": "1"}])["1"] and len(calls) == 1
