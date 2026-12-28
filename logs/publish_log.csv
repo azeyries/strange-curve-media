@@ -885,3 +885,6 @@ SC-0031,Why did more people finish the longer loyalty card?,money,2026-12-27T23:
 SC-0032,This Antarctic glacier looks like it's bleeding,science,2026-12-27T23:32:20+00:00,youtube,,,error,"HTTP 400: {   ""error"": ""invalid_grant"",   ""error_description"": ""Token has been expired or revoked."" }",3
 SC-0032,This Antarctic glacier looks like it's bleeding,science,2026-12-27T23:32:20+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
 SC-0032,This Antarctic glacier looks like it's bleeding,science,2026-12-27T23:32:20+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
+SC-0018,Saturn is losing its rings,science,2026-12-28T01:02:33+00:00,youtube,GePsbpUOYws,https://youtube.com/shorts/GePsbpUOYws,published,,0
+SC-0018,Saturn is losing its rings,science,2026-12-28T01:02:33+00:00,instagram,,,skipped,missing secrets: IG_USER_ID,0
+SC-0018,Saturn is losing its rings,science,2026-12-28T01:02:33+00:00,tiktok,,,skipped,"missing secrets: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN",0
