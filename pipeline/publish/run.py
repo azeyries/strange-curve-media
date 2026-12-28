@@ -77,6 +77,29 @@ def posts_today(platform: str) -> int:
                    and (r["status"] in ("published", "private_draft", "inbox") or r["status"].startswith("uploaded_")))
 
 
+def waiting(platform: str) -> int:
+    """Rendered, non-test Shorts that are not on this platform yet."""
+    n = 0
+    for p in SCRIPTS.glob("SC-*.json"):
+        s = load_json(p)
+        if (s.get("status") in ("produced", "published") and s.get("format") != "long" and not s.get("test")
+                and "do not publish" not in s.get("notes", "").lower() and not already_published(s["id"], platform)):
+            n += 1
+    return n
+
+
+def daily_cap(platform: str, pub: dict, today: str | None = None) -> int:
+    """Normal cap, or the higher `catch_up` cap while more than a day's worth of videos is waiting.
+    `last_day` ends the catch-up even if the backlog never clears."""
+    import datetime as dt
+    base = pub.get("max_posts_per_day_per_platform", 2)
+    c = pub.get("catch_up", {}).get(platform)
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    if c and today <= c["last_day"] and waiting(platform) > base:
+        return max(base, c["posts_per_day"])
+    return base
+
+
 def gates(script: dict, report: dict, cfg: dict) -> list[str]:
     problems = []
     if not report["qc"]["passed"]:
@@ -116,7 +139,6 @@ def main(argv=None):
         return 3
     video = Path(a.video)
     post_script = with_credits(script, report)
-    cap = cfg["publishing"].get("max_posts_per_day_per_platform", 2)
     results = {}
     # long-form is YouTube only (ad revenue path); Shorts go everywhere
     platforms = ["youtube"] if script.get("format") == "long" else cfg["publishing"]["platforms"]
@@ -124,6 +146,7 @@ def main(argv=None):
         if already_published(a.id, plat):
             print(f"[publish] {plat}: already posted, skipping (duplicate prevention)")
             continue
+        cap = daily_cap(plat, cfg["publishing"])
         if posts_today(plat) >= cap and script.get("format") != "long":
             print(f"[publish] {plat}: daily cap of {cap} reached, leaving it for the next run (avoids spam-like bursts)")
             continue
