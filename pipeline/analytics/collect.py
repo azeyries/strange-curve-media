@@ -61,12 +61,25 @@ def instagram(rows):
     return out
 
 
+FB_REEL_METRICS = ("fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_impressions_unique,"
+                   "post_video_avg_time_watched,post_video_view_time,post_video_retention_graph,"
+                   "post_video_likes_by_reaction_type,post_video_social_actions")
+
+
 def facebook(rows):
     (tok,) = need("META_PAGE_TOKEN")
     out = {}
     for r in rows:
+        url = f"{G}/{r['post_id']}/video_insights?access_token={tok}"
         try:
-            _, _, d = http("GET", f"{G}/{r['post_id']}/video_insights?access_token={tok}")
+            try:  # name the Reels metrics, so the report's play counts and watch time are sure to be in the reply
+                _, _, d = http("GET", f"{url}&metric={FB_REEL_METRICS}")
+            except Exception as e:
+                if "permission" in str(e).lower():
+                    raise
+                _, _, d = http("GET", url)  # Meta retires metric names; one bad name fails the whole request
+            if not d.get("data"):
+                raise ValueError("Facebook returned no insights for this reel")
             out[r["post_id"]] = {m["name"]: m["values"][0]["value"] for m in d.get("data", [])}
         except Exception as e:
             out[r["post_id"]] = {"error": str(e)[:200]}
