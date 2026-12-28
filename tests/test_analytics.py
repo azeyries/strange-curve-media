@@ -34,7 +34,7 @@ def test_young_posts_never_move_weights():
 
 
 def test_weights_move_slowly_and_keep_floor():
-    views = [5000] * 3 + [10] * 3 + [10] * 3
+    views = [5000] * 3 + [60] * 3 + [60] * 3  # above MIN_REACH
     snaps = [_snap("2026-12-09", views)]
     pil = lambda i: ("mysteries", "science", "money")[i // 3]
     posts = weekly.collect_posts(snaps, _scripts(9, pil), {})
@@ -144,3 +144,23 @@ def test_facebook_metrics_fall_back_but_permission_errors_do_not(monkeypatch):
     calls.clear()
     monkeypatch.setattr(collect, "http", fake("(#200) read_insights permission missing"))
     assert "error" in collect.facebook([{"post_id": "1"}])["1"] and len(calls) == 1
+
+
+def _with_facebook(yt, fb):
+    snap = _snap("2026-12-09", yt)
+    snap["post_index"] += [{**r, "platform": "facebook", "post_id": "fb" + r["post_id"]} for r in snap["post_index"]]
+    snap["platforms"]["facebook"] = {f"fbp{i}": {"fb_reels_total_plays": v} for i, v in enumerate(fb)}
+    return weekly.collect_posts([snap], _scripts(len(yt), lambda i: "science"), {})
+
+
+def test_cross_posting_does_not_double_the_sample():
+    posts = _with_facebook([900, 100, 900, 100, 900, 100], [900, 100, 900, 100, 900, 100])
+    assert len(posts) == 12 and len(weekly.mature_videos(posts)) == 6
+    row = next(r for r in weekly.compare(posts) if r["feature"] == "hook_type")
+    assert row["n"] == 3 and "too few" in row["verdict"]
+
+
+def test_platform_without_reach_does_not_steer():
+    yt = [900, 100, 900, 100]
+    alone = weekly.mature_videos([p for p in _with_facebook(yt, [2, 25, 2, 25]) if p["platform"] == "youtube"])
+    assert weekly.mature_videos(_with_facebook(yt, [2, 25, 2, 25])) == alone

@@ -79,5 +79,17 @@ At most 1 procedural (`proc`) shot per video; the owner rejected graphics-heavy 
 - 2026-W52: dated sky events were 3 of the top 4 breakouts in our science niche. A verified event happening
   3-10 days after publish may use the market slot (PLAYBOOK). Time-boxed BACKLOG items marked "publish by
   <date>" are dropped (mark `[expired]`) if they cannot publish by that date; never post them late.
-- 2026-W52: Facebook metrics are currently unreadable (missing token permission), not zero. Do not read
-  anything into Facebook view counts until the weekly report stops listing them as "not readable".
+- 2026-W53: Facebook metrics are readable since 28 Dec, but reach is tiny (median 9 plays per Reel at day 7). Do
+  not choose topics or hooks from Facebook numbers.
+- 2026-W53 (lead): the steepest loss is at 8-17% of the video, when line 2 starts. Line 2 must push the hook
+  forward (a consequence, a contradiction, a bigger problem). It must not describe or set the scene: SC-0013
+  "Page after page of strange plants..." and SC-0016 "December 1872. Sailors from the Dei Gratia..." lost about
+  40 points there.
+- 2026-W53: narrows the W52 lesson on names and dates. A year in line 2 is fine when the sentence raises the
+  stakes (SC-0015 "In 1969, Apollo 11 astronauts left...", SC-0026 "By 1990, the Tower of Pisa leaned so far, it
+  had to close" both held above 50% to the end). Still avoid lists of people, institutions and unfamiliar names there.
+- 2026-W53 (lead, not a rule): the best-held Shorts pair something everyone knows with a contradiction (penny,
+  Moon, Tower of Pisa). Prefer a familiar object, place or person; if the subject is obscure, open on its
+  familiar part.
+- 2026-W53: finished Shorts wait up to about 11 days for a YouTube slot. Write evergreen topics only, no dated
+  events, until the weekly report says the backlog is cleared.
