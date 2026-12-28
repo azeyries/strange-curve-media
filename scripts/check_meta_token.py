@@ -1,6 +1,6 @@
 """Fail loudly if META_PAGE_TOKEN is missing, expired, or not a never-expiring Page token.
 
-Run daily (token_check workflow) and before every publish, so a dead token is found before a post is missed.
+Run daily by the token_check workflow, so a dead token is found before a post is missed.
 Uses only the standard library. Exit code 0 = healthy, 1 = needs fixing.
 
   META_PAGE_ID=... META_PAGE_TOKEN=... python scripts/check_meta_token.py
@@ -19,8 +19,8 @@ G = "https://graph.facebook.com/v23.0"
 
 FIX = """How to fix (about 3 minutes):
 1. Graph API Explorer (developers.facebook.com/tools/explorer): pick the Strange Curve Publisher app, choose
-   "User Token" (not Page), tick pages_show_list, pages_read_engagement, pages_manage_posts, business_management,
-   then Generate Access Token.
+   "User Token" (not Page), tick pages_show_list, pages_read_engagement, pages_manage_posts, read_insights,
+   pages_read_user_content, pages_manage_engagement, business_management, then Generate Access Token.
 2. Access Token Debugger (developers.facebook.com/tools/debug/accesstoken): paste it, Debug, then Extend Access Token.
 3. Back in the Explorer paste the extended token, run me/accounts?fields=id,name,access_token and copy the
    access_token next to Strange Curve.
@@ -68,9 +68,13 @@ def main() -> int:
             days = (exp - time.time()) / 86400
             problems.append(f"Token expires in {days:.1f} days. It is not a never-expiring Page token (the Extend step was skipped).")
         scopes = set(d.get("scopes") or [])
-        missing = {"pages_manage_posts", "pages_read_engagement"} - scopes
+        # the first two are needed to post, the last two to read Reel and photo stats
+        missing = {"pages_manage_posts", "pages_read_engagement", "read_insights", "pages_read_user_content"} - scopes
+        print("Permissions: " + (", ".join(sorted(scopes)) or "not reported by Meta"))
         if scopes and missing:
             problems.append("Token is missing permissions: " + ", ".join(sorted(missing)))
+    else:
+        print("::warning::Meta did not return token details, so expiry and permissions are not confirmed.")
     return report(problems) if problems else 0
 
 
