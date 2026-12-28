@@ -1,0 +1,259 @@
+{
+  "id": "SC-0037",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "quadrantids-quadrans-muralis-deleted-constellation-lalande-iau-1922",
+  "title": "These meteors come from a deleted constellation",
+  "hook": "Where did this constellation go?",
+  "experiment": "hook_form:question",
+  "topic_source": "backlog",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "constellation",
+    "January",
+    "Quadrantids",
+    "tool",
+    "quadrant",
+    "1795",
+    "1922",
+    "official",
+    "meteors",
+    "name"
+  ],
+  "scenes": [
+    {
+      "narration": "Where did this constellation go?",
+      "headline": "METEORS FROM A *LOST* CONSTELLATION",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sidney Hall - Urania's Mirror - Bootes, Canes Venatici, Coma Berenices, and Quadrans Muralis.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.22,
+          "label": "Star chart, 1820s",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "narration": "Most meteor showers are named for the stars they seem to fly from. Geminids, from Gemini.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Meteor shower in the Chilean Desert (potw2227a).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Meteors over Chile",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Geminida sobre el cielo rural de Sierra de los Padres, Mar del Plata, Argentina.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "label": "A real Geminid meteor",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "narration": "But every January, the Quadrantids pour out of a constellation missing from the modern list.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Night sky near Flagstaff with meteor.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.4,
+          "label": "Meteor over Arizona",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "NHQ202108110003",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "focusX": 0.33,
+          "label": "Perseid meteor, for comparison",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It wasn't a hero or a beast. It was a tool for measuring stars: a quadrant.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Flammarion - Curiosités du ciel - fig-079.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.25,
+          "label": "Old star chart",
+          "illustrative": false
+        },
+        {
+          "src": "commons",
+          "file": "File:Quart de cercle mural de Sisson dit de Lalande.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "label": "A real wall quadrant",
+          "illustrative": false
+        }
+      ]
+    },
+    {
+      "narration": "A French astronomer added it in 1795, and star maps carried it for decades.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Jérôme de La Lande.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "label": "Jérôme Lalande",
+          "illustrative": false
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "iss073e0427643",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out",
+          "focusX": 0.55,
+          "label": "Star trails from the space station",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Then, in 1922, astronomers settled on an official list. The quadrant didn't make it. Its stars went to neighbors. The meteors kept the name.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cascading Meteors Over KPNO (iotw2514a).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.55,
+          "label": "Geminids over Arizona",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Beaver Lake Mirror. (24818075829).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "NHQ202508030001",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "focusX": 0.62,
+          "label": "Summer meteor, for comparison",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So for a few hours each January, the sky still asks:",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "NHQ202108100009",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_out",
+          "focusX": 0.55,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Quadrantids peak in early January for only a few hours; named after Quadrans Muralis, created by Jerome Lalande in 1795 and left off the IAU's 1922 list of modern constellations",
+      "citation": "NASA Science, Quadrantids",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/"
+    },
+    {
+      "claim": "Quadrans Muralis commemorated the instrument used to observe the stars in Lalande's catalogue; most of it became part of Bootes; the shower kept its name",
+      "citation": "Sky & Telescope, Meteors from an Obsolete Constellation",
+      "url": "https://skyandtelescope.org/stargazing-and-observing/meteors-from-an-obsolete-constellation/"
+    },
+    {
+      "claim": "Shower active 28 December to 12 January, 2027 maximum on 4 January",
+      "citation": "International Meteor Organization, 2027 Meteor Shower Calendar",
+      "url": "https://imo.net/files/meteor-shower/cal2027.pdf"
+    }
+  ],
+  "created_by": "daily editor (backlog lead, 28 Dec 2026 UTC)",
+  "notes": "Backlog lead was time-boxed (publish 1-2 Jan 2027). The posting backlog cannot guarantee that date on every platform, so script and captions are evergreen: 'every January', no 2027 date, no viewing call. Not late if it posts after the peak. Meteor photos show Geminids, Perseids or unnamed meteors and are labelled; no freely licensed Quadrantid photo is large enough (CC BY-SA or 765 px). Dead-comet parent 2003 EH1 left out: NASA calls it only a possibility and it breaks the single question.",
+  "platform_copy": {
+    "youtube": {
+      "title": "These meteors come from a deleted constellation #shorts",
+      "description": "Every January the Quadrantid meteor shower peaks for just a few hours. It is named after Quadrans Muralis, the Mural Quadrant, a constellation created by the French astronomer Jerome Lalande in 1795. When the International Astronomical Union drew up its list of modern constellations in 1922, the quadrant was left off. The meteors kept the name. Meteor photos show other showers and are illustrative.\n\nSources:\n- NASA Science, Quadrantids: https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/\n- Sky & Telescope, Meteors from an Obsolete Constellation: https://skyandtelescope.org/stargazing-and-observing/meteors-from-an-obsolete-constellation/\n- International Meteor Organization, 2027 Meteor Shower Calendar: https://imo.net/files/meteor-shower/cal2027.pdf",
+      "tags": [
+        "quadrantids",
+        "meteor shower",
+        "constellations",
+        "astronomy",
+        "space",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "This January meteor shower is named after a constellation that was dropped from the official list. Sources: NASA, Sky & Telescope. #space #astronomy #meteorshower #quadrantids #didyouknow"
+    },
+    "instagram": {
+      "caption": "Where did this constellation go?\n\nThe Quadrantid meteors are named after a star pattern that astronomers left off the official list in 1922.\n\nSources: NASA, Sky & Telescope.\n\n#space #astronomy #meteorshower #quadrantids #strangecurve"
+    },
+    "facebook": {
+      "caption": "The Quadrantid meteors return every January, but the constellation they are named after was left off the official list in 1922. Sources: NASA, Sky & Telescope. #space #astronomy #meteorshower"
+    }
+  }
+}
