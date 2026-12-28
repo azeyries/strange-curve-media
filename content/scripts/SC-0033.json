@@ -1,7 +1,7 @@
 {
   "id": "SC-0033",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "mysteries",
   "topic_key": "bloop-1997-noaa-hydrophones-icequake-not-sea-monster",
   "title": "What was loud enough to cross an ocean?",
@@ -292,5 +292,6 @@
     "facebook": {
       "caption": "In 1997 a sound in the Pacific was picked up by sensors more than 3,000 miles apart. People guessed sea monster. NOAA found something colder. Sources: NOAA, Popular Science. #thebloop #ocean #mystery"
     }
-  }
+  },
+  "produced_at": "2026-12-28T21:51:44+00:00"
 }
