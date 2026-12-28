@@ -1,0 +1,263 @@
+{
+  "id": "SC-0038",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "lottery-winners-bankruptcy-postponed-hankins-hoekstra-skiba-2011",
+  "title": "Big lottery wins delayed bankruptcy. They didn't stop it.",
+  "hook": "This ticket could have erased their debts.",
+  "experiment": "hook_form:statement",
+  "topic_source": "backlog",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "ticket",
+    "debts",
+    "Florida",
+    "bankruptcy",
+    "half",
+    "flipped",
+    "more",
+    "even",
+    "prevented",
+    "postponed",
+    "delay"
+  ],
+  "scenes": [
+    {
+      "narration": "This ticket could have erased their debts.",
+      "headline": "THEY *WON*. SOME STILL WENT *BROKE*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Mega Millions lottery tickets.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.34,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Economists tracked about thirty-five thousand Florida lottery winners, and checked who filed for bankruptcy.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Florida Lottery at Publix.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "label": "Florida Lottery counter",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Exterior portico, U.S. Courthouse, Tallahassee, Florida LCCN2010719064.tif",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Bankruptcy courthouse, Tallahassee",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Some won under ten thousand dollars. Others won fifty to a hundred and fifty thousand.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Twenty dollar bills.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Money-1428594 1920.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "For two years, the big money worked. Big winners were about half as likely to file.",
+      "stat": {
+        "value": 50,
+        "decimals": 0,
+        "prefix": "-",
+        "suffix": "%",
+        "label": "bankruptcy filings, first 2 years",
+        "at_word": "half"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:National Lottery machine Guinevere.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "label": "A UK lottery machine",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Money - Flickr - AMagill.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But in year three, something flipped.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Calculator (5639214967).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "From then on, big winners filed more often. After five years, the groups were about even. The money hadn't prevented bankruptcy. It had postponed it.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Courtroom corridor, U.S. Courthouse, Tallahassee, Florida LCCN2010719060.tif",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.45,
+          "label": "Bankruptcy courthouse, Tallahassee",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Stairs, U.S. Courthouse, Tallahassee, Florida LCCN2010719061.tif",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Bankruptcy courthouse, Tallahassee",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Exterior, U.S. Courthouse, Tallahassee, Florida LCCN2010719063.tif",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.49,
+          "label": "Bankruptcy courthouse, Tallahassee",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Few winners in either group filed. But for some, the prize was only a delay, even though:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Lobby door, U.S. Courthouse, Tallahassee, Florida LCCN2010719066.tif",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Bankruptcy courthouse, Tallahassee",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Lost wallet (10623155873).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "34,987 Florida Fantasy 5 winners (1993-2002) linked to bankruptcy records; winners of $50,000-$150,000 were 50% less likely than winners of under $10,000 to file within 2 years, more likely to file in years 3-5, no significant difference over 5 years; the median large winner could have paid off all unsecured debt",
+      "citation": "Hankins, Hoekstra & Skiba, The Ticket to Easy Street? The Financial Consequences of Winning the Lottery, Review of Economics and Statistics 93(3), 961-969 (2011)",
+      "url": "https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html"
+    },
+    {
+      "claim": "Almost 35,000 winners, almost 2,000 linked to a bankruptcy within five years; large prizes postponed bankruptcy rather than preventing it",
+      "citation": "Vanderbilt University, Lotteries: From big bucks to bankruptcy (2009)",
+      "url": "https://news.vanderbilt.edu/2009/07/07/lotteries-from-big-bucks-to-bankruptcy-83864/"
+    }
+  ],
+  "created_by": "daily editor (backlog lead, 28 Dec 2026 UTC)",
+  "notes": "Verified 28 Dec 2026 against the paper's text and tables. Table 2: -1.63 points within 2 years (p=0.001, about 50%), +1.21 points in years 3-5 (p=0.049), +0.34 over 5 years (not significant), hence 'about even'. Raw 5-year filing rates are roughly 4-6% in every group, hence 'few winners in either group filed'. The hook rests on the paper: the median large prize ($65,000) exceeded the $49,000 unsecured debt of the most distressed winners. Not claimed: that most lottery winners go broke, or why they file. Findings only, no advice. Tickets shown are not from the study. Crop the Publix photo to the screen: a staff member stands at the left edge.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Big lottery wins delayed bankruptcy, not prevented it #shorts",
+      "description": "Economists linked almost 35,000 Florida Fantasy 5 winners to bankruptcy records. People who won $50,000 to $150,000 were about half as likely to file within two years as people who won under $10,000, but more likely to file in years three to five. Over five years there was no significant difference. Few winners in either group filed. Research, not financial advice. Photos are illustrative.\n\nSources:\n- Hankins, Hoekstra & Skiba, The Ticket to Easy Street? The Financial Consequences of Winning the Lottery, Review of Economics and Statistics 93(3), 961-969 (2011): https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html\n- Vanderbilt University, Lotteries: From big bucks to bankruptcy (2009): https://news.vanderbilt.edu/2009/07/07/lotteries-from-big-bucks-to-bankruptcy-83864/",
+      "tags": [
+        "behavioral economics",
+        "lottery",
+        "lottery winners",
+        "psychology",
+        "money",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Do big lottery wins prevent bankruptcy? In Florida, they mostly delayed it. Source: Hankins, Hoekstra & Skiba, 2011. Research, not financial advice. #psychology #lottery #money #economics #didyouknow"
+    },
+    "instagram": {
+      "caption": "This ticket could have erased their debts.\n\nBig Florida lottery winners filed for bankruptcy less at first, then more. After five years, it was about even.\n\nSource: Hankins, Hoekstra & Skiba, 2011. Research, not financial advice.\n\n#psychology #lottery #money #economics #strangecurve"
+    },
+    "facebook": {
+      "caption": "Economists followed almost 35,000 Florida lottery winners. Bigger prizes delayed bankruptcy, but over five years they did not prevent it. Source: Hankins, Hoekstra & Skiba, 2011. Research, not financial advice. #psychology #lottery #economics"
+    }
+  }
+}
