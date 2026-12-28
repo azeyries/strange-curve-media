@@ -105,3 +105,12 @@ def test_fb_photo_picks_real_photo_and_builds_caption(tmp_path):
     Image.new("RGB", (800, 600), (90, 90, 90)).save(src)
     out = fb_photo.card(s, str(src), tmp_path / "c.jpg")
     assert Image.open(out).size == (1080, 1350)
+
+
+def test_api_errors_are_not_zero_views():
+    snap = _snap("2026-12-09", [100, 50])
+    snap["post_index"].append({"video_id": "SC-0000", "platform": "facebook", "post_id": "fb0",
+                               "pillar": "science", "published_at": "2026-12-01T00:00:00+00:00"})
+    snap["platforms"]["facebook"] = {"fb0": {"error": "HTTP 403: read_insights permission missing"}}
+    posts = weekly.collect_posts([snap], _scripts(2, lambda i: "science"), {})
+    assert {p["platform"] for p in posts} == {"youtube"}
