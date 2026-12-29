@@ -1,0 +1,1559 @@
+{
+  "id": "SC-0045",
+  "format": "long",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "apollo-left-on-moon-longform-retroreflectors-moonquakes-lunokhod-dust",
+  "title": "We left a mirror on the Moon in 1969. It still works.",
+  "hook": "On a clear night, a telescope on Earth fires a laser at the Moon. About two and a half seconds later, a little of that light comes back.",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.0
+  },
+  "emphasis": [
+    "laser",
+    "glass",
+    "dead",
+    "nothing",
+    "still",
+    "explosion",
+    "answered",
+    "one",
+    "leaving",
+    "seven",
+    "Einstein",
+    "crashed",
+    "hour",
+    "bell",
+    "28",
+    "1977",
+    "silent",
+    "2010",
+    "fading",
+    "moondust",
+    "tenfold",
+    "footprints",
+    "shadows",
+    "millimeter",
+    "2025",
+    "2026"
+  ],
+  "thumbnail_text": "IT STILL *ANSWERS*",
+  "scenes": [
+    {
+      "narration": "On a clear night, a telescope on Earth fires a laser at the Moon. About two and a half seconds later, a little of that light comes back.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001973",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "NASA laser ranging station"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "201408100002HQ",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ],
+      "chapter": "The light that comes back",
+      "headline": "SOMETHING UP THERE *ANSWERS*",
+      "headline_hold": 3.0
+    },
+    {
+      "narration": "It isn't bouncing off rock. It's bouncing off a small panel of glass that two astronauts set down in July of 1969.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "6900957",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 11, July 1969",
+          "crop": [
+            0,
+            0,
+            1,
+            0.6
+          ]
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "6900962",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "Six crews landed on the Moon. They left behind rovers, flags, footprints, and whole science stations.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as17-146-22367",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 17 rover, 1972"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-37-5545",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Apollo 11 flag"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09379",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14 science station"
+        }
+      ]
+    },
+    {
+      "narration": "Almost all of it is dead. So what is still up there, what happened to it, and why does one piece still work?",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as17-147-22527",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-44-6552",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Apollo 11's two moonwalkers spent only a couple of hours outside. In that time, they set up two main experiments.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "8909250",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Apollo 11 launch"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5874",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5942",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Carrying the experiments",
+          "crop": [
+            0,
+            0.05,
+            1,
+            0.62
+          ]
+        }
+      ],
+      "chapter": "Two boxes on the Moon"
+    },
+    {
+      "narration": "One was a seismometer, to listen for moonquakes. It needed power from solar panels, and a radio link home.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5951",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "The seismometer"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-39587",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Reading the first signals, 1969",
+          "crop": [
+            0,
+            0.03,
+            1,
+            0.42
+          ]
+        }
+      ]
+    },
+    {
+      "narration": "The other needed nothing. It was a tray of one hundred glass prisms, each cut so that light goes straight back the way it came.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5948",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Both experiments, Apollo 11"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-as11-40-5927",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Unloading the experiments"
+        }
+      ],
+      "stat": {
+        "value": 100,
+        "decimals": 0,
+        "label": "glass prisms, no power",
+        "at_word": "hundred"
+      }
+    },
+    {
+      "narration": "An ordinary mirror would throw the light off into space, unless it was aimed perfectly. But three faces that meet like the corner of a room always send it home.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24439",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-39562",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 11 broadcast, July 1969"
+        }
+      ]
+    },
+    {
+      "narration": "The seismometer lasted about three weeks.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "6900966",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ],
+      "headline": "ONE LASTED *3 WEEKS*"
+    },
+    {
+      "narration": "The tray of glass is still working today. But at first, nobody could hit it.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001958",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Goddard, Maryland"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GRC-2024-C-10114",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Lick Observatory in California had a few months to get ready. The team rebuilt parts of the dome, and dug a pit under the telescope.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-36-5337",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Earth from Apollo 11"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-69PC-387",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Watching Apollo 11 lift off"
+        }
+      ],
+      "chapter": "Hitting a tray from Earth"
+    },
+    {
+      "narration": "Their ruby lasers kept failing, sometimes with an explosion. Days before it finally worked, one engineer drove 350 miles for replacement parts.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GRC-1965-C-00811",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "A 1960s ruby laser (NASA Lewis)"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001957",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up"
+        }
+      ]
+    },
+    {
+      "narration": "And even a perfect shot barely counts. By the time the light gets home, it has spread out about two miles wide.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001974",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "MAF_20240819_SuperBlueMoon01",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "On August 1st, 1969, a few faint photons came back. The Moon had answered.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "S69-39817",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Mission Control, July 1969"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "s69-40022",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch"
+        }
+      ],
+      "headline": "AUG 1, 1969: *CONTACT*"
+    },
+    {
+      "narration": "Apollo 14 and Apollo 15 left more reflectors. The one from Apollo 15 is the biggest, with three hundred prisms.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-66-09277",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as15-86-11602",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 15"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001054",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Apollo 15 landing site, from orbit"
+        }
+      ]
+    },
+    {
+      "narration": "Today, a single pulse can carry about a hundred quadrillion photons. On average, about one makes it back into the telescope.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GRC-2024-C-10114",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e024520",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Photographed by Artemis II, 2026"
+        }
+      ],
+      "stat": {
+        "value": 1,
+        "decimals": 0,
+        "label": "photon back per pulse, on average",
+        "at_word": "one"
+      }
+    },
+    {
+      "narration": "But the speed of light never changes. So if you time the round trip, you know the distance. Today, that works to within a few millimeters.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001958",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Goddard, Maryland"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "201408100002HQ",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "So what do you learn from one photon at a time? First, that the Moon is leaving.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "NHQ201712030002",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-44-6549",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ],
+      "chapter": "The Moon is leaving"
+    },
+    {
+      "narration": "Every year, it drifts about an inch and a half farther from Earth. Since the Apollo 11 landing, that adds up to roughly seven feet.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "art002e021169",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artemis II, April 2026"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e021007",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artemis II, April 2026"
+        }
+      ],
+      "stat": {
+        "value": 1.5,
+        "decimals": 1,
+        "suffix": " in",
+        "label": "farther every year",
+        "at_word": "inch"
+      }
+    },
+    {
+      "narration": "The same measurements showed that the Moon has a fluid core, and that its surface rises and falls by as much as six inches a month.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "art002e010327",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e010399",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "They even tested Einstein. The Earth and the Moon fall toward the Sun in the same way, just as the theory says they should.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "art002e021278",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artemis II, April 2026"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as8-15-2561",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "crop": [
+            0.25,
+            0.1,
+            0.95,
+            0.62
+          ]
+        }
+      ]
+    },
+    {
+      "narration": "All of that came from glass that nobody has touched since it was set down. The machines beside it had a much shorter life.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "6900959",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09376",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Apollo 14"
+        }
+      ]
+    },
+    {
+      "narration": "Starting with Apollo 12, crews left full science stations, with better seismometers that ran for years.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "6903391",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Apollo 12 launch"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as12-47-6919",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 12"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as12-46-6807",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ],
+      "chapter": "The Moon rang like a bell"
+    },
+    {
+      "narration": "To test one, the Apollo 12 crew did something strange. Once they were safely back in orbit, they crashed their empty lander into the Moon.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-44-6642",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 11's lander, same design"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as16-120-19237",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Lunar surface from orbit"
+        }
+      ]
+    },
+    {
+      "narration": "On Earth, a shake like that would fade within a minute or two. On the Moon, it took about an hour.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "S69-59547",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "The actual recording, Nov 1969"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S71-17609",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Watching an impact signal, 1971"
+        }
+      ],
+      "headline": "THE SHAKING LASTED *AN HOUR*"
+    },
+    {
+      "narration": "Later, whole rocket stages were steered into the surface. Scientists said the Moon rang like a bell.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e000501",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 16 rocket stage impact"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-34316",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Mission Control, 1969"
+        }
+      ]
+    },
+    {
+      "narration": "The reason is that the Moon is dry, cool and rigid. There is little inside to soak up the vibrations, so they just keep going.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00094",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S73-22871",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 17"
+        }
+      ]
+    },
+    {
+      "narration": "The network recorded more than 13,000 events. Most were tiny. But 28 were different.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09362",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14 seismometer"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as16-113-18347",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 16"
+        }
+      ],
+      "stat": {
+        "value": 13000,
+        "decimals": 0,
+        "suffix": "+",
+        "label": "seismic events recorded",
+        "at_word": "13,000"
+      }
+    },
+    {
+      "narration": "Those were shallow quakes, some of them around magnitude five, strong enough to move heavy furniture. And they could keep shaking for more than ten minutes.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as17-146-22294",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 17"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as16-107-17436",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Apollo 16"
+        }
+      ]
+    },
+    {
+      "narration": "Decades later, researchers matched eight of them to cliffs that form as the Moon slowly cools and shrinks. It may still be moving today.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA23236",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "A lunar fault scarp"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA18163",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Lunar Reconnaissance Orbiter (artwork)"
+        }
+      ]
+    },
+    {
+      "narration": "But by then, nobody was listening. On September 30th, 1977, the stations were switched off, partly to save money.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as16-114-18388",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-26301",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Mission Control, 1969"
+        }
+      ],
+      "headline": "SEPT 30, 1977: *SWITCHED OFF*"
+    },
+    {
+      "narration": "The Americans were not the only ones to leave a mirror behind. In November 1970, a Soviet lander rolled out a robot called Lunokhod 1.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12938",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Mare Imbrium, where it landed"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20220508-PH-SNQ01_0001",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ],
+      "chapter": "The rover that vanished"
+    },
+    {
+      "narration": "It was about seven and a half feet long, driven by people on Earth, and it carried a reflector built in France.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12931",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "crop": [
+            0,
+            0.12,
+            1,
+            1
+          ]
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e012028",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "On September 14th, 1971, it went silent. Nobody was sure exactly where it had stopped. For almost forty years, no one got a clear signal from it.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA00094",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e012216",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Then, in 2010, NASA's Lunar Reconnaissance Orbiter spotted the rover from above. It was miles from where one team had been searching.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12072",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Lunar Reconnaissance Orbiter (artwork)"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12967",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "crop": [
+            0.05,
+            0.12,
+            0.95,
+            0.95
+          ],
+          "label": "The lander that carried it, from orbit"
+        }
+      ]
+    },
+    {
+      "narration": "On April 22nd, they aimed at the new spot. About two thousand photons came back on the very first try.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001973",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e012090",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ],
+      "stat": {
+        "value": 2000,
+        "decimals": 0,
+        "prefix": "~",
+        "label": "photons on the first try",
+        "at_word": "thousand"
+      }
+    },
+    {
+      "narration": "It mattered, too. Three mirrors tell you which way the Moon is turned. A fourth and a fifth reveal how its whole body flexes.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20220508-PH-SNQ01_0001",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e009591",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Artemis II, April 2026"
+        }
+      ]
+    },
+    {
+      "narration": "The lost mirror was in better shape than its twin, at least five times brighter. Which raised an awkward question about the others.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "art002e010230",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e019914",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The Apollo reflectors are fading. They send back about ten times less light than they should.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09386",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Apollo 14 reflector",
+          "crop": [
+            0,
+            0.42,
+            0.9,
+            0.93
+          ]
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-137-20992",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ],
+      "chapter": "Dust and footprints"
+    },
+    {
+      "narration": "And at full Moon, it gets far worse, down to around one percent. Astronomers half joked about a curse.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "MAF_20240819_SuperBlueMoon01",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA17792",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Goldstone, California"
+        }
+      ]
+    },
+    {
+      "narration": "The likely culprit is moondust. A thin coat of it, over about half the glass, would explain the everyday loss.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as17-137-20979",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Dust on the Apollo 17 rover"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09364",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "At full Moon, sunlight pours straight in and heats that dark dust. The glass warms unevenly, and the returning beam gets blurred.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-66-09305",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "9407059",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "During a lunar eclipse in December 2010, the team watched it happen. As Earth's shadow cooled the reflectors, the signal jumped tenfold.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "MAF_20260303_LunarEclipse_03",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "A total lunar eclipse, 2026"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GRC-2025-C-01613",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "That dust settles incredibly slowly, though. Burying a reflector would take tens of thousands of years. Which means the footprints are still there, too.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5877",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 11 bootprint"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5880",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "PIA12897",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14 trail, seen from orbit"
+        }
+      ]
+    },
+    {
+      "narration": "So are most of the flags. From orbit, you can still see their shadows at every site except Apollo 11, where the engine blast knocked it over.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as12-47-6897",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 12"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-134-20466",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Apollo 17"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S71-19500",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 14 liftoff"
+        }
+      ]
+    },
+    {
+      "narration": "Near one Apollo 16 bootprint, astronaut Charles Duke left a family photograph. Nobody knows what half a century of raw sunlight has done to it.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as16-114-18423",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Charles Duke, Apollo 16"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as16-113-18339",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_right",
+          "label": "Apollo 16"
+        }
+      ]
+    },
+    {
+      "narration": "Apollo 12 even visited something older. It landed about 200 yards from Surveyor 3, a robot that had been sitting there for two and a half years.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "AS12-48-7133",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Surveyor 3 and Apollo 12"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as12-48-7121",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Surveyor 3"
+        }
+      ]
+    },
+    {
+      "narration": "So, out of everything Apollo left on the Moon, why is the glass the only experiment still returning data?",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as12-46-6813",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Apollo 12"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as17-134-20473",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 17"
+        }
+      ],
+      "chapter": "Why the glass outlived it all"
+    },
+    {
+      "narration": "Because everything else needed something. Electricity. A radio. A budget. Someone on Earth to keep listening.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09361",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "S69-39588",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Reading moonquake signals, 1969"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as16-115-18559",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "The reflector has no battery to die, no switch to turn off, and no signal to lose. All it does is send light back where it came from.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as14-67-09386",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "punch",
+          "label": "Apollo 14 reflector",
+          "crop": [
+            0,
+            0.42,
+            0.9,
+            0.93
+          ],
+          "thumb": true
+        }
+      ],
+      "headline": "NOTHING TO *SWITCH OFF*"
+    },
+    {
+      "narration": "And now, it has company. On March 2nd, 2025, a private lander called Blue Ghost touched down, carrying a new reflector.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20250115-PH-FMX01_0004",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "Blue Ghost launch, January 2025"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20250112-PH-SPX01_0001",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_up",
+          "label": "The Blue Ghost lander"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20250112-PH-SPX01_0002",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Packed for launch, with the reflector aboard"
+        }
+      ]
+    },
+    {
+      "narration": "Instead of a hundred small prisms, it uses one large one, about four inches across. The next morning, an observatory in France got its first reply.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20250112-PH-SPX01_0004",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20250115-PH-FMX02_0001",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "In those early tests, the distance was measured with a precision of about one millimeter. From more than two hundred thousand miles away.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20250112-PH-SPX01_0003",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "The Blue Ghost lander"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e009594",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ],
+      "stat": {
+        "value": 1,
+        "decimals": 0,
+        "prefix": "~",
+        "suffix": " mm",
+        "label": "precision in early tests",
+        "at_word": "millimeter"
+      }
+    },
+    {
+      "narration": "That makes six known working mirrors on the Moon. Three from Apollo, two on Soviet rovers, and one that arrived more than half a century later.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "S71-44667",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "pan_left",
+          "label": "Apollo 15 orbit photo"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as16-121-19449",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Apollo 16 orbit photo"
+        }
+      ]
+    },
+    {
+      "narration": "In April 2026, four people flew around the Moon for the first time since Apollo. Below them, the rovers sat silent, and the stations were dark.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20260329-PH-KLS01_0034",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Artemis II crew"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "art002e021278",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out",
+          "label": "Seen from Artemis II"
+        }
+      ]
+    },
+    {
+      "narration": "But the glass was still facing home. And tonight, if the sky is clear, somebody may point a laser at it, and wait two and a half seconds.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as11-44-6551",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001957",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "If you want to know what else those crews brought home, moondust has a strange story of its own. It smelled like gunpowder, until it didn't.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "as17-147-22527",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_in",
+          "label": "Apollo 17"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "as11-40-5902",
+          "proc": {
+            "kind": "orbit"
+          },
+          "move": "zoom_out"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Apollo 11, 14, 15 reflectors (100, 100, 300 prisms), no power; Moon recedes 1.5 in a year; fluid core; surface moves up to 6 in; equal fall of Earth and Moon supports Einstein",
+      "citation": "NASA, The Apollo Experiment That Keeps On Giving (2019)",
+      "url": "https://www.nasa.gov/solar-system/the-apollo-experiment-that-keeps-on-giving/"
+    },
+    {
+      "claim": "Lick Observatory first return Aug 1 1969; ruby lasers failing, sometimes explosively; 350-mile drive for parts; beam about 2 miles across; only Apollo experiment still returning data",
+      "citation": "UC Santa Cruz news, lunar laser ranging at Lick (22 Jul 2019)",
+      "url": "https://news.ucsc.edu/2019/07/lunar-laser-ranging/"
+    },
+    {
+      "claim": "About 100 quadrillion photons per pulse, about one returns; ten times fewer than expected, about 1 percent at full Moon; dust over about half the glass; Dec 21 2010 eclipse tenfold rise; tens of thousands of years to bury",
+      "citation": "UC San Diego, Source of Moon Curse Revealed by Eclipse",
+      "url": "https://today.ucsd.edu/story/source_of_moon_curse_revealed_by_eclipse"
+    },
+    {
+      "claim": "Lunokhod 1: landed Nov 17 1970, last heard Sept 14 1971, found with LRO images, Apr 22 2010, about 2,000 photons on first try, at least five times brighter than Lunokhod 2",
+      "citation": "Phys.org / UC San Diego, Lost Reflector Found on the Moon (27 Apr 2010)",
+      "url": "https://phys.org/news191604289.html"
+    },
+    {
+      "claim": "28 shallow moonquakes, up to 5.5; heavy furniture comparison; more than 10 minutes; seismometers turned off in 1977 as a cost-cutting measure",
+      "citation": "University of Notre Dame, Rumblings on the moon could be problematic for lunar base (2006)",
+      "url": "https://news.nd.edu/news/rumblings-on-the-moon-could-be-problematic-for-lunar-base/"
+    },
+    {
+      "claim": "More than 13,000 seismic events; Apollo 11 instrument ran about 3 weeks; experiments terminated Sept 30 1977",
+      "citation": "Space Science Reviews 216, lunar seismology review (2020)",
+      "url": "https://link.springer.com/article/10.1007/s11214-020-00709-3"
+    },
+    {
+      "claim": "Apollo 12 lunar module impact took an hour to dissipate; S-IVB impacts; ringing like a bell; dry, cool, rigid Moon",
+      "citation": "Popular Science, Does the Moon Sound Like a Bell? (2016)",
+      "url": "https://www.popsci.com/does-moon-sound-like-bell/"
+    },
+    {
+      "claim": "Moon shrinking; 8 of 28 shallow quakes within 30 km of fault scarps; magnitudes about 2 to 5",
+      "citation": "NASA Goddard, Shrinking Moon May Be Generating Moonquakes (13 May 2019)",
+      "url": "https://www.nasa.gov/press-release/goddard/2019/moonquakes"
+    },
+    {
+      "claim": "Flags still casting shadows at all sites except Apollo 11, whose flag was blown over at liftoff",
+      "citation": "LROC, Arizona State University",
+      "url": "https://lroc.im-ldi.com/images/537"
+    },
+    {
+      "claim": "Surveyor 3 landed Apr 20 1967; Apollo 12 landed about 197 yards away in Nov 1969",
+      "citation": "NASA Science, Surveyor 3",
+      "url": "https://science.nasa.gov/mission/surveyor-3/"
+    },
+    {
+      "claim": "Charles Duke's family photo left on the surface, Apr 23 1972",
+      "citation": "Universe Today, The Family That Went to the Moon",
+      "url": "https://www.universetoday.com/articles/the-family-that-went-to-the-moon"
+    },
+    {
+      "claim": "NGLR-1 landed Mar 2 2025 on Blue Ghost; first returns at Grasse, France, on Mar 3; precision about 0.8 to 1.1 mm",
+      "citation": "University of Maryland, Next Generation Lunar Retroreflector",
+      "url": "https://www.physics.umd.edu/nglr/"
+    },
+    {
+      "claim": "NGLR-1 is a single 10 cm corner cube",
+      "citation": "arXiv 2611.23393, analyses of NGLR-1 data",
+      "url": "https://arxiv.org/html/2611.23393"
+    },
+    {
+      "claim": "Artemis II flew four people around the Moon, Apr 1 to 10 2026",
+      "citation": "NASA, Artemis II Mission Milestones",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-28 run",
+  "notes": "Weekly long-form. Deeper version of SC-0015 (best-held photo Short on the Moon, 95% average watched) with new narration; closes by pointing to the moondust Short SC-0024. NASA laser photos show Goddard's station ranging to the LRO spacecraft, not to the Apollo arrays, so the labels only say 'NASA laser ranging station' or the place. The thumbnail shows the Apollo 14 reflector (labelled in the video), same design and also still working. No unlabelled image is presented as Lick, Apache Point or Grasse.",
+  "platform_copy": {
+    "youtube": {
+      "title": "We Left a Mirror on the Moon in 1969. It Still Works.",
+      "description": "In July 1969, Apollo 11 set two experiments on the Moon. One died after about three weeks. The other, a tray of glass prisms, still answers when we shine a laser at it. This is the story of what we left on the Moon: the first laser shot, the moonquakes nobody expected, a Soviet rover lost for almost forty years, the dust that is dimming the mirrors, and why the simplest thing outlived everything else.\n\nSources:\n- NASA, The Apollo Experiment That Keeps On Giving (2019): https://www.nasa.gov/solar-system/the-apollo-experiment-that-keeps-on-giving/\n- UC Santa Cruz news, lunar laser ranging at Lick (22 Jul 2019): https://news.ucsc.edu/2019/07/lunar-laser-ranging/\n- UC San Diego, Source of Moon Curse Revealed by Eclipse: https://today.ucsd.edu/story/source_of_moon_curse_revealed_by_eclipse\n- Phys.org / UC San Diego, Lost Reflector Found on the Moon (27 Apr 2010): https://phys.org/news191604289.html\n- University of Notre Dame, Rumblings on the moon could be problematic for lunar base (2006): https://news.nd.edu/news/rumblings-on-the-moon-could-be-problematic-for-lunar-base/\n- Space Science Reviews 216, lunar seismology review (2020): https://link.springer.com/article/10.1007/s11214-020-00709-3\n- Popular Science, Does the Moon Sound Like a Bell? (2016): https://www.popsci.com/does-moon-sound-like-bell/\n- NASA Goddard, Shrinking Moon May Be Generating Moonquakes (13 May 2019): https://www.nasa.gov/press-release/goddard/2019/moonquakes\n- LROC, Arizona State University: https://lroc.im-ldi.com/images/537\n- NASA Science, Surveyor 3: https://science.nasa.gov/mission/surveyor-3/\n- Universe Today, The Family That Went to the Moon: https://www.universetoday.com/articles/the-family-that-went-to-the-moon\n- University of Maryland, Next Generation Lunar Retroreflector: https://www.physics.umd.edu/nglr/\n- arXiv 2611.23393, analyses of NGLR-1 data: https://arxiv.org/html/2611.23393\n- NASA, Artemis II Mission Milestones: https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/",
+      "tags": [
+        "moon",
+        "apollo 11",
+        "what is left on the moon",
+        "lunar laser ranging",
+        "moonquakes",
+        "lunokhod",
+        "blue ghost",
+        "space documentary",
+        "strange curve"
+      ]
+    }
+  }
+}
