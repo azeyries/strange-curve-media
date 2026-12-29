@@ -1,7 +1,7 @@
 {
   "id": "SC-0042",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "perihelion-january-closest-to-sun-why-winter-tilt",
   "title": "We're closest to the Sun in January. So why is it freezing?",
@@ -291,5 +291,6 @@
     "facebook": {
       "caption": "Earth is about 3 million miles closer to the Sun now than in July. So why is it freezing? Sources: timeanddate, EarthSky, Popular Science. #winter #space #science"
     }
-  }
+  },
+  "produced_at": "2026-12-29T00:47:44+00:00"
 }
