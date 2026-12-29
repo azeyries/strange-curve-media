@@ -1,0 +1,265 @@
+{
+  "id": "SC-0039",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "dessert-stomach-pomc-opioid-sugar-full-mice-minere-fenselau-2025",
+  "title": "Why is there always room for dessert?",
+  "hook": "Why is there always room for dessert?",
+  "experiment": "hook_form:question",
+  "topic_source": "backlog",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "dessert",
+    "another",
+    "full",
+    "six",
+    "stop",
+    "same",
+    "opioid",
+    "sugar",
+    "brain"
+  ],
+  "scenes": [
+    {
+      "narration": "Why is there always room for dessert?",
+      "headline": "FULL, BUT NOT FOR *SUGAR*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Pexels-photo-132694.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "You couldn't eat another bite. Then the cake arrives.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Empty plate with fork.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:00 Chocolate Cake.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Mice do it too. In one experiment, they ate until full. Given more of the same, they only nibbled.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Black 6 mouse eating.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Nude mouse (1).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But given sugary food, they took in six times the calories.",
+      "stat": {
+        "value": 6,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "x",
+        "label": "the calories (mice)",
+        "at_word": "six"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Sugar cubes-closeup.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Baked cheesecake with raspberries and blueberries.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Their brains had already said stop.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Steak Dinner (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The twist: the same cells that signal fullness also released a natural opioid when sugar appeared. It makes eating feel rewarding.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Hypothalamus calretinin nuclei.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Hypothalamus under a microscope"
+        },
+        {
+          "src": "commons",
+          "file": "File:Sliced chocolate cake.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Block it, and full mice quit overeating sugar. In people, scans found the same brain region responds to sugar.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:MRI machine with patient (23423505123).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:The Ugliest Cake in the World (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Maybe your brain makes the room, not your stomach. So,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Muffins on a plate (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.3,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "In fully satiated mice, POMC satiety neurons also release the opioid beta-endorphin when sugar is available; blocking the pathway stopped extra sugar intake in full mice only; brain scans of people given sugar solution showed the same region responding",
+      "citation": "Max Planck Institute for Metabolism Research, Dessert stomach emerges in the brain (Feb 2025), on Minere et al., Science 2025",
+      "url": "https://www.sf.mpg.de/2103868/250212_dessert_stomach?c=2069438"
+    },
+    {
+      "claim": "After a 90-minute meal, mice offered more chow ate only a little more; offered a high-sugar feed they ate six times more calories; blocking the opioid pathway made mice avoid the sugar",
+      "citation": "NPR, Why there's always room for dessert, according to brain science (15 Mar 2025)",
+      "url": "https://www.npr.org/2025/03/15/nx-s1-5328768/sugar-brain-cravings-dessert"
+    },
+    {
+      "claim": "Paper record",
+      "citation": "Thalamic opioids from POMC satiety neurons switch on sugar appetite, Science 2025",
+      "url": "https://cris.iucc.ac.il/en/publications/thalamic-opioids-from-pomc-satiety-neurons-switch-on-sugar-appeti-2/"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-28 run",
+  "notes": "Backlog lead (W53). Feeding and blocking results are mice; the human part is brain scans only, and narration says so. 'Rewarding' follows the institute's wording on beta-endorphin. No diet or medical advice.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Why is there always room for dessert? #shorts",
+      "description": "Full mice barely touched more of the same food, but took in six times the calories when the food was sugary. The brain cells that signal fullness were also releasing a natural opioid. Most of this work is in mice; in people, brain scans showed the same region responding to sugar. This is a research finding, not diet or medical advice.\n\nSources:\n- Max Planck Institute for Metabolism Research, Dessert stomach emerges in the brain (Feb 2025), on Minere et al., Science 2025: https://www.sf.mpg.de/2103868/250212_dessert_stomach?c=2069438\n- NPR, Why there's always room for dessert, according to brain science (15 Mar 2025): https://www.npr.org/2025/03/15/nx-s1-5328768/sugar-brain-cravings-dessert\n- Thalamic opioids from POMC satiety neurons switch on sugar appetite, Science 2025: https://cris.iucc.ac.il/en/publications/thalamic-opioids-from-pomc-satiety-neurons-switch-on-sugar-appeti-2/",
+      "tags": [
+        "dessert stomach",
+        "why am i still hungry for dessert",
+        "neuroscience",
+        "sugar",
+        "brain facts",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Full mice still found room for sugar, and the same brain cells that signal fullness were part of the reason. Mostly mouse research. Source: Science, 2025 (Max Planck). #dessert #brain #science #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why is there always room for dessert?\n\nThe cells that say 'full' also have a soft spot for sugar, at least in mice.\n\nSource: Minère et al., Science, 2025 (Max Planck Institute for Metabolism Research).\n\n#dessert #neuroscience #science #sugar #strangecurve"
+    },
+    "facebook": {
+      "caption": "You're full. Then the cake arrives. Mouse research and human brain scans point at the brain, not the stomach. Source: Science, 2025, Max Planck Institute. #dessert #science #brain"
+    }
+  }
+}
