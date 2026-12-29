@@ -67,8 +67,8 @@ Judged from titles, lengths and stats only; I cannot watch the videos.
 - The familiar-subject pattern shows up here too, which is why it is worth testing.
 - Numbers in science titles: 50% of the top 10 against 20% of all results (W52: 40% against 20%). Number in title
   stays first in the experiment queue.
-- Dated sky events still work, but with 13 Shorts waiting we cannot hit a date. Evergreen only until the backlog
-  clears.
+- Dated sky events still work, but with 13 Shorts waiting we cannot be sure of hitting a date. Timely topics (owner's
+  request, 29 Dec) need a posting slot in time or an angle that outlives the date.
 - Money results remain mostly junk (motivation clips, a sweatshirt joke). Mysteries results are thin too: the top
   ones are a Marvel edit, a temple and an absinthe ad. Queries left unchanged so weeks stay comparable.
 
@@ -107,8 +107,8 @@ fourth lead.
    views at day 7 is shown but does not steer comparisons or weights; outliers are judged within their own
    platform. Two tests added, one fixture raised above the new minimum. W53 report, insights and weights
    regenerated with it (first version of today: 0.373 / 0.338 / 0.289).
-2. `agent/DAILY_EDITOR.md` Learned: line-2 lesson, narrowed date lesson, familiar-subject lead, no dated topics
-   while the backlog lasts, Facebook note updated.
+2. `agent/DAILY_EDITOR.md` Learned: line-2 lesson, narrowed date lesson, familiar-subject lead, check the
+   posting slot before writing dated topics, Facebook note updated.
 3. `agent/PLAYBOOK.md`: experiment progress and end date, videos instead of posts, voice confound, results log.
 4. `agent/BACKLOG.md`: 3 leads. `config/market.json`: unchanged.
 

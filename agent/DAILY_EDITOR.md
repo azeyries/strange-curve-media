@@ -91,5 +91,6 @@ At most 1 procedural (`proc`) shot per video; the owner rejected graphics-heavy 
 - 2026-W53 (lead, not a rule): the best-held Shorts pair something everyone knows with a contradiction (penny,
   Moon, Tower of Pisa). Prefer a familiar object, place or person; if the subject is obscure, open on its
   familiar part.
-- 2026-W53: finished Shorts wait up to about 11 days for a YouTube slot. Write evergreen topics only, no dated
-  events, until the weekly report says the backlog is cleared.
+- 2026-W53: the owner wants relevant, timely videos (29 Dec). Finished Shorts can wait up to about 11 days for a
+  YouTube slot, so before writing a dated script check that it can still post in time; if not, use a timely angle
+  that stays true after the date.
