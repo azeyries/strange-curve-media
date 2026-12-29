@@ -32,7 +32,7 @@ MIN_N = 5             # videos per group before a feature comparison counts
 MIN_REACH = 50        # median day-7 views a platform needs before its scores mean anything
 P_MAX = 0.10
 AGE_SLACK = 2         # days a day-2 / day-7 reading may be late (missed snapshot) and still count
-COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "voice", "experiment")
+COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "voice", "timely", "experiment")
 
 
 def _views(plat: str, m: dict) -> int:

@@ -24,7 +24,9 @@ Rules of the game:
 - 30-40 s, one question, answer held to the last quarter, loop ending (STYLE_V2). `[research]`
 - Up to 1 of every 3 new scripts may take its topic from a market breakout (verified, original angle,
   our pillar). Mark it `"topic_source": "market:<video url>"` in the script. `[hunch]`
-- Dated events (sky events, anniversaries with a fixed date) qualify for that market slot when they happen
+- About half of new scripts are timely and relatable, marked with a `timely` window (DAILY_EDITOR, "Timely and
+  relatable"). Owner's choice, 28 Dec 2026, not a test result: read feature `timely` in the comparisons.
+- Dated events (sky events, anniversaries with a fixed date) are one kind of timely script. They work when they happen
   3-10 days after publish and are verified on a primary source (NASA, timeanddate, IMO). `[market n=3]`
   (W52: 3 of the top 4 science breakouts were dated sky events, 398-664x views/subs.)
 

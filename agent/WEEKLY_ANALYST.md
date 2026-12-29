@@ -29,6 +29,7 @@ Each run:
      results log, and the experiment queue. Close an experiment only per its end condition.
    - Topic leads: append them as unchecked items to `agent/BACKLOG.md` with the market URL that
      inspired each (the editor converts backlog items first). Max 3 per week.
+     At least one lead must be timely: something viewers will live through in the next 3-14 days. Give its dates.
    - `config/market.json`: you may refine queries/watch_channels (<= 12 queries total).
    - Do not hand-edit `config/strategy.json` pillar weights unless the insights file is missing;
      the script already applies the guarded update.

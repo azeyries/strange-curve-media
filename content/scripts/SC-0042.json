@@ -1,0 +1,295 @@
+{
+  "id": "SC-0042",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "perihelion-january-closest-to-sun-why-winter-tilt",
+  "title": "We're closest to the Sun in January. So why is it freezing?",
+  "hook": "We're closest to the Sun in January.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "timely": {
+    "from": "2026-12-31",
+    "by": "2027-01-05",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "closest",
+    "January",
+    "three",
+    "million",
+    "frozen",
+    "Australia",
+    "seven",
+    "percent",
+    "tilted",
+    "low"
+  ],
+  "scenes": [
+    {
+      "narration": "We're closest to the Sun in January.",
+      "headline": "CLOSEST TO THE SUN. *STILL FREEZING*.",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA18906",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "The Sun, seen by NASA telescopes"
+        }
+      ]
+    },
+    {
+      "narration": "About three million miles closer than in July. So why is your windshield frozen?",
+      "stat": {
+        "value": 3,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": " million miles",
+        "label": "closer than in July",
+        "at_word": "three"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Nordfjordeid, Norway (Unsplash o2M519X95f4).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Frost pattern on windscreen 1.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "If distance made the seasons, this would be the middle of summer.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Snowy Brooklyn Bridge (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "New York in the snow"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e000807",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "crop": [
+            0.1,
+            0,
+            1,
+            0.88
+          ],
+          "label": "Snow over the Northeast, from space"
+        }
+      ]
+    },
+    {
+      "narration": "But in Australia, it is. Same planet, same distance from the Sun, and people are at the beach.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Surfers Paradise (69).JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": false,
+          "label": "Queensland, Australia"
+        },
+        {
+          "src": "commons",
+          "file": "File:CSIRO ScienceImage 7721 At the beach Gold Coast Queensland.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.7,
+          "illustrative": false,
+          "label": "Gold Coast, Australia"
+        }
+      ]
+    },
+    {
+      "narration": "Being closer does give Earth about seven percent more sunlight than in July. Winter still wins.",
+      "stat": {
+        "value": 7,
+        "decimals": 0,
+        "prefix": "+",
+        "suffix": "%",
+        "label": "sunlight, January vs July",
+        "at_word": "seven"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e002035",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "crop": [
+            0.03,
+            0.03,
+            0.97,
+            0.9
+          ],
+          "label": "The Sun in ultraviolet"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20200715-PH-JBS01_0016",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "focusX": 0.56,
+          "illustrative": false,
+          "label": "Sunrise in Florida"
+        }
+      ]
+    },
+    {
+      "narration": "Because Earth is tilted. In January, the northern half leans away. The Sun stays low, its light spreads thin, and the days run short.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001807",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": false,
+          "crop": [
+            0.04,
+            0.06,
+            0.97,
+            1
+          ],
+          "label": "Earth on the winter solstice"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "iss034e048455",
+          "proc": {
+            "kind": "stars"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "Low February sun over Cape Cod"
+        },
+        {
+          "src": "commons",
+          "file": "File:Snow Day (25579022002).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So scrape off the ice, and remember:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Frost - Arlington, MA - 03.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "2027 perihelion 2 January, 9:38 pm Eastern, 91,406,556 miles; aphelion 5 July, 94,510,857 miles (3.1 million miles farther)",
+      "citation": "timeanddate.com, Perihelion, Aphelion and the Solstices",
+      "url": "https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+    },
+    {
+      "claim": "Distance does not cause the seasons; the tilt of Earth's axis does",
+      "citation": "EarthSky, Earth comes closest to the sun every year in early January",
+      "url": "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+    },
+    {
+      "claim": "Sunlight averaged over the globe is about 7 percent stronger in January than July; lower sun angle spreads light thinner; fewer daylight hours",
+      "citation": "Popular Science, We're three million miles closer to the sun in January",
+      "url": "https://www.popsci.com/perihelion-solstice-seasons/"
+    }
+  ],
+  "created_by": "timely batch (owner request, 28 Dec 2026)",
+  "notes": "Closest point in 2027: 2 Jan, 9:38 pm Eastern. Narration says 'in January', so it stays true all month. Never tells viewers to look at the Sun.",
+  "platform_copy": {
+    "youtube": {
+      "title": "We're closest to the Sun in January. Why is it freezing? #shorts",
+      "description": "Earth reaches its closest point to the Sun on January 2, 2027 (9:38 pm Eastern), about 3.1 million miles closer than in July. The Northern Hemisphere is still in winter because Earth's axis is tilted: the Sun sits lower, its light spreads thinner and the days are shorter.\n\nSources:\n- timeanddate.com, Perihelion, Aphelion and the Solstices: https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html\n- EarthSky, Earth comes closest to the sun every year in early January: https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/\n- Popular Science, We're three million miles closer to the sun in January: https://www.popsci.com/perihelion-solstice-seasons/",
+      "tags": [
+        "perihelion",
+        "winter",
+        "seasons",
+        "sun",
+        "astronomy",
+        "space",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Earth is closest to the Sun in January, and it's still freezing. Sources: timeanddate, EarthSky, Popular Science. #winter #space #perihelion #science #didyouknow"
+    },
+    "instagram": {
+      "caption": "We're closest to the Sun in January.\n\nSo why are you scraping ice off your windshield?\n\nSources: timeanddate, EarthSky, Popular Science.\n\n#winter #perihelion #space #science #strangecurve"
+    },
+    "facebook": {
+      "caption": "Earth is about 3 million miles closer to the Sun now than in July. So why is it freezing? Sources: timeanddate, EarthSky, Popular Science. #winter #space #science"
+    }
+  }
+}

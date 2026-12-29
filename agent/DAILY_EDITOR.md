@@ -9,13 +9,14 @@ Each run:
    (to avoid repeats: never reuse a `topic_key` or a near-identical story).
 2. Count scripts with status `approved` that are not yet produced (the queue). Target queue =
    `daily.min_queue_days` (3) x videos_per_day. If the queue is already at or above target, stop:
-   commit nothing.
+   commit nothing. Exception: if no unposted script has a `timely` window that is open or opens in the next 7 days,
+   write one timely script anyway (see "Timely and relatable").
 3. Otherwise write up to 3 new scripts this run, enough to bring the queue up to target
    (target minus queue, max 3). Do steps 3-8 for each script in turn, each with the next free
    SC number and its own commit, and rotate pillars between them. If a topic fails
    verification and you cannot find a replacement, stop with what you have; quality beats count.
    Pick each pillar in rotation order, weighted by `strategy.json` pillar_weights. Research with web search: prefer trending-but-verifiable
-   angles and evergreen stories. Pillars: mysteries & curiosities; science & human biology;
+   angles and evergreen stories, following "Timely and relatable" below. Pillars: mysteries & curiosities; science & human biology;
    money & human behavior.
 4. Verify every factual claim against a primary or highly credible source (paper DOI,
    official agency, museum, peer-reviewed review, major outlet quoting the primary source).
@@ -51,6 +52,24 @@ Each run:
    toward the 3 Shorts). Same verification, curation, validation and commit rules.
 10. If anything is blocked (validation, push), write the reason to `logs/editor_errors.md` and push that.
 
+## Timely and relatable (owner, 28 Dec 2026)
+The owner wants videos people can relate to because they are living through the subject right now.
+- At least 1 script per run, and about half of all scripts, must be timely. At the start of each run list what is
+  coming in the next 3-14 days: holidays, seasons and weather, school and work rhythms, paydays, bills and tax
+  dates, sales, sky events, anniversaries. Also search the last few days' news in our three pillars. Pick what most
+  viewers will do, see, feel or argue about that week.
+- Relatable: line 1 or 2 names something the viewer has done or seen this week (scraping ice off a windshield, a gym
+  sign-up, a returned gift), then the verified story explains or contradicts it. A date alone is not enough.
+- Same three pillars, same verification. For current news, check the newest reports before committing and use only
+  facts already confirmed. No tragedies, deaths, elections or party politics, celebrity gossip, health scares or
+  market predictions.
+- Mark it: `"timely": {"from": "YYYY-MM-DD", "by": "YYYY-MM-DD", "after": "keep"}` (US Eastern dates).
+  `from` = first day it may post, `by` = last day it still feels current. `after`: `"keep"` if it still makes sense
+  later (preferred: say "every January", not "tonight"), `"drop"` if it would look late.
+- It then renders first, and uploads alternate: a timely video, then one from the backlog, within the normal daily
+  caps (pipeline/timely.py). Two renders and 2-3 posts happen per day, so commit at least 2 days before `by`, with a
+  window of 3 days or more, and do not stack more than 3 windows on the same days.
+
 ## Image curation (mandatory)
 Before committing, download every chosen real image (NASA / Commons) and look at it. Reject
 multi-panel scientific figures, labelled diagrams, images with burnt-in text, watermarks,
@@ -77,7 +96,7 @@ At most 1 procedural (`proc`) shot per video; the owner rejected graphics-heavy 
   arriving broken on Mars, cash in a riverbank); abstract money choices (quarters vs a bill, ticket bids) sit at
   the bottom. For money scripts, open on a concrete object or scene, not a hypothetical choice.
 - 2026-W52: dated sky events were 3 of the top 4 breakouts in our science niche. A verified event happening
-  3-10 days after publish may use the market slot (PLAYBOOK). Time-boxed BACKLOG items marked "publish by
+  3-10 days after publish counts as a timely script (see "Timely and relatable"). Time-boxed BACKLOG items marked "publish by
   <date>" are dropped (mark `[expired]`) if they cannot publish by that date; never post them late.
 - 2026-W53: Facebook metrics are readable since 28 Dec, but reach is tiny (median 9 plays per Reel at day 7). Do
   not choose topics or hooks from Facebook numbers.
@@ -91,6 +110,5 @@ At most 1 procedural (`proc`) shot per video; the owner rejected graphics-heavy 
 - 2026-W53 (lead, not a rule): the best-held Shorts pair something everyone knows with a contradiction (penny,
   Moon, Tower of Pisa). Prefer a familiar object, place or person; if the subject is obscure, open on its
   familiar part.
-- 2026-W53: the owner wants relevant, timely videos (29 Dec). Finished Shorts can wait up to about 11 days for a
-  YouTube slot, so before writing a dated script check that it can still post in time; if not, use a timely angle
-  that stays true after the date.
+- 2026-W53: the backlog wait (up to about 11 days) applies only to scripts without a `timely` window. Scripts with
+  one render first and alternate with the backlog, so use the window dates, not the wait, to judge if they fit.

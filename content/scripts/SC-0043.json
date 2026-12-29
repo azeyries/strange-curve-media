@@ -1,0 +1,275 @@
+{
+  "id": "SC-0043",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "gym-membership-paying-not-to-go-dellavigna-malmendier-2006",
+  "title": "Why do we pay for a gym we skip?",
+  "hook": "Why pay for a gym you skip?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "timely": {
+    "from": "2027-01-01",
+    "by": "2027-01-08",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "gym",
+    "skip",
+    "monthly",
+    "nine",
+    "four",
+    "seventeen",
+    "ten",
+    "Eight",
+    "overconfidence",
+    "January"
+  ],
+  "scenes": [
+    {
+      "narration": "Why pay for a gym you skip?",
+      "headline": "THEY PAID *NOT TO GO*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Treadmills.webp",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "A monthly membership feels like the smart deal. Go often enough, and every visit gets cheaper.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gym Dumbbells For Working Out (193383405).jpeg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gym Equipment.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And we're sure we'll go. In one survey, gym members predicted more than nine visits a month.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Siłownia.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Colorful barbells on a shelf.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But when economists checked the records at three clubs, the average was about four.",
+      "stat": {
+        "value": 4,
+        "decimals": 0,
+        "prefix": "about ",
+        "suffix": "",
+        "label": "real visits a month",
+        "at_word": "four"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Treadmill by window.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Hilton Santa Monica fitness center.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "At that rate, each visit cost more than seventeen dollars. A ten-visit pass worked out at ten.",
+      "stat": {
+        "value": 17,
+        "decimals": 0,
+        "prefix": "$",
+        "suffix": "+",
+        "label": "per visit, monthly plan",
+        "at_word": "seventeen"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:A close-up view of a set of heavy dumbbells.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Prices from 1997 to 2001"
+        },
+        {
+          "src": "commons",
+          "file": "File:Dumbells.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Eight in ten monthly members would have paid less without it. The researchers' best explanation? Overconfidence. People paid for the person they planned to be.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Multifunctional cable and row machines in a gym.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Pair of 8kg dumbbells (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Exercise equipment (rubber ball, light-weight dumbbells, jump rope).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And every January, that person signs us up again. So,",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Treadmills at gym.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": true,
+          "crop": [
+            0,
+            0,
+            1,
+            0.78
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "7,752 members of three US clubs; $17.27 per visit in the first six months on monthly contracts vs $10 with a 10-visit pass; 80 percent would have saved paying per visit; survey forecast 9.50 visits a month vs 4.17 actual; overconfidence the leading explanation",
+      "citation": "DellaVigna & Malmendier, Paying Not to Go to the Gym, American Economic Review 96(3), 2006, 694-719",
+      "url": "https://eml.berkeley.edu/~ulrike/Papers/gym.pdf"
+    },
+    {
+      "claim": "Abstract",
+      "citation": "RePEc listing of the paper",
+      "url": "https://ideas.repec.org/a/aea/aecrev/v96y2006i3p694-719.html"
+    }
+  ],
+  "created_by": "timely batch (owner request, 28 Dec 2026)",
+  "notes": "The 9.50 forecast comes from a separate survey of gym members (mall in Walnut Creek, 2002), not the same people as the club records, so narration says 'in one survey'. Prices are 1997-2001 and labelled. Findings only, no advice.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Why do we pay for a gym we skip? #shorts",
+      "description": "Economists checked records for 7,752 members at three US gyms. Monthly members went about four times a month and paid more than $17 a visit, when a ten-visit pass cost $10 a visit. In a separate survey, gym members predicted more than nine visits a month. Data from 1997 to 2001. Research, not financial advice.\n\nSources:\n- DellaVigna & Malmendier, Paying Not to Go to the Gym, American Economic Review 96(3), 2006, 694-719: https://eml.berkeley.edu/~ulrike/Papers/gym.pdf\n- RePEc listing of the paper: https://ideas.repec.org/a/aea/aecrev/v96y2006i3p694-719.html",
+      "tags": [
+        "gym membership",
+        "new years resolution",
+        "behavioral economics",
+        "money psychology",
+        "january",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Most monthly gym members in this study would have paid less without the membership. Source: American Economic Review, 2006. Research, not financial advice. #gym #newyearsresolution #money #psychology #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why pay for a gym you skip?\n\nEconomists checked the records at three gyms.\n\nSource: DellaVigna & Malmendier, American Economic Review, 2006. Research, not financial advice.\n\n#gym #newyearsresolution #money #psychology #strangecurve"
+    },
+    "facebook": {
+      "caption": "People predict nine gym visits a month. The records said about four. Source: DellaVigna & Malmendier, American Economic Review, 2006. Research, not financial advice. #gym #newyearsresolution #money"
+    }
+  }
+}

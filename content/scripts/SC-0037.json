@@ -255,5 +255,10 @@
     "facebook": {
       "caption": "The Quadrantid meteors return every January, but the constellation they are named after was left off the official list in 1922. Sources: NASA, Sky & Telescope. #space #astronomy #meteorshower"
     }
+  },
+  "timely": {
+    "from": "2026-12-30",
+    "by": "2027-01-03",
+    "after": "keep"
   }
 }

@@ -1,0 +1,289 @@
+{
+  "id": "SC-0041",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "new-years-eve-ball-drop-time-ball-greenwich-1833",
+  "title": "The New Year's ball drop began as a tool for sailors",
+  "hook": "Why does midnight need a falling ball?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "timely": {
+    "from": "2026-12-29",
+    "by": "2027-01-01",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "ball",
+    "fireworks",
+    "banned",
+    "1907",
+    "sailors",
+    "clock",
+    "Greenwich",
+    "1833",
+    "one",
+    "midnight"
+  ],
+  "scenes": [
+    {
+      "narration": "Why does midnight need a falling ball?",
+      "headline": "THE BALL DROP WASN'T *INVENTED* FOR THIS",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Seventh Times Square Ball Closeup.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "A recent Times Square ball"
+        }
+      ]
+    },
+    {
+      "narration": "Times Square used fireworks first. Then the city banned them, because hot ash was falling on the crowd.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:One Times Square under construction 1903.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "illustrative": false,
+          "label": "The Times building, 1903"
+        },
+        {
+          "src": "commons",
+          "file": "File:The New York Times Building at One Times Square.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "Fireworks went off from this roof"
+        }
+      ]
+    },
+    {
+      "narration": "So in 1907, down came an iron and wood ball with a hundred bulbs.",
+      "stat": {
+        "value": 100,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "",
+        "label": "light bulbs, 1907",
+        "at_word": "hundred"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Exterior view of the Times Building, New York City LCCN2006681168.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "Times Square, early 1900s"
+        },
+        {
+          "src": "commons",
+          "file": "File:Times Square Ball.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "A modern ball"
+        }
+      ]
+    },
+    {
+      "narration": "But the idea wasn't a party trick. It was borrowed from the sea.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Hatoba at Yokohama.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4,
+          "illustrative": false,
+          "label": "A harbor time ball, Yokohama"
+        },
+        {
+          "src": "commons",
+          "file": "File:Boston Time-Ball.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.2,
+          "illustrative": false,
+          "label": "Boston's time ball"
+        }
+      ]
+    },
+    {
+      "narration": "Sailors used clocks to work out where they were. A wrong clock could put them miles off.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:British Museum Marine Chronometer.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "A ship's clock"
+        },
+        {
+          "src": "commons",
+          "file": "File:Harrison's Chronometer H5.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "Harrison's sea clock"
+        }
+      ]
+    },
+    {
+      "narration": "So from 1833, a ball dropped over Greenwich at exactly one o'clock, every day. Ships on the Thames watched it fall, and set their clocks.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Greenwich Time Ball (4521599726).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.6,
+          "illustrative": false,
+          "label": "Greenwich time ball"
+        },
+        {
+          "src": "commons",
+          "file": "File:The Royal Observatory, Greenwich Hill. Engraving. Wellcome V0013356.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "crop": [
+            0.12,
+            0.14,
+            0.88,
+            0.76
+          ],
+          "label": "The Royal Observatory"
+        },
+        {
+          "src": "commons",
+          "file": "File:Greenwich Time Ball.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "It's still on the roof"
+        }
+      ]
+    },
+    {
+      "narration": "Now, once a year, millions of us stare up like sailors and wait:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:One Times Square New Year's Ball.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": false,
+          "label": "Times Square"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Greenwich time ball first used 1833, falls at 1 pm, ships on the Thames set timekeepers by it",
+      "citation": "Royal Museums Greenwich, The Greenwich Time Ball",
+      "url": "https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all"
+    },
+    {
+      "claim": "Fireworks 1904-1906, banned over hot ash; 700 lb wood-and-iron ball with 100 bulbs lowered 31 Dec 1907; inspired by the Western Union time ball",
+      "citation": "History.com, How Times Square Became the Home of New Year's Eve",
+      "url": "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve"
+    },
+    {
+      "claim": "First ball: iron and wood, one hundred 25-watt bulbs; first time ball at Greenwich 1833 for ship captains",
+      "citation": "Times Square Alliance, History of the Times Square Ball",
+      "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+    },
+    {
+      "claim": "One hour of clock difference is 15 degrees of longitude",
+      "citation": "Australian National Maritime Museum, A beginner's guide to longitude",
+      "url": "https://www.sea.museum/article/a-beginners-guide-to-longitude"
+    }
+  ],
+  "created_by": "timely batch (owner request, 28 Dec 2026)",
+  "notes": "Says nothing about the Greenwich ball dropping today: RMG notes it is out of service during restoration. No viewing call or year, so it stays true after New Year.",
+  "platform_copy": {
+    "youtube": {
+      "title": "The New Year's ball drop began as a tool for sailors #shorts",
+      "description": "The Times Square ball drop dates to 1907, after New York banned the fireworks that came before it. The idea was older: from 1833, a ball on the roof of the Royal Observatory in Greenwich fell at exactly 1 pm so ships on the Thames could set their clocks.\n\nSources:\n- Royal Museums Greenwich, The Greenwich Time Ball: https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all\n- History.com, How Times Square Became the Home of New Year's Eve: https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve\n- Times Square Alliance, History of the Times Square Ball: https://www.timessquarenyc.org/nye/nye-history-times-square-ball\n- Australian National Maritime Museum, A beginner's guide to longitude: https://www.sea.museum/article/a-beginners-guide-to-longitude",
+      "tags": [
+        "new years eve",
+        "times square",
+        "ball drop",
+        "history",
+        "greenwich",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The New Year's ball drop was borrowed from sailors. Sources: Royal Museums Greenwich, History.com. #newyearseve #balldrop #timessquare #history #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why does midnight need a falling ball?\n\nBefore Times Square, a falling ball told ships what time it was.\n\nSources: Royal Museums Greenwich, History.com, Times Square Alliance.\n\n#newyearseve #balldrop #timessquare #history #strangecurve"
+    },
+    "facebook": {
+      "caption": "Before it meant Happy New Year, a falling ball told ships the exact time. Sources: Royal Museums Greenwich, History.com, Times Square Alliance. #newyearseve #balldrop #timessquare"
+    }
+  }
+}
