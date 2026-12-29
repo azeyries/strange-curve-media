@@ -1,7 +1,7 @@
 {
   "id": "SC-0042",
   "style": "v2",
-  "status": "produced",
+  "status": "approved",
   "pillar": "science",
   "topic_key": "perihelion-january-closest-to-sun-why-winter-tilt",
   "title": "We're closest to the Sun in January. So why is it freezing?",
@@ -54,8 +54,8 @@
         "value": 3,
         "decimals": 0,
         "prefix": "",
-        "suffix": " million miles",
-        "label": "closer than in July",
+        "suffix": "M",
+        "label": "miles closer than in July",
         "at_word": "three"
       },
       "shots": [
