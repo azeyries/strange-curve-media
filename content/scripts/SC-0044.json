@@ -1,7 +1,7 @@
 {
   "id": "SC-0044",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "fresh-snow-absorbs-sound-refrozen-snow-reflects-nsidc",
   "title": "Fresh snow can hush a whole street",
@@ -14,7 +14,7 @@
     "after": "keep"
   },
   "voice": {
-    "id": "af_heart",
+    "id": "am_michael",
     "speed": 1.06
   },
   "emphasis": [
@@ -258,5 +258,6 @@
     "facebook": {
       "caption": "Ever noticed how quiet it gets after fresh snow? The snow is soaking up the sound. Source: National Snow and Ice Data Center. #snow #winter #science"
     }
-  }
+  },
+  "produced_at": "2026-12-29T10:15:17+00:00"
 }
