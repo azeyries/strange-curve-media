@@ -1,0 +1,286 @@
+{
+  "id": "SC-0040",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "napoleon-arsenic-hair-childhood-sample-infn-pavia-2008",
+  "title": "Napoleon's hair was full of arsenic. So was he poisoned?",
+  "hook": "Napoleon's hair was full of arsenic.",
+  "experiment": "hook_form:statement",
+  "topic_source": "backlog",
+  "voice": {
+    "id": "am_michael",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "arsenic",
+    "hundred",
+    "murder",
+    "1821",
+    "reactor",
+    "boyhood",
+    "already",
+    "Every",
+    "cancer",
+    "lifetime"
+  ],
+  "scenes": [
+    {
+      "narration": "Napoleon's hair was full of arsenic.",
+      "headline": "*100X* TODAY'S LEVEL",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:David - Napoleon crossing the Alps - Malmaison2.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.55
+        }
+      ]
+    },
+    {
+      "narration": "A hundred times more than in people today. For decades, some called it murder.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Arsenic (Element - 33).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Napoleon sur son lit de mort Horace Vernet 1826.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "label": "Painted by Horace Vernet, 1826"
+        }
+      ]
+    },
+    {
+      "narration": "He died in 1821, exiled on a remote island.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Napoleon Bonaparte by Benjamin Robert Haydon.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.4
+        },
+        {
+          "src": "commons",
+          "file": "File:Longwood House le 12 janvier 2008.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.45,
+          "label": "Longwood House, Saint Helena"
+        }
+      ]
+    },
+    {
+      "narration": "But Italian physicists tested more than his last hairs. They put strands from his whole life in a nuclear reactor.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_up",
+          "focusX": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:HFIR Refueling July 2015 (19944787756).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true,
+          "label": "A different reactor (for illustration)"
+        }
+      ]
+    },
+    {
+      "narration": "From exile. From the day he died. From his wife and son.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Beaume - Napoléon Ier quittant l'île d'Elbe - 1836.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.4,
+          "label": "Leaving Elba, 1815"
+        },
+        {
+          "src": "commons",
+          "file": "File:Portrait of Josephine de Beauharnais-Gerard.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.65,
+          "label": "Josephine"
+        },
+        {
+          "src": "commons",
+          "file": "File:Portrait of Napoleon II by Thomas Lawrence (1818–1819).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "His son"
+        }
+      ]
+    },
+    {
+      "narration": "And from his boyhood in Corsica. The arsenic was already there, at about the same level.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:2024-10-02 Ajaccio 1.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.4,
+          "label": "Ajaccio, Corsica, today"
+        },
+        {
+          "src": "commons",
+          "file": "File:Jacques-Louis David 011.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45
+        }
+      ]
+    },
+    {
+      "narration": "Every hair tested from that era had it. His autopsy points to stomach cancer.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Carl von Steuben - Mort de Napoléon - Arenenberg.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "label": "Painted by Carl von Steuben"
+        },
+        {
+          "src": "commons",
+          "file": "File:MELLISS(1875) THE ROOM IN WHICH NAPOLEON DIED AT LONGWOOD.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "crop": [
+            0.02,
+            0.02,
+            0.98,
+            0.86
+          ],
+          "label": "The room where he died"
+        }
+      ]
+    },
+    {
+      "narration": "Not one deadly dose. A lifetime of exposure. That's why",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Hippolyte Paul Delaroche (1797-1856) - Napoleon at St Helena - RCIN 404876 - Royal Collection.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "INFN Milano-Bicocca and Pavia tested hairs from across Napoleon's life by neutron activation in a small reactor at Pavia; arsenic levels in the early 1800s were about 100 times today's average; similar in his boyhood and last days, so no sign of poisoning at the end",
+      "citation": "CERN Courier, Particle physics proves that arsenic didn't kill Napoleon (Apr 2008)",
+      "url": "https://cerncourier.com/a/particle-physics-proves-that-arsenic-didnt-kill-napoleon/"
+    },
+    {
+      "claim": "Samples: boyhood in Corsica, exile on Elba, day of death (5 May 1821) and day after on Saint Helena; his son (King of Rome), Empress Josephine, 10 living people; about 10 ppm vs about 0.1 ppm today; no significant difference between boyhood and final days",
+      "citation": "Live Science, Napoleon Death: Arsenic Poisoning Ruled Out (Feb 2008)",
+      "url": "https://www.livescience.com/2292-napoleon-death-arsenic-poisoning-ruled.html"
+    },
+    {
+      "claim": "All the roughly 200-year-old hair samples contained around 10 ppm of arsenic",
+      "citation": "Physics World, Napoleon not murdered, say physicists (2008)",
+      "url": "https://physicsworld.com/a/napoleon-not-murdered-say-physicists"
+    },
+    {
+      "claim": "Original autopsy said stomach cancer; a 2007 review of the records found the evidence for it overwhelming and no sign of arsenic poisoning",
+      "citation": "National Geographic, Napoleon Death Mystery Solved, Experts Say (Jan 2007), on Lugli et al., Nature Clinical Practice Gastroenterology & Hepatology",
+      "url": "https://www.nationalgeographic.com/science/article/napolean-death-mystery-solved-news"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-28 run",
+  "notes": "Backlog lead (W53). Reactor photo is Oak Ridge's HFIR, labelled as a different reactor. The autopsy review (2007) is separate from the hair study (2008). 'Some called it murder' because historians never agreed.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Napoleon's hair was full of arsenic. Was he poisoned? #shorts",
+      "description": "Napoleon's hair held about 100 times more arsenic than hair today, which fed a murder theory. In 2008, physicists in Italy compared strands from boyhood, exile and the day of death. The levels were about the same, and hair from Josephine and Napoleon's son was high too. A separate review of the autopsy records points to stomach cancer.\n\nSources:\n- CERN Courier, Particle physics proves that arsenic didn't kill Napoleon (Apr 2008): https://cerncourier.com/a/particle-physics-proves-that-arsenic-didnt-kill-napoleon/\n- Live Science, Napoleon Death: Arsenic Poisoning Ruled Out (Feb 2008): https://www.livescience.com/2292-napoleon-death-arsenic-poisoning-ruled.html\n- Physics World, Napoleon not murdered, say physicists (2008): https://physicsworld.com/a/napoleon-not-murdered-say-physicists\n- National Geographic, Napoleon Death Mystery Solved, Experts Say (Jan 2007), on Lugli et al., Nature Clinical Practice Gastroenterology & Hepatology: https://www.nationalgeographic.com/science/article/napolean-death-mystery-solved-news",
+      "tags": [
+        "napoleon",
+        "napoleon death",
+        "arsenic poisoning",
+        "history mystery",
+        "history facts",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The arsenic in Napoleon's hair looked like proof of murder, until physicists tested hair from childhood. Source: INFN / University of Pavia, 2008. #napoleon #history #mystery #didyouknow"
+    },
+    "instagram": {
+      "caption": "Napoleon's hair was full of arsenic.\n\nThen physicists tested a strand from childhood.\n\nSources: INFN and University of Pavia, 2008; autopsy review, 2007.\n\n#napoleon #history #mystery #historyfacts #strangecurve"
+    },
+    "facebook": {
+      "caption": "Was Napoleon poisoned? Hair from boyhood had about as much arsenic as hair from the day of death. Source: INFN / University of Pavia, 2008. #napoleon #history #mystery"
+    }
+  }
+}
