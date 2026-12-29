@@ -14,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import audio, compose, qc, render, render3d, timely, tts, visuals
+from . import audio, compose, pronounce, qc, render, render3d, timely, tts, visuals
 from .config import BUILD, LOGS, SCRIPTS, brand, is_long, load_json, pipeline_config, save_json, video_spec
 from .voices import pick_voice
 
@@ -32,6 +32,11 @@ def pick_next(long: bool = False) -> Path | None:
     order = rot[rot.index(last) + 1:] + rot[: rot.index(last) + 1]
     ready = [d for d in done if d.get("status") == "approved" and not d.get("test") and is_long(d) == long
              and timely.state(d) != "dropped"]
+    for d in list(ready):  # one unchecked word must not stall the whole queue: render the next script instead
+        unsure = pronounce.problems(d)
+        if unsure:
+            ready.remove(d)
+            print(f"::warning::[produce] {d['id']} skipped, words to settle: {unsure}")
     if long:  # long-form: oldest approved first, no pillar rotation
         return SCRIPTS / f"{sorted(ready, key=lambda d: d['id'])[0]['id']}.json" if ready else None
     soon = sorted([d for d in ready if timely.render_first(d)], key=lambda d: (d["timely"]["by"], d["id"]))
@@ -54,6 +59,9 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
     pre = qc.check_script(script)
     if any(r["status"] == "fail" for r in pre):
         raise SystemExit(f"[produce] {sid} failed editorial checks: {[r for r in pre if r['status'] == 'fail']}")
+    unsure = pronounce.problems(script)
+    if unsure:
+        raise SystemExit(f"[produce] {sid}: settle these words first (pipeline/pronounce.py): {unsure}")
     voice = pick_voice(script, [load_json(p) for p in SCRIPTS.glob("SC-*.json")], b)
     print(f"[produce] {sid}: narration ({voice['id']} @ {voice['speed']})")
     long = is_long(script)
@@ -63,7 +71,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
     # v2: tighter pauses and a short tail so the last line runs straight back into the hook (loop)
     gaps = (dict(sentence_gap=0.3, scene_gap=0.5, lead_in=0.3, end_gap=1.5) if long
             else dict(sentence_gap=0.2, scene_gap=0.24, lead_in=0.05, end_gap=0.35) if v2 else {})
-    timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav", **gaps)
+    timing = tts.narrate(script["scenes"], voice["id"], voice["speed"], work / "voice.wav", say=script.get("say"), **gaps)
     save_json(work / "timing.json", timing)
     print(f"[produce] narration {timing['duration']}s; resolving visuals")
     assets = [[] for _ in script["scenes"]] if is3d else [[visuals.resolve(s, STYLE_LONG if long else STYLE) for s in (sc.get("shots") or [{"src": "proc"}])] for sc in script["scenes"]]

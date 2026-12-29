@@ -19,6 +19,7 @@ Script (`"format": "long"`, `"style": "v2"` is implied, no endcard):
   3. Payoff in the last 20%: the answer, or the best current explanation, with what is still unknown.
   4. Outro under 15 s: one line pointing to a related Short or video. No endcard.
 - Scenes: one per paragraph (25-45 scenes). Keep sentences short; Kokoro reads long clauses flatly.
+- Same pronunciation step (DAILY_EDITOR step 8).
 - Same verification and source rules as Shorts (DAILY_EDITOR step 4). 4+ sources for long-form.
 
 Visuals:

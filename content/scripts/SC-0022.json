@@ -25,6 +25,7 @@
     "breeze",
     "slowly"
   ],
+  "say": {"fierce winds": "air"},
   "scenes": [
     {
       "narration": "These rocks move when nobody is watching.",

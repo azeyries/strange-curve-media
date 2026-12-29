@@ -28,6 +28,7 @@
     "listening",
     "hello"
   ],
+  "say": {"before the record": "noun"},
   "scenes": [
     {
       "narration": "It won't hear you until tomorrow.",
