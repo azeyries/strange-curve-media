@@ -14,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import audio, compose, qc, render, render3d, tts, visuals
+from . import audio, compose, qc, render, render3d, timely, tts, visuals
 from .config import BUILD, LOGS, SCRIPTS, brand, is_long, load_json, pipeline_config, save_json, video_spec
 from .voices import pick_voice
 
@@ -30,9 +30,13 @@ def pick_next(long: bool = False) -> Path | None:
     produced = sorted([d for d in done if d.get("status") in ("produced", "published")], key=lambda d: d.get("produced_at", ""))
     last = produced[-1]["pillar"] if produced else rot[-1]
     order = rot[rot.index(last) + 1:] + rot[: rot.index(last) + 1]
-    ready = [d for d in done if d.get("status") == "approved" and not d.get("test") and is_long(d) == long]
+    ready = [d for d in done if d.get("status") == "approved" and not d.get("test") and is_long(d) == long
+             and timely.state(d) != "dropped"]
     if long:  # long-form: oldest approved first, no pillar rotation
         return SCRIPTS / f"{sorted(ready, key=lambda d: d['id'])[0]['id']}.json" if ready else None
+    soon = sorted([d for d in ready if timely.render_first(d)], key=lambda d: (d["timely"]["by"], d["id"]))
+    if soon:  # dated videos cannot wait for their pillar's turn
+        return SCRIPTS / f"{soon[0]['id']}.json"
     for pillar in order:
         cands = sorted([d for d in ready if d["pillar"] == pillar], key=lambda d: d["id"])
         if cands:

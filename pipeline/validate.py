@@ -6,6 +6,7 @@ import sys
 
 from .config import ROOT, SCRIPTS, load_json
 from .qc import check_script
+from .timely import errors as timely_errors
 
 REQUIRED = ["id", "status", "pillar", "topic_key", "title", "scenes", "sources", "platform_copy"]
 STATUSES = {"draft", "approved", "produced", "published", "rejected", "qc_failed"}
@@ -20,6 +21,7 @@ def validate(d: dict) -> list[str]:
         errs.append(f"bad status {d['status']}")
     if d.get("format") not in (None, "short", "long"):
         errs.append(f"bad format {d.get('format')}")
+    errs += timely_errors(d)
     if d.get("renderer") == "3d":
         if not (ROOT / "renderer3d" / "scenes" / f"{d.get('scene3d')}.js").exists():
             errs.append(f"no 3D scene file for scene3d={d.get('scene3d')}")

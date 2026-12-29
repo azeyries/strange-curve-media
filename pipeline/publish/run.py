@@ -15,6 +15,7 @@ from pathlib import Path
 
 from ..config import SCRIPTS, load_json, pipeline_config, save_json
 from ..qc import check_script
+from ..timely import state as timely_state
 from . import meta, tiktok, youtube
 from .common import Skip, already_published, log
 
@@ -83,7 +84,7 @@ def waiting(platform: str) -> int:
     for p in SCRIPTS.glob("SC-*.json"):
         s = load_json(p)
         if (s.get("status") in ("produced", "published") and s.get("format") != "long" and not s.get("test")
-                and "do not publish" not in s.get("notes", "").lower() and not already_published(s["id"], platform)):
+                and timely_state(s) not in ("early", "dropped") and "do not publish" not in s.get("notes", "").lower() and not already_published(s["id"], platform)):
             n += 1
     return n
 
@@ -106,6 +107,9 @@ def gates(script: dict, report: dict, cfg: dict) -> list[str]:
         problems.append("QC failed")
     if script.get("notes", "").lower().find("do not publish") >= 0 or script.get("test"):
         problems.append("marked as test / do-not-publish")
+    ts = timely_state(script)
+    if ts in ("early", "dropped"):
+        problems.append(f"timely window {script['timely']['from']} to {script['timely']['by']}: {ts}")
     # "published" is allowed so a platform whose keys are added later can still get the video;
     # per-platform dedupe in already_published() prevents double posts.
     if script.get("status") not in ("approved", "produced", "published"):

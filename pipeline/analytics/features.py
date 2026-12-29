@@ -59,5 +59,6 @@ def features(script: dict, duration: float | None = None) -> dict:
         "title": title,
         "title_has_number": bool(re.search(r"\d", title)),
         "title_is_question": title.endswith("?"),
+        "timely": bool(script.get("timely")),
         "experiment": script.get("experiment"),
     }
