@@ -116,6 +116,9 @@ def check_video(video: Path, script: dict, timing: dict, assets: list[list[dict]
     add("captions.match_narration", narr == capw, f"{len(capw)}/{len(narr)} words")
     mono = all(timing["words"][i]["s"] <= timing["words"][i + 1]["s"] for i in range(len(capw) - 1))
     add("captions.timing_monotonic", mono and timing["words"][-1]["e"] <= dur + 0.05, "")
+    # listen-back: a warning only, because speech recognition misspells names and writes 30 for thirty
+    if timing.get("unheard") is not None:
+        add("narration.heard_as_written", len(timing["unheard"]) <= 0.1 * len(capw), ", ".join(timing["unheard"]), level="warn")
     # rights: every asset licence is on the allow-list
     bad = [f'{x.get("title", "?")}: {x.get("license")}' for g in assets for x in g if not ALLOWED_LICENSES.match(x.get("license", ""))]
     add("rights.asset_licences", not bad, "; ".join(bad))

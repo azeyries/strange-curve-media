@@ -35,6 +35,7 @@
     "nobody",
     "4500"
   ],
+  "say": {"You use": "verb", "Three separate": "adjective"},
   "scenes": [
     {
       "narration": "What is this space inside the Great Pyramid?"

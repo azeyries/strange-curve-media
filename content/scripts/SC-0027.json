@@ -33,6 +33,7 @@
     "1995",
     "less"
   ],
+  "say": {"the wind": "air", "checked wind": "air"},
   "scenes": [
     {
       "narration": "They welded this skyscraper in secret, at night."

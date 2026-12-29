@@ -30,6 +30,7 @@
     "2012"
   ],
   "thumbnail_text": "STILL *TALKING*",
+  "say": {"flew close": "near", "could use": "verb", "up close": "near", "a close": "near", "pass close": "near", "gold-plated record": "noun", "Close": "near", "setting records": "noun", "human-made object": "noun", "constant wind": "air", "That wind": "air", "solar wind": "air", "golden record": "noun"},
   "scenes": [
     {
       "narration": "On November 14th, 2026, the most distant machine humanity has ever built stopped sending data.",

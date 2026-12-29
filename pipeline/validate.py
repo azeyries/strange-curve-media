@@ -5,6 +5,7 @@ from __future__ import annotations
 import sys
 
 from .config import ROOT, SCRIPTS, load_json
+from .pronounce import problems as unsure_words
 from .qc import check_script
 from .timely import errors as timely_errors
 
@@ -40,6 +41,8 @@ def validate(d: dict) -> list[str]:
                 errs.append(f"scene {i}: unknown shot src {sh.get('src')}")
             if sh.get("src") == "ai" and not sh.get("prompt"):
                 errs.append(f"scene {i}: ai shot needs prompt")
+    if not any("no narration" in e for e in errs):
+        errs += unsure_words(d)
     if d["status"] in ("approved", "produced", "published"):
         errs += [f"{r['check']}: {r['detail']}" for r in check_script(d) if r["status"] == "fail"]
     return errs

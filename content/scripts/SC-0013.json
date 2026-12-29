@@ -29,6 +29,7 @@
     "cipher",
     "question"
   ],
+  "say": {"anyone read": "present"},
   "scenes": [
     {
       "narration": "Why can't anyone read this book?",

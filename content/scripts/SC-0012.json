@@ -27,6 +27,7 @@
     "swallows",
     "bass"
   ],
+  "say": {"the bass": "sound"},
   "scenes": [
     {
       "narration": "Mars wouldn't let a song arrive whole.",

@@ -44,7 +44,14 @@ Each run:
 7. Fill `sources` (claim, citation, url) and `platform_copy` for youtube (title <= 70 chars +
    " #shorts", description with sources), tiktok, instagram, facebook (captions with 3-5
    relevant hashtags, sources named). Titles must not overclaim.
-8. Set `"status": "approved"` only if every check passes; run `python -m pipeline.validate`.
+8. Pronunciation (owner, 29 Dec 2026: every word must be said right). `pip install -q -r requirements.txt`, then
+   `python -m pipeline.pronounce SC-XXXX`. Settle every word it lists; a script with an unsettled word is not rendered:
+   - name or rare word: look up how it is said. If the sounds shown are right, add it to `ok` in
+     `config/pronunciations.json`; if not, add it to `say` with the right sounds (same IPA style).
+   - two-sound word (lead, wind, close): add `"say": {"tonnes of lead": "metal"}` to the script.
+   Never add a word to `ok` without checking it. Write numbers as digits (1969, 13,000, $20); the narrator is
+   given the spoken form automatically. Commit `config/pronunciations.json` with the script.
+   Set `"status": "approved"` only if every check passes; run `python -m pipeline.validate`.
    Fix errors. Commit `content/scripts/SC-XXXX.json` with message `editor: SC-XXXX <title>`
    and push after each script (so a later failure never loses an earlier one). Use the next free SC number.
 9. Long-form (one per week, rendered Wednesdays 03:37 UTC): on Monday and Tuesday runs, if no script with

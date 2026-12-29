@@ -17,6 +17,8 @@ import numpy as np
 import soundfile as sf
 
 from .config import MODELS
+from .numbers import spell_numbers
+from .pronounce import phonemes
 
 SR = 24000
 MODEL_URLS = {
@@ -59,7 +61,8 @@ def split_sentences(text: str) -> list[str]:
 
 def speakable(text: str) -> str:
     """Normalise text for TTS only (captions keep the original words)."""
-    t = text.replace("—", ", ").replace("–", ", ")
+    t = spell_numbers(text)  # before dashes go: 1914–1918 is a range
+    t = t.replace("—", ", ").replace("–", ", ")
     t = re.sub(r"\bK\. ", "K ", t)
     return t
 
@@ -67,11 +70,8 @@ def speakable(text: str) -> str:
 def _weights(words: list[str]) -> np.ndarray:
     w = []
     for x in words:
-        core = re.sub(r"[^A-Za-z0-9]", "", x)
-        if re.fullmatch(r"\d+", core):
-            n = len(core) * 3.0 + 2  # numbers are spoken long
-        else:
-            n = max(1.0, len(core) * 0.9 + sum(core.lower().count(v) for v in "aeiouy") * 0.6)
+        core = re.sub(r"[^A-Za-z0-9]", "", spell_numbers(x))  # digits weigh what they take to say
+        n = max(1.0, len(core) * 0.9 + sum(core.lower().count(v) for v in "aeiouy") * 0.6)
         w.append(n)
     return np.array(w, dtype=float)
 
@@ -105,8 +105,8 @@ def _trim(y: np.ndarray, thresh=0.01) -> np.ndarray:
     return y[a:b]
 
 
-def synth_sentence(text: str, voice: str, speed: float) -> tuple[np.ndarray, list[dict]]:
-    y, sr = engine().create(speakable(text), voice=voice, speed=speed, lang="en-us")
+def synth_sentence(text: str, voice: str, speed: float, say: dict | None = None) -> tuple[np.ndarray, list[dict]]:
+    y, sr = engine().create(phonemes(speakable(text), say), voice=voice, speed=speed, is_phonemes=True)
     assert sr == SR
     y = _trim(np.asarray(y, dtype=np.float32))
     dur = len(y) / SR
@@ -137,7 +137,8 @@ def synth_sentence(text: str, voice: str, speed: float) -> tuple[np.ndarray, lis
 
 
 def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
-            sentence_gap=0.28, scene_gap=0.34, lead_in=0.12, end_gap=0.6) -> dict:
+            sentence_gap=0.28, scene_gap=0.34, lead_in=0.12, end_gap=0.6,
+            say: dict | None = None) -> dict:
     """Synthesise all scenes; returns timings for scenes and words."""
     chunks, words, scene_t = [], [], []
     t = lead_in
@@ -146,7 +147,7 @@ def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
         start = t
         sents = split_sentences(sc["narration"])
         for k, s in enumerate(sents):
-            y, timed = synth_sentence(s, voice, speed)
+            y, timed = synth_sentence(s, voice, speed, say)
             for w in timed:
                 words.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3), "scene": si})
             chunks.append(y)
@@ -158,19 +159,20 @@ def narrate(scenes: list[dict], voice: str, speed: float, out_wav: Path,
     audio = np.concatenate(chunks)
     out_wav.parent.mkdir(parents=True, exist_ok=True)
     sf.write(out_wav, audio, SR)
-    refine_with_whisper(out_wav, words)
-    return {"duration": round(len(audio) / SR, 3), "scenes": scene_t, "words": words}
+    unheard = refine_with_whisper(out_wav, words)
+    return {"duration": round(len(audio) / SR, 3), "scenes": scene_t, "words": words, "unheard": unheard}
 
 
-def refine_with_whisper(wav: Path, words: list[dict]) -> None:
-    """If faster-whisper is installed, snap word times to its timestamps."""
+def refine_with_whisper(wav: Path, words: list[dict]) -> list[str] | None:
+    """If faster-whisper is installed, snap word times to its timestamps.
+    Returns the words it did not hear as written (None if it could not listen)."""
     import os
     os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
     try:
         from faster_whisper import WhisperModel  # type: ignore
     except Exception as e:
         print(f"[tts] faster-whisper unavailable ({e}); using heuristic timings")
-        return
+        return None
     import difflib
 
     try:
@@ -182,7 +184,7 @@ def refine_with_whisper(wav: Path, words: list[dict]) -> None:
         hw = [w for s in segs for w in (s.words or [])]
     except Exception as e:  # network or model problems: keep heuristic timings
         print(f"[tts] whisper refinement skipped: {e}")
-        return
+        return None
     norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
     a = [norm(w["w"]) for w in words]
     b = [norm(w.word) for w in hw]
@@ -196,7 +198,9 @@ def refine_with_whisper(wav: Path, words: list[dict]) -> None:
             matched.add(blk.a + k)
             n += 1
     _repair(words, matched)
-    print(f"[tts] whisper aligned {n}/{len(words)} words")
+    unheard = [w["w"] for i, w in enumerate(words) if i not in matched]
+    print(f"[tts] whisper aligned {n}/{len(words)} words; not heard as written: {unheard}")
+    return unheard
 
 
 def _repair(words: list[dict], matched: set[int]) -> None:
