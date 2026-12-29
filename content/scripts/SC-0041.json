@@ -1,7 +1,7 @@
 {
   "id": "SC-0041",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "mysteries",
   "topic_key": "new-years-eve-ball-drop-time-ball-greenwich-1833",
   "title": "The New Year's ball drop began as a tool for sailors",
@@ -286,5 +286,9 @@
       "caption": "Before it meant Happy New Year, a falling ball told ships the exact time. Sources: Royal Museums Greenwich, History.com, Times Square Alliance. #newyearseve #balldrop #timessquare"
     }
   },
-  "produced_at": "2026-12-29T00:43:39+00:00"
+  "produced_at": "2026-12-29T00:43:39+00:00",
+  "published": {
+    "youtube": "WGKmPvjPejI",
+    "facebook": "1459317582610162"
+  }
 }
