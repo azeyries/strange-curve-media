@@ -7,13 +7,16 @@ editor guidance (agent/PLAYBOOK.md). Built to resist small-sample noise:
 - pillar weights are shrunk toward an even split (prior worth SHRINK_K posts), move at most
   MAX_STEP per week and never drop below FLOOR;
 - a feature (hook type, length, ...) is only called a signal when both groups have >= MIN_N
-  mature posts and a permutation test gives p < P_MAX.
+  mature videos and a permutation test gives p < P_MAX;
+- one video counts once, however many platforms it is on, and a platform with almost no reach
+  (median day-7 views below MIN_REACH) is reported but does not steer anything.
 """
 from __future__ import annotations
 
 import datetime as dt
 import math
 import random
+import statistics
 from collections import defaultdict
 
 from ..config import ROOT, SCRIPTS, load_json, save_json
@@ -25,7 +28,8 @@ SHRINK_K = 5          # prior strength, in posts
 MAX_STEP = 0.10       # max change of any pillar weight per week
 FLOOR = 0.2           # every pillar keeps at least 20%
 MIN_MATURE = 6        # mature posts needed before weights move at all
-MIN_N = 5             # posts per group before a feature comparison counts
+MIN_N = 5             # videos per group before a feature comparison counts
+MIN_REACH = 50        # median day-7 views a platform needs before its scores mean anything
 P_MAX = 0.10
 AGE_SLACK = 2         # days a day-2 / day-7 reading may be late (missed snapshot) and still count
 COMPARE = ("hook_type", "length_band", "title_has_number", "title_is_question", "style", "look", "voice", "experiment")
@@ -117,9 +121,32 @@ def perm_test(a: list[float], b: list[float], n: int = 2000) -> float:
     return (hits + 1) / (n + 1)
 
 
+def _median_d7(posts: list[dict]) -> dict[str, float]:
+    by_plat = defaultdict(list)
+    for p in posts:
+        if p["views_d7"] is not None:
+            by_plat[p["platform"]].append(p["views_d7"])
+    return {k: statistics.median(v) for k, v in by_plat.items()}
+
+
+def mature_videos(posts: list[dict]) -> list[dict]:
+    """One row per mature Short: its score and retention averaged over the platforms with real reach."""
+    reach = _median_d7(posts)
+    by_id = defaultdict(list)
+    for p in posts:
+        if p["score"] is not None and not p["platform"].endswith("_long") and reach[p["platform"]] >= MIN_REACH:
+            by_id[p["id"]].append(p)
+    out = []
+    for vid, g in by_id.items():
+        rets = [p["retention_pct"] for p in g if p["retention_pct"] is not None]
+        out.append({"id": vid, "features": g[0]["features"], "score": sum(p["score"] for p in g) / len(g),
+                    "retention_pct": sum(rets) / len(rets) if rets else None})
+    return out
+
+
 def compare(posts: list[dict]) -> list[dict]:
     out = []
-    mature = [p for p in posts if p["score"] is not None and not p["platform"].endswith("_long")]
+    mature = mature_videos(posts)
     for feat in COMPARE:
         groups = defaultdict(list)
         for p in mature:
@@ -138,15 +165,15 @@ def compare(posts: list[dict]) -> list[dict]:
                 row["p"] = round(perm_test([p["score"] for p in g], [p["score"] for p in rest]), 3)
                 row["verdict"] = "signal" if row["p"] < P_MAX else "no clear difference"
             else:
-                row["verdict"] = f"too few posts (need {MIN_N} each side)"
+                row["verdict"] = f"too few videos (need {MIN_N} each side)"
             out.append(row)
     return out
 
 
 def pillar_weights(posts: list[dict], prev: dict) -> tuple[dict, str]:
-    mature = [p for p in posts if p["score"] is not None and not p["platform"].endswith("_long")]
+    mature = mature_videos(posts)
     if len(mature) < MIN_MATURE:
-        return prev, f"unchanged: {len(mature)} posts are 7+ days old, need {MIN_MATURE}"
+        return prev, f"unchanged: {len(mature)} videos are 7+ days old, need {MIN_MATURE}"
     raw = {}
     for pl in PILLARS:
         s = [p["score"] for p in mature if p["features"]["pillar"] == pl]
@@ -179,9 +206,10 @@ def main():
     wk = dt.date.today().isocalendar()
     week = f"{wk.year}-W{wk.week:02d}"
     mature = [p for p in posts if p["score"] is not None]
-    med = sorted(p["views_d7"] for p in mature)[len(mature) // 2] if mature else None
-    for p in posts:
-        p["outlier"] = bool(med and p["views_d7"] and p["views_d7"] >= 5 * max(med, 1))
+    med = _median_d7(posts)
+    for p in posts:  # against its own platform: YouTube and Facebook differ by an order of magnitude
+        p["outlier"] = bool(p["views_d7"] and p["views_d7"] >= 5 * max(med[p["platform"]], 1))
+    low = {k: v for k, v in med.items() if v < MIN_REACH and not k.endswith("_long")}
     save_json(ROOT / "data" / "insights" / "latest.json", {
         "week": week, "snapshot": snaps[-1]["date"], "posts": posts, "comparisons": comps,
         "pillar_weights": weights, "weights_rule": how,
@@ -204,11 +232,14 @@ def main():
             seen.add(p["id"])
             L.append(f"- {p['id']} ({p['views_now']} views now): \"{p['features']['hook']}\"")
     L += ["", "## What separates winners (feature comparisons)", "",
-          f"A row is only a **signal** when both sides have {MIN_N}+ mature posts and p < {P_MAX}.", "",
+          f"A row is only a **signal** when both sides have {MIN_N}+ mature videos and p < {P_MAX}. Each video counts once.", "",
           "| Feature | Value | n | Mean score | Avg watched | Lift vs rest | p | Verdict |", "|---|---|---|---|---|---|---|---|"]
     for c in comps:
         L.append(f"| {c['feature']} | {c['value']} | {c['n']} | {c['mean_score']} | {c['mean_retention_pct'] if c['mean_retention_pct'] is not None else '-'} | "
                  f"{c.get('lift_vs_rest', '-')} | {c.get('p', '-')} | {c['verdict']} |")
+    if low:
+        L += ["", f"Left out of comparisons and weights (median day-7 views below {MIN_REACH}): "
+              + ", ".join(f"{k} (median {v:g})" for k, v in low.items())]
     plat = defaultdict(lambda: [0, 0])
     for p in posts:
         plat[p["platform"]][0] += p["views_now"]

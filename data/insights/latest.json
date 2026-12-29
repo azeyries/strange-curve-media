@@ -144,7 +144,7 @@
         "experiment": null
       },
       "score": 1.044,
-      "outlier": true
+      "outlier": false
     },
     {
       "platform": "youtube",
@@ -180,7 +180,7 @@
         "experiment": null
       },
       "score": -0.021,
-      "outlier": true
+      "outlier": false
     },
     {
       "platform": "youtube",
@@ -324,7 +324,7 @@
         "experiment": null
       },
       "score": 0.657,
-      "outlier": true
+      "outlier": false
     },
     {
       "platform": "youtube",
@@ -396,7 +396,7 @@
         "experiment": "hook_form:question"
       },
       "score": 0.768,
-      "outlier": true
+      "outlier": false
     },
     {
       "platform": "youtube",
@@ -1375,157 +1375,143 @@
     {
       "feature": "hook_type",
       "value": "question",
-      "n": 15,
-      "n_rest": 6,
-      "mean_score": -0.08,
-      "mean_retention_pct": 40.1,
-      "lift_vs_rest": "-24% views",
-      "p": 0.625,
-      "verdict": "no clear difference"
+      "n": 8,
+      "n_rest": 3,
+      "mean_score": -0.209,
+      "mean_retention_pct": 61.2,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "hook_type",
       "value": "statement",
-      "n": 4,
-      "n_rest": 17,
-      "mean_score": 0.238,
-      "mean_retention_pct": 36.6,
-      "verdict": "too few posts (need 5 each side)"
+      "n": 2,
+      "n_rest": 9,
+      "mean_score": 0.508,
+      "mean_retention_pct": 58.9,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "hook_type",
       "value": "you",
-      "n": 2,
-      "n_rest": 19,
-      "mean_score": 0.124,
-      "mean_retention_pct": 63.1,
-      "verdict": "too few posts (need 5 each side)"
+      "n": 1,
+      "n_rest": 10,
+      "mean_score": 0.657,
+      "mean_retention_pct": 73.8,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "length_band",
       "value": "long>40s",
-      "n": 16,
-      "n_rest": 5,
-      "mean_score": -0.121,
-      "mean_retention_pct": 37.6,
-      "lift_vs_rest": "-40% views",
-      "p": 0.382,
-      "verdict": "no clear difference"
+      "n": 8,
+      "n_rest": 3,
+      "mean_score": -0.414,
+      "mean_retention_pct": 60.7,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "length_band",
       "value": "short<=40s",
-      "n": 5,
-      "n_rest": 16,
-      "mean_score": 0.388,
-      "mean_retention_pct": 54.7,
-      "lift_vs_rest": "+66% views",
-      "p": 0.38,
-      "verdict": "no clear difference"
+      "n": 3,
+      "n_rest": 8,
+      "mean_score": 1.105,
+      "mean_retention_pct": 65.4,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "title_has_number",
       "value": "False",
-      "n": 15,
-      "n_rest": 6,
-      "mean_score": 0.024,
-      "mean_retention_pct": 41.6,
-      "lift_vs_rest": "+9% views",
-      "p": 0.879,
-      "verdict": "no clear difference"
-    },
-    {
-      "feature": "title_has_number",
-      "value": "True",
-      "n": 6,
-      "n_rest": 15,
-      "mean_score": -0.06,
-      "mean_retention_pct": 41.7,
-      "lift_vs_rest": "-8% views",
-      "p": 0.879,
-      "verdict": "no clear difference"
-    },
-    {
-      "feature": "title_is_question",
-      "value": "False",
-      "n": 18,
+      "n": 8,
       "n_rest": 3,
-      "mean_score": -0.178,
-      "mean_retention_pct": 41.8,
-      "verdict": "too few posts (need 5 each side)"
+      "mean_score": -0.02,
+      "mean_retention_pct": 60.8,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
-      "feature": "title_is_question",
+      "feature": "title_has_number",
       "value": "True",
       "n": 3,
-      "n_rest": 18,
-      "mean_score": 1.07,
-      "mean_retention_pct": 40.6,
-      "verdict": "too few posts (need 5 each side)"
+      "n_rest": 8,
+      "mean_score": 0.054,
+      "mean_retention_pct": 65.1,
+      "verdict": "too few videos (need 5 each side)"
+    },
+    {
+      "feature": "title_is_question",
+      "value": "False",
+      "n": 9,
+      "n_rest": 2,
+      "mean_score": -0.285,
+      "mean_retention_pct": 63.0,
+      "verdict": "too few videos (need 5 each side)"
+    },
+    {
+      "feature": "title_is_question",
+      "value": "True",
+      "n": 2,
+      "n_rest": 9,
+      "mean_score": 1.284,
+      "mean_retention_pct": 57.1,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "style",
       "value": "v1",
-      "n": 16,
-      "n_rest": 5,
-      "mean_score": -0.121,
-      "mean_retention_pct": 37.6,
-      "lift_vs_rest": "-40% views",
-      "p": 0.382,
-      "verdict": "no clear difference"
+      "n": 8,
+      "n_rest": 3,
+      "mean_score": -0.414,
+      "mean_retention_pct": 60.7,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "style",
       "value": "v2",
-      "n": 5,
-      "n_rest": 16,
-      "mean_score": 0.388,
-      "mean_retention_pct": 54.7,
-      "lift_vs_rest": "+66% views",
-      "p": 0.38,
-      "verdict": "no clear difference"
+      "n": 3,
+      "n_rest": 8,
+      "mean_score": 1.105,
+      "mean_retention_pct": 65.4,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "look",
       "value": "photo",
-      "n": 21,
+      "n": 11,
       "n_rest": 0,
       "mean_score": -0.0,
-      "mean_retention_pct": 41.6,
-      "verdict": "too few posts (need 5 each side)"
+      "mean_retention_pct": 61.9,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "voice",
       "value": "af_heart",
-      "n": 21,
+      "n": 11,
       "n_rest": 0,
       "mean_score": -0.0,
-      "mean_retention_pct": 41.6,
-      "verdict": "too few posts (need 5 each side)"
+      "mean_retention_pct": 61.9,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "experiment",
       "value": "hook_form:statement",
-      "n": 2,
+      "n": 1,
       "n_rest": 1,
-      "mean_score": 0.461,
-      "mean_retention_pct": 45.5,
-      "verdict": "too few posts (need 5 each side)"
+      "mean_score": 1.89,
+      "mean_retention_pct": 66.3,
+      "verdict": "too few videos (need 5 each side)"
     },
     {
       "feature": "experiment",
       "value": "hook_form:question",
       "n": 1,
-      "n_rest": 2,
+      "n_rest": 1,
       "mean_score": 0.768,
       "mean_retention_pct": 56.1,
-      "verdict": "too few posts (need 5 each side)"
+      "verdict": "too few videos (need 5 each side)"
     }
   ],
   "pillar_weights": {
-    "science": 0.373,
-    "mysteries": 0.338,
-    "money": 0.289
+    "science": 0.385,
+    "mysteries": 0.346,
+    "money": 0.269
   },
   "weights_rule": "shrunk toward even (k=5), step <= 0.1, floor 0.2",
   "rules": {

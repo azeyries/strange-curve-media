@@ -36,17 +36,18 @@ Rules of the game:
 - Arms: `hook_form:question` and `hook_form:statement`. Alternate arms script by script (odd SC
   number = question, even = statement). Set `"experiment": "hook_form:<arm>"` in each script.
   Everything else follows the normal rules.
-- Progress (W52, 21 Dec): statement SC-0012 (live), SC-0014, SC-0016 (queued); question SC-0013 (live),
-  SC-0015 (queued). 0/5 mature per arm. Expected end: 4 Jan 2027 run at the earliest. Only tagged v2
-  posts count; v1 posts are untagged.
-- Ends when each arm has 5+ posts that are 7+ days old (`data/insights/latest.json` comparisons for
-  feature `experiment`). Then write the result here (signal or no difference), move the winner to
-  "Current rules" if it is a signal, and start the next experiment from the queue.
+- Progress (W53, 28 Dec): live on YouTube: statement SC-0012, 0014, 0016, 0018; question SC-0013, 0015, 0017.
+  1/5 mature per arm. Publishing outages cost about a week: earliest result is the 11 Jan 2027 run. Only tagged
+  v2 videos count; v1 videos are untagged.
+- Ends when each arm has 5+ different videos that are 7+ days old (`data/insights/latest.json` comparisons for
+  feature `experiment`; a video posted on two platforms counts once). Then write the result here (signal or no
+  difference), move the winner to "Current rules" if it is a signal, and start the next experiment from the queue.
 
 ## Running alongside (owner's choice, 24 Dec 2026)
 - Narrator alternates `af_heart` / `am_michael` from one rendered Short to the next. See feature `voice` in
   the comparisons. All Shorts rendered before 24 Dec use af_heart, so judge the voice only on Shorts rendered
   since, and check that hook form, pillar and posting slot are split evenly between the voices first.
+  (W53: not even yet. Of the photo Shorts since then, Michael reads 3 of 4 questions, Heart 3 of 4 statements.)
 - 3D against photo. Five Shorts drawn as one 3D scene (`"renderer": "3d"`, SC-0026 to SC-0030) against the five
   photo Shorts SC-0021 to SC-0025. Same pillars in both sets (2 science, 2 mysteries, 1 money) and nearly the same
   hook forms. Voices are meant to be 2 Heart and 3 Michael in each set: check the `voice` field after rendering.
@@ -57,7 +58,7 @@ Rules of the game:
 
 ## Experiment queue (analyst reorders using market data)
 1. Title packaging: number in title vs no number. (W52 market: 40% of science top-10 titles have a
-   number vs 20% of all science results.)
+   number vs 20% of all science results. W53: 50% vs 20%.)
 2. Timely vs evergreen: dated-event topic vs evergreen topic, same pillar (science). (W52 market: 3 of
    top 4 science breakouts were dated sky events.)
 3. Length: 28-33 s vs 36-42 s.
@@ -67,3 +68,4 @@ Rules of the game:
 ## Results log
 - (analyst appends: date, experiment, n per arm, lift, p, decision)
 - 2026-W52 (21 Dec): hook_form running, 0 mature posts per arm. No decision.
+- 2026-W53 (28 Dec): hook_form running, 1 mature video per arm. No decision.
