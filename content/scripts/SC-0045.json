@@ -1,7 +1,7 @@
 {
   "id": "SC-0045",
   "format": "long",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "apollo-left-on-moon-longform-retroreflectors-moonquakes-lunokhod-dust",
   "title": "We left a mirror on the Moon in 1969. It still works.",
@@ -1565,5 +1565,8 @@
       ]
     }
   },
-  "produced_at": "2026-12-30T05:23:00+00:00"
+  "produced_at": "2026-12-30T05:23:00+00:00",
+  "published": {
+    "youtube": "bwpbhUTz8Ks"
+  }
 }

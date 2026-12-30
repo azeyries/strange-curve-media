@@ -3,7 +3,7 @@
   "style": "3d",
   "renderer": "3d",
   "scene3d": "pyramid",
-  "status": "produced",
+  "status": "published",
   "pillar": "mysteries",
   "topic_key": "great-pyramid-big-void-muons",
   "title": "What is this space inside the Great Pyramid?",
@@ -110,6 +110,7 @@
   "notes": "Shape of the void on screen is approximate and labelled so.",
   "produced_at": "2026-12-30T01:40:43+00:00",
   "published": {
-    "facebook": "1174846438776023"
+    "facebook": "1174846438776023",
+    "youtube": "qNq-EH1sMhA"
   }
 }

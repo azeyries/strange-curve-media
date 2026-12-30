@@ -1,7 +1,7 @@
 {
   "id": "SC-0037",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "quadrantids-quadrans-muralis-deleted-constellation-lalande-iau-1922",
   "title": "These meteors come from a deleted constellation",
@@ -265,5 +265,9 @@
     "by": "2027-01-03",
     "after": "keep"
   },
-  "produced_at": "2026-12-30T00:14:16+00:00"
+  "produced_at": "2026-12-30T00:14:16+00:00",
+  "published": {
+    "youtube": "mCIu7US5VW8",
+    "facebook": "2316964018848329"
+  }
 }
