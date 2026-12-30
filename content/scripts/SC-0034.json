@@ -1,7 +1,7 @@
 {
   "id": "SC-0034",
   "style": "v2",
-  "status": "approved",
+  "status": "qc_failed",
   "pillar": "money",
   "topic_key": "used-car-odometer-left-digit-bias-lacetera-pope-sydnor-2011",
   "title": "One extra mile can knock down a car's price",
@@ -9,7 +9,7 @@
   "experiment": "hook_form:statement",
   "topic_source": "own",
   "voice": {
-    "id": "af_heart",
+    "id": "am_michael",
     "speed": 1.06
   },
   "emphasis": [
@@ -270,5 +270,6 @@
     "facebook": {
       "caption": "Across 22 million used-car auction sales, prices fell about $210 just past 80,000 miles. The researchers point to one digit. Source: Lacetera, Pope & Sydnor, NBER. Research, not financial advice. #psychology #cars #economics"
     }
-  }
+  },
+  "produced_at": "2026-12-30T21:51:55+00:00"
 }
