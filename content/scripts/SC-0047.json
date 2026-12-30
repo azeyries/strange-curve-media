@@ -1,7 +1,7 @@
 {
   "id": "SC-0047",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "mysteries",
   "topic_key": "winter-static-shock-rubbing-charge-unsolved-ista-pdms-contact-history-2025",
   "title": "Why does your doorknob attack every winter?",
@@ -267,5 +267,6 @@
     "facebook": {
       "caption": "Got zapped by a doorknob this week? Dry air is only part of the answer, and scientists are still working on the rest. Sources: ISTA, Scientific American. #winter #science #mystery"
     }
-  }
+  },
+  "produced_at": "2026-12-30T10:10:48+00:00"
 }
