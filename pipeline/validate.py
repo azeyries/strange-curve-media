@@ -6,6 +6,7 @@ import sys
 
 from .config import ROOT, SCRIPTS, load_json
 from .pronounce import problems as unsure_words
+from .proofread import mistakes, signed
 from .qc import check_script
 from .timely import errors as timely_errors
 
@@ -43,6 +44,8 @@ def validate(d: dict) -> list[str]:
                 errs.append(f"scene {i}: ai shot needs prompt")
     if not any("no narration" in e for e in errs):
         errs += unsure_words(d)
+    if d["status"] == "approved" and not errs:
+        errs += mistakes(d) or ([] if signed(d) else ["not proofread: python -m pipeline.proofread, read it, then --sign"])
     if d["status"] in ("approved", "produced", "published"):
         errs += [f"{r['check']}: {r['detail']}" for r in check_script(d) if r["status"] == "fail"]
     return errs

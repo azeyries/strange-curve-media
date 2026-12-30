@@ -27,6 +27,10 @@
     "air",
     "rust"
   ],
+  "proofread": {
+    "text": "84791c44924f698d",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "This glacier looks like it's bleeding.",
@@ -257,7 +261,7 @@
   "platform_copy": {
     "youtube": {
       "title": "This Antarctic glacier looks like it's bleeding #shorts",
-      "description": "In 1911 Griffith Taylor found a red stain on an Antarctic glacier. Early explorers guessed red algae. It is iron: salty, almost oxygen-free water trapped under Taylor Glacier flows out clear, then its iron oxidizes in the air and the ice turns red. A 2022 study found the colour sits in tiny iron-rich spheres rather than ordinary crystalline rust. The brine is thought to be ancient seawater.\n\nSources:\n- Sklute et al., A Multi-Technique Analysis of Surface Materials From Blood Falls, Antarctica, Frontiers in Astronomy and Space Sciences 9 (2022): https://www.frontiersin.org/article/10.3389/fspas.2022.843174\n- Arizona State University, on Mikucki et al., Science 324 (17 April 2009): https://news.asu.edu/content/unlikely-life-thriving-antarctica%E2%80%99s-blood-falls\n- US Antarctic Program / NSF, on Badgeley et al., Journal of Glaciology (2017): https://usap.gov/news/4536\n- National Geographic, Blood Falls (on Mikucki et al. 2009): https://www.nationalgeographic.com/science/article/blood-falls-bacteria-thrive-for-millions-of-years-beneath-a-rusty-antarctic-glacier\n- Live Science, on a Nature Geoscience study published 3 August 2026: https://www.livescience.com/planet-earth/antarctica/scientists-uncover-big-clue-as-to-how-antarcticas-mysterious-blood-falls-came-to-be",
+      "description": "In 1911 Griffith Taylor found a red stain on an Antarctic glacier. Early explorers guessed red algae. It is iron: salty, almost oxygen-free water trapped under Taylor Glacier flows out clear, then its iron oxidizes in the air and the ice turns red. A 2022 study found the color sits in tiny iron-rich spheres rather than ordinary crystalline rust. The brine is thought to be ancient seawater.\n\nSources:\n- Sklute et al., A Multi-Technique Analysis of Surface Materials From Blood Falls, Antarctica, Frontiers in Astronomy and Space Sciences 9 (2022): https://www.frontiersin.org/article/10.3389/fspas.2022.843174\n- Arizona State University, on Mikucki et al., Science 324 (17 April 2009): https://news.asu.edu/content/unlikely-life-thriving-antarctica%E2%80%99s-blood-falls\n- US Antarctic Program / NSF, on Badgeley et al., Journal of Glaciology (2017): https://usap.gov/news/4536\n- National Geographic, Blood Falls (on Mikucki et al. 2009): https://www.nationalgeographic.com/science/article/blood-falls-bacteria-thrive-for-millions-of-years-beneath-a-rusty-antarctic-glacier\n- Live Science, on a Nature Geoscience study published 3 August 2026: https://www.livescience.com/planet-earth/antarctica/scientists-uncover-big-clue-as-to-how-antarcticas-mysterious-blood-falls-came-to-be",
       "tags": [
         "blood falls",
         "antarctica",

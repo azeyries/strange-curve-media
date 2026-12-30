@@ -29,7 +29,13 @@
     "overconfidence",
     "January"
   ],
-  "say": {"the records": "noun"},
+  "say": {
+    "the records": "noun"
+  },
+  "proofread": {
+    "text": "655b6d126a34ed72",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why pay for a gym you skip?",

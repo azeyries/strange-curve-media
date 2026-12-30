@@ -3,7 +3,8 @@
 espeak (inside Kokoro) guesses names and picks one sound for words that have two ("tonnes of leed").
 Each narration word must be one of:
   - in agreement with the CMU American English dictionary (sounds and main stress),
-  - in config/pronunciations.json: "say" gives the sounds to use, "ok" lists words checked by hand,
+  - in config/pronunciations.json: "say" gives the sounds to use, "ok" lists words that are
+    already right; "sources" says where each name or rare word was looked up,
   - for two-sound words (lead, wind, close...): settled by the script's own "say" field, e.g.
     "say": {"tonnes of lead": "metal"}   (the phrase ends on the word; readings are in "two_sounds").
 Anything else is a problem, and a script with problems is not rendered.
@@ -34,7 +35,8 @@ SAME = [("ː", ""), ("ᵻ", "ɪ"), ("ɾ", "t"), ("ʔ", "t"), ("ɜɹ", "ɚ"), ("�
 @lru_cache(maxsize=1)
 def lexicon() -> dict:
     d = load_json(ROOT / "config" / "pronunciations.json")
-    return {"say": {k.lower(): v for k, v in d["say"].items()}, "ok": {w.lower() for w in d["ok"]}, "two_sounds": d["two_sounds"]}
+    return {"say": {k.lower(): v for k, v in d["say"].items()}, "ok": {w.lower() for w in d["ok"]}, "two_sounds": d["two_sounds"],
+            "no_source": {w.lower() for w in d["no_source"]}}
 
 
 @lru_cache(maxsize=1)
@@ -163,6 +165,8 @@ def problems(script: dict) -> list[str]:
             done = {t[0] for t in _targets(sent, say)}
             for m in WORD.finditer(sent):
                 w = _norm(m[0])
+                if script.get("status") == "approved" and re.sub("'s$", "", w) in lex["no_source"]:
+                    out.append(f'"{m[0]}": no source for how this name is said; find one or write around the name')
                 if m.start() in done or w in lex["ok"]:
                     continue
                 if w in lex["two_sounds"]:

@@ -40,7 +40,15 @@
     "2026"
   ],
   "thumbnail_text": "IT STILL *ANSWERS*",
-  "say": {"a perfect": "adjective", "a minute": "time", "it uses": "verb"},
+  "say": {
+    "a perfect": "adjective",
+    "a minute": "time",
+    "it uses": "verb"
+  },
+  "proofread": {
+    "text": "4a7aeb7658d7269b",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "On a clear night, a telescope on Earth fires a laser at the Moon. About two and a half seconds later, a little of that light comes back.",
@@ -1377,7 +1385,7 @@
       }
     },
     {
-      "narration": "That makes six known working mirrors on the Moon. Three from Apollo, two on Soviet rovers, and one that arrived more than half a century later.",
+      "narration": "That makes six mirrors on the Moon that answer lasers fired from Earth. Three from Apollo, two on Soviet rovers, and one that arrived more than half a century later.",
       "shots": [
         {
           "src": "nasa",

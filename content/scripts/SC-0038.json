@@ -25,6 +25,10 @@
     "postponed",
     "delay"
   ],
+  "proofread": {
+    "text": "fcc81a8faf8ef65e",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "This ticket could have erased their debts.",
@@ -239,7 +243,7 @@
   "notes": "Verified 28 Dec 2026 against the paper's text and tables. Table 2: -1.63 points within 2 years (p=0.001, about 50%), +1.21 points in years 3-5 (p=0.049), +0.34 over 5 years (not significant), hence 'about even'. Raw 5-year filing rates are roughly 4-6% in every group, hence 'few winners in either group filed'. The hook rests on the paper: the median large prize ($65,000) exceeded the $49,000 unsecured debt of the most distressed winners. Not claimed: that most lottery winners go broke, or why they file. Findings only, no advice. Tickets shown are not from the study. Crop the Publix photo to the screen: a staff member stands at the left edge.",
   "platform_copy": {
     "youtube": {
-      "title": "Big lottery wins delayed bankruptcy, not prevented it #shorts",
+      "title": "Big lottery wins delayed bankruptcy. They didn't stop it #shorts",
       "description": "Economists linked almost 35,000 Florida Fantasy 5 winners to bankruptcy records. People who won $50,000 to $150,000 were about half as likely to file within two years as people who won under $10,000, but more likely to file in years three to five. Over five years there was no significant difference. Few winners in either group filed. Research, not financial advice. Photos are illustrative.\n\nSources:\n- Hankins, Hoekstra & Skiba, The Ticket to Easy Street? The Financial Consequences of Winning the Lottery, Review of Economics and Statistics 93(3), 961-969 (2011): https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html\n- Vanderbilt University, Lotteries: From big bucks to bankruptcy (2009): https://news.vanderbilt.edu/2009/07/07/lotteries-from-big-bucks-to-bankruptcy-83864/",
       "tags": [
         "behavioral economics",

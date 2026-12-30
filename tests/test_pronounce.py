@@ -37,3 +37,17 @@ def test_dictionary_comparison():
     assert agrees("ˈɛndʒɪn", ["EH1", "N", "JH", "AH0", "N"])
     assert not agrees("ˈiːoʊ", ["AY1", "OW0"])
     assert not agrees("mˈækeɪ", ["M", "AH0", "K", "EY1"])
+
+
+def test_names_without_a_source_are_kept_out_of_new_scripts():
+    s = _script("Drazen Prelec ran a study.")
+    assert not problems({**s, "status": "published"})
+    assert "no source" in problems({**s, "status": "approved"})[0]
+
+
+def test_every_corrected_name_has_a_source_or_is_listed_without_one():
+    from pipeline.config import ROOT, load_json
+    d = load_json(ROOT / "config" / "pronunciations.json")
+    have = {w.lower() for w in [*d["sources"], *d["no_source"]]}
+    plain = {"denis", "descartes", "foton", "isabella", "nasa's", "osborne", "siberia", "tulip", "tulips", "ultraviolet"}  # CMU dictionary
+    assert {w.lower() for w in d["say"]} <= have | plain

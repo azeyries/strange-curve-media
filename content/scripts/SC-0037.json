@@ -24,6 +24,10 @@
     "meteors",
     "name"
   ],
+  "proofread": {
+    "text": "ec12db22a5686dfa",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Where did this constellation go?",
@@ -216,7 +220,7 @@
   ],
   "sources": [
     {
-      "claim": "Quadrantids peak in early January for only a few hours; named after Quadrans Muralis, created by Jerome Lalande in 1795 and left off the IAU's 1922 list of modern constellations",
+      "claim": "Quadrantids peak in early January for only a few hours; named after Quadrans Muralis, created by Jérôme Lalande in 1795 and left off the IAU's 1922 list of modern constellations",
       "citation": "NASA Science, Quadrantids",
       "url": "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/"
     },
@@ -236,7 +240,7 @@
   "platform_copy": {
     "youtube": {
       "title": "These meteors come from a deleted constellation #shorts",
-      "description": "Every January the Quadrantid meteor shower peaks for just a few hours. It is named after Quadrans Muralis, the Mural Quadrant, a constellation created by the French astronomer Jerome Lalande in 1795. When the International Astronomical Union drew up its list of modern constellations in 1922, the quadrant was left off. The meteors kept the name. Meteor photos show other showers and are illustrative.\n\nSources:\n- NASA Science, Quadrantids: https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/\n- Sky & Telescope, Meteors from an Obsolete Constellation: https://skyandtelescope.org/stargazing-and-observing/meteors-from-an-obsolete-constellation/\n- International Meteor Organization, 2027 Meteor Shower Calendar: https://imo.net/files/meteor-shower/cal2027.pdf",
+      "description": "Every January the Quadrantid meteor shower peaks for just a few hours. It is named after Quadrans Muralis, the Mural Quadrant, a constellation created by the French astronomer Jérôme Lalande in 1795. When the International Astronomical Union drew up its list of modern constellations in 1922, the quadrant was left off. The meteors kept the name. Meteor photos show other showers and are illustrative.\n\nSources:\n- NASA Science, Quadrantids: https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/\n- Sky & Telescope, Meteors from an Obsolete Constellation: https://skyandtelescope.org/stargazing-and-observing/meteors-from-an-obsolete-constellation/\n- International Meteor Organization, 2027 Meteor Shower Calendar: https://imo.net/files/meteor-shower/cal2027.pdf",
       "tags": [
         "quadrantids",
         "meteor shower",

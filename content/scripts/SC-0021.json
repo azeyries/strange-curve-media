@@ -26,6 +26,10 @@
     "sensitive",
     "blurrier"
   ],
+  "proofread": {
+    "text": "7c0c7507df8fe31e",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why do reindeer eyes turn blue in winter?",
@@ -137,7 +141,7 @@
       ]
     },
     {
-      "narration": "Researchers think wide pupils raise the pressure inside the eye, squeezing the mirror's fibres together. The light that doesn't escape scatters across the retina, and their eyes become more sensitive.",
+      "narration": "Researchers think wide pupils raise the pressure inside the eye, squeezing the mirror's fibers together. The light that doesn't escape scatters across the retina, and their eyes become more sensitive.",
       "reveal": true,
       "shots": [
         {
@@ -228,7 +232,7 @@
   "platform_copy": {
     "youtube": {
       "title": "Why do reindeer eyes turn blue in winter? #shorts",
-      "description": "Behind a reindeer's retina sits a reflective layer, the tapetum lucidum, like the one that makes a cat's eyes shine. In summer it reflects gold. In the dark Arctic winter it reflects deep blue, sending about 60% less light back out, while the retina becomes more sensitive. Researchers think pressure from permanently wide pupils squeezes the layer's fibres together. It is the reflection that changes, not the iris, and scientists still debate whether the change is an adaptation or a side effect.\n\nSources:\n- Stokkan et al. (2013), Proc. R. Soc. B: https://pmc.ncbi.nlm.nih.gov/articles/PMC3826237/\n- UiT The Arctic University of Norway: https://en.uit.no/go/target/355402\n- Commentary (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9489282\n\nReindeer and caribou are the same species. Aurora pictures are illustrative.",
+      "description": "Behind a reindeer's retina sits a reflective layer, the tapetum lucidum, like the one that makes a cat's eyes shine. In summer it reflects gold. In the dark Arctic winter it reflects deep blue, sending about 60% less light back out, while the retina becomes more sensitive. Researchers think pressure from permanently wide pupils squeezes the layer's fibers together. It is the reflection that changes, not the iris, and scientists still debate whether the change is an adaptation or a side effect.\n\nSources:\n- Stokkan et al. (2013), Proc. R. Soc. B: https://pmc.ncbi.nlm.nih.gov/articles/PMC3826237/\n- UiT The Arctic University of Norway: https://en.uit.no/go/target/355402\n- Commentary (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9489282\n\nReindeer and caribou are the same species. Aurora pictures are illustrative.",
       "tags": [
         "reindeer",
         "christmas",
