@@ -41,7 +41,7 @@
   "Voynich": "vˈɔɪnɪtʃ"
  },
  "ok": [
-  "anybody",
+  "doorknob", "reused", "anybody",
   "bloop",
   "blurrier",
   "bootprint",
@@ -95,6 +95,8 @@
   "vermeer's"
  ],
  "sources": {
+  "doorknob": "https://www.merriam-webster.com/dictionary/doorknob",
+  "reused": "https://www.merriam-webster.com/dictionary/reuse",
   "Quadrantids": "https://www.merriam-webster.com/dictionary/quadrantid",
   "Derinkuyu": "https://youpronounce-site.pages.dev/monuments-museums/derinkuyu/",
   "Kulik": "https://ru.wikipedia.org/wiki/Кулик,_Леонид_Алексеевич (stress on the last syllable)",

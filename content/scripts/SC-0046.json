@@ -1,0 +1,285 @@
+{
+  "id": "SC-0046",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "all-gold-ever-mined-one-cube-22-6-meters-world-gold-council",
+  "title": "All the gold ever mined would fit inside one building",
+  "hook": "Nearly all the gold ever mined still exists.",
+  "experiment": "hook_form:statement",
+  "topic_source": "market:https://youtube.com/shorts/E0Fd_FjNkgQ",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "exists",
+    "rust",
+    "ring",
+    "melt",
+    "one",
+    "mountain",
+    "dense",
+    "160",
+    "1950",
+    "74",
+    "Shorter",
+    "minute"
+  ],
+  "say": {
+    "about a minute": "time"
+  },
+  "proofread": {
+    "text": "b2b457d2d71aed80",
+    "at": "2026-12-30T02:59:52+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "Nearly all the gold ever mined still exists.",
+      "headline": "EVERY RING. EVERY BAR. *ONE* *BLOCK*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:West Point gold.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.42,
+          "label": "US gold at West Point"
+        }
+      ]
+    },
+    {
+      "narration": "Gold doesn't rust, so it gets melted and reused. Your ring could hold gold from an ancient one.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gold wedding ring.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Antikensammlung Berlin - Cyprus - Ring - 5-4th century BC.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "illustrative": true,
+          "label": "Ring from Cyprus, 5th-4th century BC"
+        }
+      ]
+    },
+    {
+      "narration": "So imagine melting it all into one block. Every ring, every coin, every bar.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Two golden wedding rings.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.48,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gouden munten uit de goudschat van Loppersum - Noordelijk Archeologisch Depot.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Gold Ingots on white background.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "After thousands of years of digging, you'd expect a mountain.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Big truck looks small in an open pit mine.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "pan_right",
+          "focusX": 0.75,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But gold is absurdly dense. One gallon of it would weigh about 160 pounds.",
+      "stat": {
+        "value": 160,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": " lb",
+        "label": "one gallon of gold",
+        "at_word": "160"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gold nugget (Australia) 1 (16847082298).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true,
+          "label": "Gold nugget, Australia"
+        },
+        {
+          "src": "commons",
+          "file": "File:Gold fluvial pebbles (placer gold) (Washington State, USA) 5 (16848892199).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And about two-thirds of it was mined after 1950.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Elatsite mine Bulgaria.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So the whole block? About 74 feet on each side. That's shorter than a tennis court.",
+      "reveal": true,
+      "stat": {
+        "value": 74,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": " ft",
+        "label": "each side of the block",
+        "at_word": "74"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Harry B. Anderson Tennis Center - Tennis Courts 4-6.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Aerial view of tennis courts in Cologne, Germany (51226671348).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "You could walk around it in about a minute. Even though",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Golden treasure of Kosice, detail of the exposition-3.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "paper"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Part of the Košice gold treasure"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "About 222,600 tonnes mined throughout history (page dated 3 Nov 2026); a cube of it would measure about 22.6 meters (74 feet) on each side; about two-thirds mined since 1950; almost all of it is still around in one form or another",
+      "citation": "World Gold Council, Above-ground stocks",
+      "url": "https://www.gold.org/goldhub/data/above-ground-stocks"
+    },
+    {
+      "claim": "Gold does not corrode; most mined gold has been or will be recycled; gold in a modern necklace may once have been part of ancient jewelry",
+      "citation": "EARTH Magazine, Mineral Resource of the Month: Gold",
+      "url": "https://www.earthmagazine.org/article/mineral-resource-month-gold/"
+    },
+    {
+      "claim": "A tennis court is 78 feet (23.77 meters) long",
+      "citation": "International Tennis Federation, 2026 Rules of Tennis",
+      "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-29 run",
+  "notes": "Backlog lead (weekly analyst). Checked: 222,600 t / 19.3 t per cubic meter = 11,534 cubic meters, cube root 22.6 m = 74.1 ft. One US gallon (3.785 L) x 19.3 kg/L = 73 kg = 161 lb. Walk: 4 x 22.6 = 90 m at 1.4 m/s = 65 s. WGC gives a slightly higher end-Q3 2026 stock (224,200 t); the cube rounds the same way. No price, no forecast, no advice. Different story from SC-0028 (vault door).",
+  "platform_copy": {
+    "youtube": {
+      "title": "All the gold ever mined would fit inside one building #shorts",
+      "description": "Gold doesn't rust and gets reused, so nearly all of it ever mined is still around. The World Gold Council puts the total at about 222,600 metric tons. Melted into a single cube, it would measure about 74 feet (22.6 meters) on each side, a little shorter than the length of a tennis court. About two-thirds of it was mined after 1950. The gallon weight and walking time are our own arithmetic. Research, not financial advice. Photos are illustrative.\n\nSources:\n- World Gold Council, Above-ground stocks: https://www.gold.org/goldhub/data/above-ground-stocks\n- EARTH Magazine, Mineral Resource of the Month: Gold: https://www.earthmagazine.org/article/mineral-resource-month-gold/\n- International Tennis Federation, 2026 Rules of Tennis: https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+      "tags": [
+        "gold",
+        "how much gold is there",
+        "gold facts",
+        "money facts",
+        "history",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Every ring, coin and bar of gold ever mined, melted into one block. It is smaller than you think. Source: World Gold Council. Research, not financial advice. #gold #money #facts #history #didyouknow"
+    },
+    "instagram": {
+      "caption": "Nearly all the gold ever mined still exists.\n\nMelt every ring, coin and bar into one block, and how big would it be? Smaller than you think.\n\nSource: World Gold Council. Research, not financial advice.\n\n#gold #money #history #facts #strangecurve"
+    },
+    "facebook": {
+      "caption": "If you melted every ring, coin and bar of gold ever mined into one block, how big would it be? Guess before the end. Source: World Gold Council. Research, not financial advice. #gold #money #facts"
+    }
+  }
+}
