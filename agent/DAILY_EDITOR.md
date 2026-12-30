@@ -7,6 +7,10 @@ Each run:
 1. `git pull`. If `agent/BACKLOG.md` has an unchecked item, convert it first (step 3 onward; it counts toward this run's 3) instead of a new topic. Read `config/pipeline.json`, `config/strategy.json`, `agent/PLAYBOOK.md` (follow its Current rules and Active experiment),
    the newest files in `reports/weekly/` and `reports/market/` (if any), `logs/publish_log.csv`, and every `content/scripts/SC-*.json`
    (to avoid repeats: never reuse a `topic_key` or a near-identical story).
+   Then recheck what posts next: for the next 5 unposted rendered videos (`python3 scripts/publishable_ids.py` order),
+   run `python -m pipeline.proofread SC-XXXX`, reread it with fresh eyes, fix and `--sign` again if needed (text burned
+   into the video needs a re-render), and sign anything `python -m pipeline.proofread --unsigned` lists. Do this even
+   when the queue is full.
 2. Count scripts with status `approved` that are not yet produced (the queue). Target queue =
    `daily.min_queue_days` (3) x videos_per_day. If the queue is already at or above target, stop:
    commit nothing. Exception: if no unposted script has a `timely` window that is open or opens in the next 7 days,
@@ -46,11 +50,16 @@ Each run:
    relevant hashtags, sources named). Titles must not overclaim.
 8. Pronunciation (owner, 29 Dec 2026: every word must be said right). `pip install -q -r requirements.txt`, then
    `python -m pipeline.pronounce SC-XXXX`. Settle every word it lists; a script with an unsettled word is not rendered:
-   - name or rare word: look up how it is said. If the sounds shown are right, add it to `ok` in
-     `config/pronunciations.json`; if not, add it to `say` with the right sounds (same IPA style).
+   - name or rare word: look it up in a dictionary, encyclopedia or the person's own page; never guess. Put the
+     link in `sources` in `config/pronunciations.json`. If the sounds shown match, add the word to `ok`; if not, add
+     it to `say` with the right sounds (same IPA style). No source anywhere: write around the name.
+   - after changing a sound in `say`, re-render every unposted video that says the word (produce workflow, script_id).
    - two-sound word (lead, wind, close): add `"say": {"tonnes of lead": "metal"}` to the script.
-   Never add a word to `ok` without checking it. Write numbers as digits (1969, 13,000, $20); the narrator is
+   Never add a word to `ok` or `say` without checking it. Write numbers as digits (1969, 13,000, $20); the narrator is
    given the spoken form automatically. Commit `config/pronunciations.json` with the script.
+   Proofread (owner, 29 Dec 2026): run `python -m pipeline.proofread SC-XXXX`, read every line of narration, on-screen
+   text, title, description and captions against the sources, fix spelling, grammar, numbers and facts (American
+   spelling), then `--sign`. Any later edit cancels the signature and the video will not post until it is read again.
    Set `"status": "approved"` only if every check passes; run `python -m pipeline.validate`.
    Fix errors. Commit `content/scripts/SC-XXXX.json` with message `editor: SC-XXXX <title>`
    and push after each script (so a later failure never loses an earlier one). Use the next free SC number.

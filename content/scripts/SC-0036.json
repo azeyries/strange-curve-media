@@ -271,5 +271,9 @@
       "caption": "In 1977 a radio telescope in Ohio caught a burst so strong that an astronomer wrote \"Wow!\" on the printout. Nobody has heard it since, and nobody has confirmed what it was. Sources: Mendez et al. 2024 and 2025 (arXiv), National Geographic. #wowsignal #space #mystery"
     }
   },
-  "produced_at": "2026-12-29T21:52:27+00:00"
+  "produced_at": "2026-12-29T21:52:27+00:00",
+  "proofread": {
+    "text": "42b116f1e77644d6",
+    "at": "2026-12-30T00:11:21+00:00"
+  }
 }

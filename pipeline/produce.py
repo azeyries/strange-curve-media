@@ -14,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import audio, compose, pronounce, qc, render, render3d, timely, tts, visuals
+from . import audio, compose, pronounce, proofread, qc, render, render3d, timely, tts, visuals
 from .config import BUILD, LOGS, SCRIPTS, brand, is_long, load_json, pipeline_config, save_json, video_spec
 from .voices import pick_voice
 
@@ -114,7 +114,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
         "id": sid, "title": script["title"], "pillar": script["pillar"], "voice": voice,
         "produced_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "duration": timing["duration"], "seconds_to_produce": round(time.time() - t0, 1),
-        "qc": summary, "asset_credits": credits,
+        "text": proofread.video_print(script), "qc": summary, "asset_credits": credits,
         "chapters": [{"t": round(0.0 if i == 0 else timing["scenes"][i]["start"], 1), "title": sc["chapter"]}
                      for i, sc in enumerate(script["scenes"]) if sc.get("chapter")],
         "assets": [{k: a.get(k) for k in ("type", "license", "credit", "source_url", "title")} for g in assets for a in g],

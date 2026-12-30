@@ -35,7 +35,10 @@
     "nobody",
     "4500"
   ],
-  "say": {"You use": "verb", "Three separate": "adjective"},
+  "say": {
+    "You use": "verb",
+    "Three separate": "adjective"
+  },
   "scenes": [
     {
       "narration": "What is this space inside the Great Pyramid?"
@@ -53,7 +56,7 @@
       "narration": "So scientists put detectors inside the pyramid, and outside it, then counted for months."
     },
     {
-      "narration": "Too many got through in one place. Above the Grand Gallery, there's a hidden gap, at least 30 metres long.",
+      "narration": "Too many got through in one place. Above the Grand Gallery, there's a hidden gap, at least 30 meters long.",
       "reveal": true
     },
     {
@@ -78,7 +81,7 @@
   "platform_copy": {
     "youtube": {
       "title": "What is this space inside the Great Pyramid? #shorts",
-      "description": "In 2017, three teams used cosmic-ray particles called muons to find a hidden space at least 30 metres long above the Grand Gallery of the Great Pyramid. Its exact shape and purpose are still unknown.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Morishima et al., Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons, Nature (2017): https://ar5iv.arxiv.org/html/1711.01576\n- F. Doernenburg / cheops-pyramide.ch, The Great Pyramid: https://www.cheops-pyramide.ch/khufu-pyramid/print/cheops-great-pyramid.html",
+      "description": "In 2017, three teams used cosmic-ray particles called muons to find a hidden space at least 30 meters long above the Grand Gallery of the Great Pyramid. Its exact shape and purpose are still unknown.\n\nThe 3D model is simplified for clarity.\n\nSources:\n- Morishima et al., Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons, Nature (2017): https://ar5iv.arxiv.org/html/1711.01576\n- F. Doernenburg / cheops-pyramide.ch, The Great Pyramid: https://www.cheops-pyramide.ch/khufu-pyramid/print/cheops-great-pyramid.html",
       "tags": [
         "great pyramid",
         "egypt",
@@ -104,5 +107,9 @@
   "produced_at": "2026-12-24T11:06:31+00:00",
   "published": {
     "facebook": "1174846438776023"
+  },
+  "proofread": {
+    "text": "48a4f8d3e94645ad",
+    "at": "2026-12-30T00:11:21+00:00"
   }
 }

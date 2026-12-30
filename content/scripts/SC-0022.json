@@ -225,7 +225,7 @@
   "platform_copy": {
     "youtube": {
       "title": "These rocks move when nobody is watching #shorts",
-      "description": "The sailing stones of Racetrack Playa in Death Valley leave long trails in the mud, and their movement was debated from the 1940s. In December 2013 a research team with GPS-fitted rocks finally caught them moving: thin floating ice, pushed by a light breeze, shoved more than 60 rocks along on one day, at a few metres per minute.\n\nPlease stay off the playa when it is wet and never move the rocks.\n\nSources:\n- Norris et al. (2014), PLOS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553/\n- National Park Service: https://nps.gov/deva/learn/news/racetrack.htm",
+      "description": "The sailing stones of Racetrack Playa in Death Valley leave long trails in the mud, and their movement was debated from the 1940s. In December 2013 a research team with GPS-fitted rocks finally caught them moving: thin floating ice, pushed by a light breeze, shoved more than 60 rocks along on one day, at a few meters per minute.\n\nPlease stay off the playa when it is wet and never move the rocks.\n\nSources:\n- Norris et al. (2014), PLOS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553/\n- National Park Service: https://nps.gov/deva/learn/news/racetrack.htm",
       "tags": [
         "death valley",
         "sailing stones",
@@ -247,5 +247,9 @@
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
   "notes": "Verified 22 Dec 2026 against the PLOS ONE paper (PMC4146553) and the NPS release. \"Fierce winds\" covers the earlier very-high-wind hypotheses; ice was itself an old hypothesis, hence \"even ice\". \"No one had ever seen one move\" = the paper is titled first observation of rocks in motion. \"20 December 2013\" photo is the Norris et al. image of the fresh trails; the g004 figure shows one of their GPS rocks. Other photos show the same playa at other times. All images viewed; PD / CC0 / CC BY. Rejected: g002 and g008 (multi-panel, labels), intern photos (identifiable people), rock with hat and sunglasses.",
-  "produced_at": "2026-12-29T22:54:56+00:00"
+  "produced_at": "2026-12-29T22:54:56+00:00",
+  "proofread": {
+    "text": "15e90c755f889dc7",
+    "at": "2026-12-30T00:11:21+00:00"
+  }
 }

@@ -223,7 +223,7 @@
   "sources": [
     {
       "claim": "In fully satiated mice, POMC satiety neurons also release the opioid beta-endorphin when sugar is available; blocking the pathway stopped extra sugar intake in full mice only; brain scans of people given sugar solution showed the same region responding",
-      "citation": "Max Planck Institute for Metabolism Research, Dessert stomach emerges in the brain (Feb 2025), on Minere et al., Science 2025",
+      "citation": "Max Planck Institute for Metabolism Research, Dessert stomach emerges in the brain (Feb 2025), on Minère et al., Science 2025",
       "url": "https://www.sf.mpg.de/2103868/250212_dessert_stomach?c=2069438"
     },
     {
@@ -242,7 +242,7 @@
   "platform_copy": {
     "youtube": {
       "title": "Why is there always room for dessert? #shorts",
-      "description": "Full mice barely touched more of the same food, but took in six times the calories when the food was sugary. The brain cells that signal fullness were also releasing a natural opioid. Most of this work is in mice; in people, brain scans showed the same region responding to sugar. This is a research finding, not diet or medical advice.\n\nSources:\n- Max Planck Institute for Metabolism Research, Dessert stomach emerges in the brain (Feb 2025), on Minere et al., Science 2025: https://www.sf.mpg.de/2103868/250212_dessert_stomach?c=2069438\n- NPR, Why there's always room for dessert, according to brain science (15 Mar 2025): https://www.npr.org/2025/03/15/nx-s1-5328768/sugar-brain-cravings-dessert\n- Thalamic opioids from POMC satiety neurons switch on sugar appetite, Science 2025: https://cris.iucc.ac.il/en/publications/thalamic-opioids-from-pomc-satiety-neurons-switch-on-sugar-appeti-2/",
+      "description": "Full mice barely touched more of the same food, but took in six times the calories when the food was sugary. The brain cells that signal fullness were also releasing a natural opioid. Most of this work is in mice; in people, brain scans showed the same region responding to sugar. This is a research finding, not diet or medical advice.\n\nSources:\n- Max Planck Institute for Metabolism Research, Dessert stomach emerges in the brain (Feb 2025), on Minère et al., Science 2025: https://www.sf.mpg.de/2103868/250212_dessert_stomach?c=2069438\n- NPR, Why there's always room for dessert, according to brain science (15 Mar 2025): https://www.npr.org/2025/03/15/nx-s1-5328768/sugar-brain-cravings-dessert\n- Thalamic opioids from POMC satiety neurons switch on sugar appetite, Science 2025: https://cris.iucc.ac.il/en/publications/thalamic-opioids-from-pomc-satiety-neurons-switch-on-sugar-appeti-2/",
       "tags": [
         "dessert stomach",
         "why am i still hungry for dessert",
@@ -261,5 +261,9 @@
     "facebook": {
       "caption": "You're full. Then the cake arrives. Mouse research and human brain scans point at the brain, not the stomach. Source: Science, 2025, Max Planck Institute. #dessert #science #brain"
     }
+  },
+  "proofread": {
+    "text": "f80c9998ec1b6be7",
+    "at": "2026-12-30T00:11:21+00:00"
   }
 }

@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 from ..config import SCRIPTS, load_json, pipeline_config, save_json
+from ..proofread import blockers
 from ..qc import check_script
 from ..timely import state as timely_state
 from . import meta, tiktok, youtube
@@ -140,6 +141,12 @@ def main(argv=None):
     bad = gates(script, report, cfg)
     if bad:
         print("[publish] BLOCKED:", "; ".join(bad))
+        return 3
+    live = ["youtube"] if script.get("format") == "long" else ["youtube", "facebook"] + [
+        p for p, key in (("instagram", "IG_USER_ID"), ("tiktok", "TT_CLIENT_KEY")) if os.environ.get(key)]
+    stop = [] if all(already_published(a.id, p) for p in live) else blockers(script, report)
+    if stop:
+        print(f"::error::[publish] {a.id} BLOCKED: " + "; ".join(stop))
         return 3
     video = Path(a.video)
     post_script = with_credits(script, report)
