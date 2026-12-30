@@ -1,0 +1,271 @@
+{
+  "id": "SC-0047",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "winter-static-shock-rubbing-charge-unsolved-ista-pdms-contact-history-2025",
+  "title": "Why does your doorknob attack every winter?",
+  "hook": "Why does your doorknob attack every winter?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "timely": {
+    "from": "2027-01-08",
+    "by": "2027-01-18",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "doorknob",
+    "Dry",
+    "metal",
+    "where",
+    "Rubbing",
+    "Greeks",
+    "cracked",
+    "identical",
+    "touching",
+    "nobody",
+    "why",
+    "electrons",
+    "zapped"
+  ],
+  "proofread": {
+    "text": "79552c1d9c00170a",
+    "at": "2026-12-30T02:59:53+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "Why does your doorknob attack every winter?",
+      "headline": "THE *WINTER* *SHOCK* PUZZLE",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Doorknob.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Dry air is part of it. Moisture helps charge leak away, so in winter it builds up until you touch metal.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Frost - Arlington, MA - 03.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:A detailed view highlights a brass door handle attached to a white wooden door.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.62,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But where does the charge come from? Rubbing: socks on carpet, a sweater over your head.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Woolen socks drying.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.7,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Carpet (original).png",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Grey knitted sweater.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The ancient Greeks saw it with amber and fur. Surely we've cracked it by now.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Amber Baltic MNHN Minéralogie.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Baltic amber"
+        },
+        {
+          "src": "commons",
+          "file": "File:Eyeshine in Felis catus (domestic cat) 3.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.62,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Yet in lab tests, even identical pieces of silicone charge each other, just from touching.",
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "jsc2005e06106",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true,
+          "label": "A NASA clean room"
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "iss073e0759779",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "illustrative": true,
+          "label": "Lab work on the space station"
+        }
+      ]
+    },
+    {
+      "narration": "And nobody can fully explain why. Scientists still debate what crosses over: electrons, ions, or tiny bits of material.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "KSC-20140329-PH-NAS01_0001",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.55,
+          "illustrative": true,
+          "label": "Lightning, a giant spark"
+        },
+        {
+          "src": "commons",
+          "file": "File:Baltic amber from Sopot.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "So next time you get zapped, ask:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Doorknob, H. E. Russell, Jr., made by Russell & Erwin Manufacturing Co., New Britain, CT, patented May 13, 1879, brass - Brooklyn Museum - DSC09517.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Brass doorknob, 1879"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "In dry winter air there are fewer water molecules to carry charge away, so it builds up from friction with clothing or chairs until you approach a conductor such as metal (Ivana Dimitrova, physicist)",
+      "citation": "Northeastern University, static shock explainer (January 2025)",
+      "url": "https://news.northeastern.edu/2025/01/24/get-rid-of-static-tips/"
+    },
+    {
+      "claim": "Greek philosophers knew that amber rubbed with dry cloth or fur attracts light objects (Thales, about 600 BC)",
+      "citation": "NASA Goddard, Electricity: history",
+      "url": "https://pwg.gsfc.nasa.gov/Electric/-E14-history.htm"
+    },
+    {
+      "claim": "Identical samples of PDMS, a silicone polymer, exchanged charge on contact; after about 200 contacts the more-touched sample consistently charged negatively; how contact causes this is not known (Sobarzo et al., Nature 2025, doi:10.1038/s41586-024-08530-6)",
+      "citation": "Institute of Science and Technology Austria, An electrifying turn in an age-old quest (2025)",
+      "url": "https://ista.ac.at/en/news/an-electrifying-turn-in-an-age-old-quest/"
+    },
+    {
+      "claim": "Still open: whether electrons, ions or bits of material transfer the charge, and why some materials charge positively and others negatively",
+      "citation": "Scientific American, The surprisingly baffling science of static electricity (March 2026)",
+      "url": "https://www.scientificamerican.com/article/static-electricity-has-baffled-scientists-for-centuries-can-new-research/"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-29 run",
+  "notes": "Timely: dry January air, no date in the narration, so it works every winter. Checked for newer results on 29 Dec 2026: partial models exist (bending of surface bumps, 2019; electrons and ions moving together, HKU Nov 2025; surface carbon on oxides, 2026), so narration says 'fully explain' and 'still debate', not 'unknown'.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Why does your doorknob attack every winter? #shorts",
+      "description": "Winter shocks are worse because dry air lets charge build up on you. But why does rubbing two things together create that charge at all? People have known the effect since ancient Greece, and a 2025 study in Nature showed that even identical pieces of silicone charge each other, depending on how often each has been touched before. Researchers have partial explanations, but still debate whether electrons, ions or bits of material carry the charge. Photos are illustrative.\n\nSources:\n- Northeastern University, static shock explainer (January 2025): https://news.northeastern.edu/2025/01/24/get-rid-of-static-tips/\n- NASA Goddard, Electricity: history: https://pwg.gsfc.nasa.gov/Electric/-E14-history.htm\n- Institute of Science and Technology Austria, An electrifying turn in an age-old quest (2025): https://ista.ac.at/en/news/an-electrifying-turn-in-an-age-old-quest/\n- Scientific American, The surprisingly baffling science of static electricity (March 2026): https://www.scientificamerican.com/article/static-electricity-has-baffled-scientists-for-centuries-can-new-research/",
+      "tags": [
+        "static electricity",
+        "static shock",
+        "winter",
+        "unsolved science",
+        "physics",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "You get zapped every winter, and scientists still cannot fully explain it. Sources: ISTA, Scientific American. #static #winter #science #mystery #didyouknow"
+    },
+    "instagram": {
+      "caption": "Why does your doorknob attack every winter?\n\nDry air is only part of the answer. The rest has puzzled people since ancient Greece.\n\nSources: ISTA, Scientific American.\n\n#winter #static #science #mystery #strangecurve"
+    },
+    "facebook": {
+      "caption": "Got zapped by a doorknob this week? Dry air is only part of the answer, and scientists are still working on the rest. Sources: ISTA, Scientific American. #winter #science #mystery"
+    }
+  }
+}
