@@ -140,8 +140,14 @@ def main(argv=None) -> int:
         if wrong:
             bad += 1
         elif a.sign:
-            s["proofread"] = {"text": full_print(s), "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
-            save_json(p, s)
+            mark = {"text": full_print(s), "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+            s.pop("proofread", None)
+            new = {}
+            for k, v in s.items():  # kept away from the end of the file, where the render and publish jobs write
+                if k == "scenes":
+                    new["proofread"] = mark
+                new[k] = v
+            save_json(p, new)
             print(f"{i} signed")
     return 1 if bad else 0
 

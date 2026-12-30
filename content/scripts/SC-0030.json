@@ -37,6 +37,10 @@
     "20000",
     "first"
   ],
+  "proofread": {
+    "text": "cff5bf853393b726",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "What did this man find behind his basement wall?"
@@ -102,9 +106,5 @@
   },
   "created_by": "3D Shorts test (24 Dec 2026)",
   "notes": "Depth from History.com and Big Think (280 feet). Room layout on screen is simplified.",
-  "produced_at": "2026-12-29T23:30:33+00:00",
-  "proofread": {
-    "text": "cff5bf853393b726",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-29T23:30:33+00:00"
 }

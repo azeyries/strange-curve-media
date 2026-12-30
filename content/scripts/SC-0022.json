@@ -28,6 +28,10 @@
   "say": {
     "fierce winds": "air"
   },
+  "proofread": {
+    "text": "15e90c755f889dc7",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "These rocks move when nobody is watching.",
@@ -247,9 +251,5 @@
   },
   "created_by": "daily editor (new topic, 22 Dec 2026)",
   "notes": "Verified 22 Dec 2026 against the PLOS ONE paper (PMC4146553) and the NPS release. \"Fierce winds\" covers the earlier very-high-wind hypotheses; ice was itself an old hypothesis, hence \"even ice\". \"No one had ever seen one move\" = the paper is titled first observation of rocks in motion. \"20 December 2013\" photo is the Norris et al. image of the fresh trails; the g004 figure shows one of their GPS rocks. Other photos show the same playa at other times. All images viewed; PD / CC0 / CC BY. Rejected: g002 and g008 (multi-panel, labels), intern photos (identifiable people), rock with hat and sunglasses.",
-  "produced_at": "2026-12-29T22:54:56+00:00",
-  "proofread": {
-    "text": "15e90c755f889dc7",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-29T22:54:56+00:00"
 }

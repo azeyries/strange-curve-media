@@ -23,6 +23,10 @@
     "sugar",
     "brain"
   ],
+  "proofread": {
+    "text": "f80c9998ec1b6be7",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why is there always room for dessert?",
@@ -261,9 +265,5 @@
     "facebook": {
       "caption": "You're full. Then the cake arrives. Mouse research and human brain scans point at the brain, not the stomach. Source: Science, 2025, Max Planck Institute. #dessert #science #brain"
     }
-  },
-  "proofread": {
-    "text": "f80c9998ec1b6be7",
-    "at": "2026-12-30T00:11:21+00:00"
   }
 }

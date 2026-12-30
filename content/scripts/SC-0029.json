@@ -39,6 +39,10 @@
     "You use": "verb",
     "Three separate": "adjective"
   },
+  "proofread": {
+    "text": "48a4f8d3e94645ad",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "What is this space inside the Great Pyramid?"
@@ -107,9 +111,5 @@
   "produced_at": "2026-12-24T11:06:31+00:00",
   "published": {
     "facebook": "1174846438776023"
-  },
-  "proofread": {
-    "text": "48a4f8d3e94645ad",
-    "at": "2026-12-30T00:11:21+00:00"
   }
 }

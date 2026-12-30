@@ -24,6 +24,10 @@
     "digit",
     "every"
   ],
+  "proofread": {
+    "text": "c2a085005c26e4d8",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "One mile just made this car cheaper.",
@@ -266,9 +270,5 @@
     "facebook": {
       "caption": "Across 22 million used-car auction sales, prices fell about $210 just past 80,000 miles. The researchers point to one digit. Source: Lacetera, Pope & Sydnor, NBER. Research, not financial advice. #psychology #cars #economics"
     }
-  },
-  "proofread": {
-    "text": "c2a085005c26e4d8",
-    "at": "2026-12-30T00:11:21+00:00"
   }
 }

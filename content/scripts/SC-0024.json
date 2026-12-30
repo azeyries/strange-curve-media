@@ -27,6 +27,10 @@
     "over",
     "proved"
   ],
+  "proofread": {
+    "text": "f4113c06b2794171",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "The Moon smells like gunpowder.",
@@ -249,9 +253,5 @@
   },
   "created_by": "daily editor (new topic, 23 Dec 2026)",
   "notes": "Verified 23 Dec 2026. Cernan line is a paraphrase of his recorded quote. The oxidation idea is Gary Lofgren's (NASA JSC) and is presented as one theory; the article lists others and says the question is open. The original NASA page was not opened, only the Phys.org republication. All images viewed, all NASA. S73-15171 is the Apollo 17 orange soil, so it is labelled as Apollo 17 soil, not typical dust.",
-  "produced_at": "2026-12-25T10:08:32+00:00",
-  "proofread": {
-    "text": "f4113c06b2794171",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-25T10:08:32+00:00"
 }

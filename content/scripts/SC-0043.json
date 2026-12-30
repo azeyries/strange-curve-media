@@ -32,6 +32,10 @@
   "say": {
     "the records": "noun"
   },
+  "proofread": {
+    "text": "655b6d126a34ed72",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why pay for a gym you skip?",
@@ -275,9 +279,5 @@
       "caption": "People predict nine gym visits a month. The records said about four. Source: DellaVigna & Malmendier, American Economic Review, 2006. Research, not financial advice. #gym #newyearsresolution #money"
     }
   },
-  "produced_at": "2026-12-29T01:00:58+00:00",
-  "proofread": {
-    "text": "655b6d126a34ed72",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-29T01:00:58+00:00"
 }

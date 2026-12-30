@@ -29,6 +29,10 @@
     "farther",
     "only"
   ],
+  "proofread": {
+    "text": "81f213199abf9074",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Fresh snow can hush a whole street.",
@@ -259,9 +263,5 @@
       "caption": "Ever noticed how quiet it gets after fresh snow? The snow is soaking up the sound. Source: National Snow and Ice Data Center. #snow #winter #science"
     }
   },
-  "produced_at": "2026-12-29T10:15:17+00:00",
-  "proofread": {
-    "text": "81f213199abf9074",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-29T10:15:17+00:00"
 }

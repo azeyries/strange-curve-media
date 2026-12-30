@@ -24,6 +24,10 @@
     "cancer",
     "lifetime"
   ],
+  "proofread": {
+    "text": "3cbcb2b6b1c7ccab",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Napoleon's hair was full of arsenic.",
@@ -282,9 +286,5 @@
     "facebook": {
       "caption": "Was Napoleon poisoned? Hair from boyhood had about as much arsenic as hair from the day of death. Source: INFN / University of Pavia, 2008. #napoleon #history #mystery"
     }
-  },
-  "proofread": {
-    "text": "3cbcb2b6b1c7ccab",
-    "at": "2026-12-30T00:11:21+00:00"
   }
 }

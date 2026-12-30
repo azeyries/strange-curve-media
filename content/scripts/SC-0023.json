@@ -25,6 +25,10 @@
     "half",
     "finished"
   ],
+  "proofread": {
+    "text": "f86f27af92097b6c",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why pay more for your own bad origami?",
@@ -264,9 +268,5 @@
   },
   "created_by": "daily editor (new topic, 23 Dec 2026)",
   "notes": "Verified 23 Dec 2026 against the author manuscript. 0.23/0.05 = 4.6, stated as \"4x as much\" / \"over 4x\". The take-apart result is from the Lego experiment and the unfinished result ($0.59 vs $1.46, different groups) from the IKEA box experiment, hence \"in other tests\". The \"finished\" line is the authors' completion interpretation. Images illustrative; all viewed; PD / CC0 / CC BY. Rejected: PaperFrogs.jpg (burnt-in phone watermark), memorial-event crane photos with identifiable people, Hiroshima memorial cranes, CC BY-SA files.",
-  "produced_at": "2026-12-26T09:59:03+00:00",
-  "proofread": {
-    "text": "f86f27af92097b6c",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-26T09:59:03+00:00"
 }

@@ -27,6 +27,10 @@
     "iceberg",
     "cracking"
   ],
+  "proofread": {
+    "text": "f3b7de359d726e5e",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "What was loud enough to cross an ocean?",
@@ -293,9 +297,5 @@
       "caption": "In 1997 a sound in the Pacific was picked up by sensors more than 3,000 miles apart. People guessed sea monster. NOAA found something colder. Sources: NOAA, Popular Science. #thebloop #ocean #mystery"
     }
   },
-  "produced_at": "2026-12-29T23:59:09+00:00",
-  "proofread": {
-    "text": "f3b7de359d726e5e",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-29T23:59:09+00:00"
 }

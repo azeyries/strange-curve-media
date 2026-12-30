@@ -25,6 +25,10 @@
     "postponed",
     "delay"
   ],
+  "proofread": {
+    "text": "fcc81a8faf8ef65e",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "This ticket could have erased their debts.",
@@ -259,9 +263,5 @@
     "facebook": {
       "caption": "Economists followed almost 35,000 Florida lottery winners. Bigger prizes delayed bankruptcy, but over five years they did not prevent it. Source: Hankins, Hoekstra & Skiba, 2011. Research, not financial advice. #psychology #lottery #economics"
     }
-  },
-  "proofread": {
-    "text": "fcc81a8faf8ef65e",
-    "at": "2026-12-30T00:11:21+00:00"
   }
 }

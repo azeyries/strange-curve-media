@@ -26,6 +26,10 @@
     "sensitive",
     "blurrier"
   ],
+  "proofread": {
+    "text": "7c0c7507df8fe31e",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why do reindeer eyes turn blue in winter?",
@@ -253,9 +257,5 @@
   "produced_at": "2026-12-24T10:12:25+00:00",
   "published": {
     "facebook": "1140095512345610"
-  },
-  "proofread": {
-    "text": "7c0c7507df8fe31e",
-    "at": "2026-12-30T00:11:21+00:00"
   }
 }

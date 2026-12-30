@@ -26,6 +26,10 @@
     "corners",
     "rocks"
   ],
+  "proofread": {
+    "text": "44a15a374734771a",
+    "at": "2026-12-30T00:12:32+00:00"
+  },
   "scenes": [
     {
       "narration": "Why does this animal poop in cubes?",
@@ -251,9 +255,5 @@
       "caption": "A wombat can drop up to a hundred cube-shaped poops a day, and the exit is round. Scientists found where the corners come from. Sources: Yang et al. 2021 (Soft Matter), Smithsonian, PBS NOVA. #wombat #animals #science"
     }
   },
-  "produced_at": "2026-12-28T10:22:56+00:00",
-  "proofread": {
-    "text": "44a15a374734771a",
-    "at": "2026-12-30T00:11:21+00:00"
-  }
+  "produced_at": "2026-12-28T10:22:56+00:00"
 }
