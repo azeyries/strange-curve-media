@@ -1,7 +1,7 @@
 {
   "id": "SC-0034",
   "style": "v2",
-  "status": "qc_failed",
+  "status": "approved",
   "pillar": "money",
   "topic_key": "used-car-odometer-left-digit-bias-lacetera-pope-sydnor-2011",
   "title": "One extra mile can knock down a car's price",
@@ -17,16 +17,15 @@
     "mile",
     "cheaper",
     "million",
-    "ten",
-    "eighty",
+    "80,000",
     "dropped",
     "first",
     "digit",
     "every"
   ],
   "proofread": {
-    "text": "c2a085005c26e4d8",
-    "at": "2026-12-30T00:12:32+00:00"
+    "text": "9605fead7035c16a",
+    "at": "2026-12-31T02:50:21+00:00"
   },
   "scenes": [
     {
@@ -47,7 +46,7 @@
       ]
     },
     {
-      "narration": "Economists studied more than twenty-two million used cars sold at dealer auctions.",
+      "narration": "Economists studied more than 22 million used cars sold at dealer auctions.",
       "shots": [
         {
           "src": "commons",
@@ -81,7 +80,7 @@
       ]
     },
     {
-      "narration": "Below eighty thousand miles, an extra hundred on the clock barely mattered. It cost about ten dollars.",
+      "narration": "Below 80,000 miles, an extra 100 on the clock barely mattered. It cost about $10.",
       "shots": [
         {
           "src": "commons",
@@ -118,7 +117,7 @@
       ]
     },
     {
-      "narration": "But just past eighty thousand, the price dropped by about two hundred and ten.",
+      "narration": "But just past 80,000, the price dropped by about $210.",
       "stat": {
         "value": 210,
         "decimals": 0,
@@ -168,7 +167,7 @@
       ]
     },
     {
-      "narration": "The first digit. The researchers think buyers lock onto the number on the left and half ignore the rest. Similar drops showed up at every ten thousand miles, all the way to a hundred thousand.",
+      "narration": "The first digit. The researchers think buyers lock onto the number on the left and half ignore the rest. Similar drops showed up at every 10,000 miles, all the way to 100,000.",
       "reveal": true,
       "shots": [
         {
