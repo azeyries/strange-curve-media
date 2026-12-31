@@ -1,7 +1,7 @@
 {
   "id": "SC-0039",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "science",
   "topic_key": "dessert-stomach-pomc-opioid-sugar-full-mice-minere-fenselau-2025",
   "title": "Why is there always room for dessert?",
@@ -265,5 +265,6 @@
     "facebook": {
       "caption": "You're full. Then the cake arrives. Mouse research and human brain scans point at the brain, not the stomach. Source: Science, 2025, Max Planck Institute. #dessert #science #brain"
     }
-  }
+  },
+  "produced_at": "2026-12-31T21:48:07+00:00"
 }
