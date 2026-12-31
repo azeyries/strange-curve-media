@@ -1,0 +1,301 @@
+{
+  "id": "SC-0048",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "21-day-habit-myth-maltz-plastic-surgery-lally-66-days-ucl-2010",
+  "title": "The 21-day habit rule came from plastic surgery",
+  "hook": "The 21-day habit rule came from plastic surgery.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "timely": {
+    "from": "2027-01-14",
+    "by": "2027-01-22",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "plastic",
+    "automatic",
+    "face",
+    "habit",
+    "timed",
+    "96",
+    "66",
+    "18",
+    "254",
+    "barely"
+  ],
+  "proofread": {
+    "text": "0b1a98b5e9d5d2e2",
+    "at": "2026-12-31T02:53:24+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "The 21-day habit rule came from plastic surgery.",
+      "headline": "THE *21-DAY* *HABIT* *MYTH*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:379th EMDS performs tonsillectomy (8829483).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It's why we expect January resolutions to feel automatic after three weeks.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Yoga mat and water bottle in a living room.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Old alarm clock on the bookshelf - 50233824038.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 1960, a surgeon wrote that patients took about 21 days to get used to a new face.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Professor Grey Turner in operating theatre. Wellcome L0028793.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.51,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Hand Mirror MET DP302779.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But a face isn't a habit. So researchers in London timed real ones.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Time stands still (7188172030).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.34,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:A journal writing book.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.3,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "96 people each picked one: fruit at lunch, a run before dinner, sit-ups after coffee.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Apple on table.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Fallowfield Loop (8541036270).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Abdominal Exercise.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.68,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Every day, they rated how automatic it felt.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Applying toothpaste to a toothbrush closeup.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "The typical answer? 66 days. One person took 18. Another was on course for 254.",
+      "reveal": true,
+      "stat": {
+        "value": 66,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": " days",
+        "label": "typical time in the study",
+        "at_word": "66"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Alarm clock on a chair (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:An Apple A Day (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And missing one day barely mattered. So if day 22 feels hard, remember:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Black-couch-furniture-living-room (24300316346).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.35,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Clean water (30313108598).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.6,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The 21-day idea appears to trace to plastic surgeon Maxwell Maltz's 1960 book Psycho-Cybernetics: about 21 days for the average patient to get used to a new face",
+      "citation": "UCL Behavioural Science and Health blog, Busting the 21 days habit formation myth (2012)",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/"
+    },
+    {
+      "claim": "96 volunteers; median 66 days to reach 95% of peak automaticity, range 18 to 254 days (254 is a model forecast beyond the 84-day study); the model fitted 39 of 82 analyzed participants well",
+      "citation": "Lally, van Jaarsveld, Potts & Wardle, How are habits formed, European Journal of Social Psychology 40, 998-1009 (2010)",
+      "url": "https://core.ac.uk/download/70653523.pdf"
+    },
+    {
+      "claim": "Behaviors included a piece of fruit with lunch, a 15-minute run before dinner and 50 sit-ups after morning coffee, with daily automaticity ratings",
+      "citation": "British Psychological Society Research Digest, How to form a habit",
+      "url": "https://bps.org.uk/research-digest/how-form-habit"
+    },
+    {
+      "claim": "Missing one opportunity did not significantly affect habit formation",
+      "citation": "UCL News, How long does it take to form a habit? (2009)",
+      "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-30 run",
+  "notes": "Timely: 21 days after January 1 is about January 21; no year in the narration, so it works every January. Maltz is not named on air. He wrote 'a minimum of about 21 days', so the hook blames the rule, not him. 254 days was forecast ('on course for'); 66 is the median among people whose data fitted the model, hence 'typical'. Findings only, no health advice.",
+  "platform_copy": {
+    "youtube": {
+      "title": "The 21-day habit rule came from plastic surgery #shorts",
+      "description": "The idea that a habit takes 21 days appears to trace back to a 1960 book by plastic surgeon Maxwell Maltz, who noticed that patients took about 21 days to get used to a new face. When University College London researchers followed 96 people building one small daily habit, the median time to feel automatic was 66 days, ranging from 18 to a projected 254. Missing one day made little difference. The study lasted 84 days, relied on self-ratings, and the 66-day figure comes from the 39 people whose data fitted the researchers' model well. Photos are illustrative.\n\nSources:\n- Lally et al. (2010), European Journal of Social Psychology: https://core.ac.uk/download/70653523.pdf\n- UCL, Busting the 21 days habit formation myth: https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/\n- UCL News: https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit\n- British Psychological Society Research Digest: https://bps.org.uk/research-digest/how-form-habit",
+      "tags": [
+        "habits",
+        "21 day rule",
+        "new year's resolution",
+        "psychology",
+        "habit formation",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Your resolution isn't late. The 21-day rule was never about habits. Source: Lally et al. 2010, University College London. #habits #newyearsresolution #psychology #science #didyouknow"
+    },
+    "instagram": {
+      "caption": "The 21-day habit rule came from plastic surgery.\n\nWhen researchers timed real habits, the typical answer was 66 days, and it ranged from 18 to a projected 254.\n\nSource: Lally et al. (2010), University College London.\n\n#habits #newyearsresolution #psychology #science #strangecurve"
+    },
+    "facebook": {
+      "caption": "Three weeks into a resolution and it still feels hard? The 21-day rule was never about habits. Source: Lally et al. (2010), University College London. #habits #newyearsresolution #psychology"
+    }
+  }
+}
