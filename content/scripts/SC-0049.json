@@ -1,0 +1,251 @@
+{
+  "id": "SC-0049",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "roman-dodecahedron-purpose-unknown-none-from-italy-norton-disney-2023",
+  "title": "What did the Romans use this for?",
+  "hook": "What did the Romans use this for?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "Romans",
+    "130",
+    "one",
+    "Twelve",
+    "candle",
+    "gloves",
+    "sizes",
+    "wear",
+    "Italy",
+    "graves",
+    "treasure"
+  ],
+  "say": {
+    "the Romans use": "verb"
+  },
+  "proofread": {
+    "text": "e744a41a315c028a",
+    "at": "2026-12-31T02:53:25+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "What did the Romans use this for?",
+      "headline": "ABOUT *130* FOUND. *NO* *MANUAL*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Dodecaedre Vienne 28072011.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "fit": true
+        }
+      ]
+    },
+    {
+      "narration": "About 130 have been dug up, yet no surviving Roman text or picture shows one.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Excavations at Hitcham 2 (case study).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.72,
+          "illustrative": true,
+          "label": "An excavation in England"
+        },
+        {
+          "src": "commons",
+          "file": "File:Bad Kreuznach, Römerhalle, Gladiatorenmosaik.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Roman mosaic, Germany"
+        }
+      ]
+    },
+    {
+      "narration": "Twelve sides. A hole in each. A knob on every corner.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Bronze dodecahedron.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "fit": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Dodécaèdre romain, IIe-IIIe siècle, Musée des Beaux-Arts et d'Archéologie de Besançon.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "fit": true
+        }
+      ]
+    },
+    {
+      "narration": "A candle holder? A distance finder? A tool for knitting gloves? People have made more than 50 guesses.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Grand dodecaèdre romain - Lyon.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "fit": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Pentagon-dodecaëder in brons, 150 tot 400 NC, vindplaats- Tongeren, Leopoldwal, 1939, collectie Gallo-Romeins Museum Tongeren, 4002.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "fit": true,
+          "label": "Found in Tongeren, Belgium"
+        }
+      ]
+    },
+    {
+      "narration": "But they come in all sizes, and few show any wear. That's odd for a tool.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gallo-Roman Museum of Tongres (51233603951).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52
+        },
+        {
+          "src": "commons",
+          "file": "File:Fragment de dodécaèdre romain de Dalheim.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "label": "Broken one, Dalheim, Luxembourg"
+        }
+      ]
+    },
+    {
+      "narration": "The strangest part? They turn up in Britain, France and Germany. Not one is known from Italy.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Dodecahedron of unknown use, Stuttgart-Bad Cannstatt, 2nd-3rd century AD - Landesmuseum Württemberg - Stuttgart, Germany - DSC02873.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "fit": true,
+          "label": "Found in Stuttgart, Germany"
+        },
+        {
+          "src": "commons",
+          "file": "File:Excavations north of Birdoswald Roman Fort, Hadrian's Wall, Cumbria (July 2023) 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true,
+          "label": "Dig near a Roman fort, England"
+        }
+      ]
+    },
+    {
+      "narration": "Some were buried in graves, or hidden with treasure. Somebody knew the answer to this:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Gallo-Roman Museum of Tongres (51232900392).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.5
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "About 130 known, from the north-western provinces including Britain, France and Germany; none known from Italy; no surviving Roman text or depiction; hollow, 12 faces each with a hole, knob at each corner; no two identical, golf-ball to tennis-ball size",
+      "citation": "The Past / Current Archaeology, A multi-sided story: examining the Norton Disney dodecahedron",
+      "url": "https://the-past.com/feature/a-multi-sided-story-examining-the-norton-disney-dodecahedron-in-its-wider-context/"
+    },
+    {
+      "claim": "Proposed uses include candle holder, rangefinder and glove-knitting tool; few show wear; no standard size; many found in graves or treasure hoards",
+      "citation": "History.com, dodecahedron article",
+      "url": "https://www.history.com/articles/dodecahedron-ancient-rome-puzzle"
+    },
+    {
+      "claim": "50 or more theories; none found in Italy; found in graves and coin hoards",
+      "citation": "Live Science, Roman dodecahedron",
+      "url": "https://www.livescience.com/archaeology/romans/roman-dodecahedron-a-mysterious-12-sided-object-that-has-baffled-archaeologists-for-centuries"
+    },
+    {
+      "claim": "No uniformity in size; no known mention in Roman texts or images",
+      "citation": "Anglia Ruskin University, Roman dodecahedra still remain a mystery",
+      "url": "https://www.aru.ac.uk/news/roman-dodecahedra-still-remain-a-mystery"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-30 run",
+  "notes": "Evergreen. Unsolved: no theory is presented as the answer. A symbolic or religious role is the favored idea and is in the description. Rejected images: CC BY-SA museum photos, leather replicas, Archimedes mosaic (authenticity doubtful), a catalog sheet with a scale bar.",
+  "platform_copy": {
+    "youtube": {
+      "title": "What did the Romans use this for? #shorts",
+      "description": "Archaeologists know of about 130 hollow, 12-sided Roman objects called dodecahedra. No surviving Roman text or picture explains them. Ideas include candle holders, rangefinders and glove-knitting tools, but the objects come in different sizes and few show wear. Nearly all come from the empire's northern provinces, and none is known from Italy. Some researchers favor a symbolic or religious role, but nobody has proved it. The objects shown are real; digs and mosaic are illustrative.\n\nSources:\n- The Past: https://the-past.com/feature/a-multi-sided-story-examining-the-norton-disney-dodecahedron-in-its-wider-context/\n- Live Science: https://www.livescience.com/archaeology/romans/roman-dodecahedron-a-mysterious-12-sided-object-that-has-baffled-archaeologists-for-centuries\n- History.com: https://www.history.com/articles/dodecahedron-ancient-rome-puzzle\n- Anglia Ruskin University: https://www.aru.ac.uk/news/roman-dodecahedra-still-remain-a-mystery",
+      "tags": [
+        "roman dodecahedron",
+        "ancient rome",
+        "unsolved mystery",
+        "archaeology",
+        "history",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "About 130 of these have been found, and nobody knows what they were for. What's your guess? Sources: The Past, Live Science. #ancientrome #mystery #archaeology #history #didyouknow"
+    },
+    "instagram": {
+      "caption": "What did the Romans use this for?\n\nAbout 130 have been found. No surviving Roman text mentions them, and not one is known from Italy.\n\nSources: The Past, Live Science.\n\n#ancientrome #mystery #archaeology #history #strangecurve"
+    },
+    "facebook": {
+      "caption": "About 130 of these Roman objects have been found, and nobody knows what they were for. What's your guess? Sources: The Past, Live Science. #ancientrome #mystery #archaeology"
+    }
+  }
+}
