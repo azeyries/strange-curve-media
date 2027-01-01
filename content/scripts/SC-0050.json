@@ -1,0 +1,314 @@
+{
+  "id": "SC-0050",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "money",
+  "topic_key": "gift-certificate-longer-deadline-used-less-shu-gneezy-2010",
+  "title": "The gift card that was too generous",
+  "hook": "This gift card was too generous.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "timely": {
+    "from": "2027-01-10",
+    "by": "2027-01-20",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "say": {
+    "weeks to use": "verb"
+  },
+  "emphasis": [
+    "generous",
+    "fool",
+    "free",
+    "cake",
+    "months",
+    "longer",
+    "31%",
+    "6%",
+    "later",
+    "catch"
+  ],
+  "proofread": {
+    "text": "aa5e04303d382b6f",
+    "at": "2027-01-01T02:50:45+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "This gift card was too generous.",
+      "headline": "WHY GIFT CARDS *GO* *UNUSED*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Brown gift box with red ribbon and bow.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "If you got one for the holidays, it could fool you the same way.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Christmas Morning (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Brown wallet.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Researchers gave 64 students a certificate for free cake and a drink.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Americano Coffee + Cake (45523282251).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.72,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Half had three weeks to use it. Half had two months.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Calendar image.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Calendar (close-up, shallow depth of field).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.75,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Other students guessed the longer deadline would get used more.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:休講の教室.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Cheesecake with slice cut out.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But with three weeks, 31% went for their cake. With two months?",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Empty plate with fork.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Hourglass with sand.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Just 6%. That's 2 people out of 32.",
+      "reveal": true,
+      "stat": {
+        "value": 6,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "%",
+        "label": "used the two-month certificate",
+        "at_word": "6%"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Cafe CNow interior.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.35,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Chocolate cake on white plate.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.52,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Asked why, the no-shows mostly said they were busy, and kept thinking they could do it later.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Calendar Card - January.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Black coffee with saucer and spoon.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "There was always more time. That's the catch:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:David Everett Strickler 2016 (Unsplash).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_out",
+          "focusX": 0.85,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Experiment 4: 64 undergraduates got a pastry cafe certificate for a slice of cake and a beverage, expiring in three weeks or two months. Redeemed: 10 of 32 (31%) vs 2 of 32 (6%), p = .01",
+      "citation": "Shu & Gneezy, Procrastination of Enjoyable Experiences, Journal of Marketing Research (2010)",
+      "url": "https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Shu-Gneezy_ProcrastinationofEnjoyable_2010.pdf"
+    },
+    {
+      "claim": "A separate group of 80 students, each shown one deadline, predicted more use for two months (68%) than for three weeks (50%)",
+      "citation": "Shu & Gneezy (2010), Experiment 4",
+      "url": "https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Shu-Gneezy_ProcrastinationofEnjoyable_2010.pdf"
+    },
+    {
+      "claim": "In a follow-up survey (33 respondents), people who had not used it agreed most with 'I was too busy and ran out of time' (5.76 of 7) and 'I kept thinking I could do it later' (5.0)",
+      "citation": "Shu & Gneezy (2010), Experiment 4",
+      "url": "https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Shu-Gneezy_ProcrastinationofEnjoyable_2010.pdf"
+    },
+    {
+      "claim": "Experiment 5, movie gift cards: 49% (59 of 120) of short-deadline cards used vs 35% (42 of 120) of long-deadline cards, p = .03",
+      "citation": "Shu & Gneezy (2010), Experiment 5",
+      "url": "https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Shu-Gneezy_ProcrastinationofEnjoyable_2010.pdf"
+    },
+    {
+      "claim": "43% of US adults had at least one unused gift card, voucher or store credit (YouGov survey, 2,373 adults, August 2024); used in the description only",
+      "citation": "Bankrate gift cards survey (2024)",
+      "url": "https://www.bankrate.com/credit-cards/news/gift-cards-survey/"
+    }
+  ],
+  "created_by": "daily editor, 2026-12-31 run",
+  "notes": "Timely: gift cards from the holidays; National Use Your Gift Card Day falls in mid January but is not mentioned. Small study: the description gives the sample size and the larger movie-card follow-up (49% vs 35%). The study used paper gift certificates; 'gift card' is used in the hook because the same paper repeats the effect with movie gift cards. No advice.",
+  "platform_copy": {
+    "youtube": {
+      "title": "The gift card that was too generous #shorts",
+      "description": "Researchers gave 64 students a certificate for cake and a drink at a pastry café. Of those with three weeks to use it, 31% went (10 of 32). Of those with two months, 6% went (2 of 32). A separate group of students had predicted the opposite. In a follow-up survey, people who never went mostly said they were busy and kept thinking they could do it later. It was a small study, but a larger experiment with movie gift cards in the same paper pointed the same way: 49% of short-deadline cards were used, against 35% of long-deadline ones. In a 2024 Bankrate survey, 43% of US adults had at least one unused gift card, voucher or store credit. Photos are illustrative.\n\nResearch, not financial advice.\n\nSources:\n- Shu & Gneezy, Procrastination of Enjoyable Experiences, Journal of Marketing Research (2010): https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Shu-Gneezy_ProcrastinationofEnjoyable_2010.pdf\n- Bankrate gift cards survey (2024): https://www.bankrate.com/credit-cards/news/gift-cards-survey/",
+      "tags": [
+        "gift cards",
+        "procrastination",
+        "psychology",
+        "behavioral economics",
+        "money psychology",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Still have a gift card from the holidays? More time to use it can backfire. Source: Shu & Gneezy 2010, Journal of Marketing Research. Research, not financial advice. #giftcard #psychology #money #procrastination #didyouknow"
+    },
+    "instagram": {
+      "caption": "This gift card was too generous.\n\nStudents got free cake. The ones with more time to claim it were far less likely to go.\n\nSource: Shu & Gneezy, Journal of Marketing Research, 2010. Research, not financial advice.\n\n#giftcards #psychology #money #procrastination #strangecurve"
+    },
+    "facebook": {
+      "caption": "Got a gift card for the holidays that you still haven't used? In one small study, people given more time were far less likely to use theirs. Source: Shu & Gneezy, Journal of Marketing Research, 2010. Research, not financial advice. #giftcards #psychology #money"
+    }
+  }
+}
