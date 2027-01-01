@@ -1,7 +1,7 @@
 {
   "id": "SC-0050",
   "style": "v2",
-  "status": "approved",
+  "status": "produced",
   "pillar": "money",
   "topic_key": "gift-certificate-longer-deadline-used-less-shu-gneezy-2010",
   "title": "The gift card that was too generous",
@@ -14,7 +14,7 @@
     "after": "keep"
   },
   "voice": {
-    "id": "af_heart",
+    "id": "am_michael",
     "speed": 1.06
   },
   "say": {
@@ -310,5 +310,6 @@
     "facebook": {
       "caption": "Got a gift card for the holidays that you still haven't used? In one small study, people given more time were far less likely to use theirs. Source: Shu & Gneezy, Journal of Marketing Research, 2010. Research, not financial advice. #giftcards #psychology #money"
     }
-  }
+  },
+  "produced_at": "2027-01-01T10:11:04+00:00"
 }
