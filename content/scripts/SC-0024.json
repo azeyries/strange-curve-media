@@ -1,7 +1,7 @@
 {
   "id": "SC-0024",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "moondust-gunpowder-smell-apollo-no-smell-on-earth",
   "title": "Moondust smelled like gunpowder. Then it stopped.",
@@ -253,5 +253,8 @@
   },
   "created_by": "daily editor (new topic, 23 Dec 2026)",
   "notes": "Verified 23 Dec 2026. Cernan line is a paraphrase of his recorded quote. The oxidation idea is Gary Lofgren's (NASA JSC) and is presented as one theory; the article lists others and says the question is open. The original NASA page was not opened, only the Phys.org republication. All images viewed, all NASA. S73-15171 is the Apollo 17 orange soil, so it is labelled as Apollo 17 soil, not typical dust.",
-  "produced_at": "2026-12-25T10:08:32+00:00"
+  "produced_at": "2026-12-25T10:08:32+00:00",
+  "published": {
+    "youtube": "u2j5QU0cv6s"
+  }
 }
