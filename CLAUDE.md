@@ -16,6 +16,12 @@ For code only. Scripts, facts, sources and captions follow `agent/DAILY_EDITOR.m
 
 Adapted from [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT, Copyright (c) 2026 DietrichGebert).
 
+## YouTube skills
+
+`.claude/skills/yt-*` are 11 skills from [youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill)
+(MIT, commit a2feb21). Only the path of the voice file was changed. `agent/VOICE.md` and the daily editor's fact,
+pronunciation and proofreading rules win over them.
+
 ## Before installing any skill, plugin or MCP server
 
 1. Find the official source. Lookalike repositories are common.

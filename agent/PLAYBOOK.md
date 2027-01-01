@@ -24,7 +24,8 @@ Rules of the game:
 - 30-40 s, one question, answer held to the last quarter, loop ending (STYLE_V2). `[research]`
 - Up to 1 of every 3 new scripts may take its topic from a market breakout (verified, original angle,
   our pillar). Mark it `"topic_source": "market:<video url>"` in the script. `[hunch]`
-- Write three different first lines in the form the Active experiment assigns, then keep the one whose first three words
+- Write three different first lines in the form the Active experiment assigns, each from a different formula in
+  `.claude/skills/yt-script/hooks.json` (ignore its score, see `agent/VOICE.md`), then keep the one whose first three words
   already raise a question ("This glacier looks" does, "One of the" does not). Same for both arms. `[hunch]`
 - About half of new scripts are timely and relatable, marked with a `timely` window (DAILY_EDITOR, "Timely and
   relatable"). Owner's choice, 28 Dec 2026, not a test result: read feature `timely` in the comparisons.
