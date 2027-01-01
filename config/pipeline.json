@@ -14,6 +14,12 @@
     "max_posts_per_day_per_platform": 2,
     "catch_up": {"youtube": {"posts_per_day": 3, "last_day": "2027-01-17"}},
     "fb_photo_per_day": 1,
+    "facebook_test": {
+      "on": true,
+      "judge_on": "2027-01-15",
+      "min_hours_between_reels": 4,
+      "photo_first": ["SC-0042", "SC-0043", "SC-0047", "SC-0039", "SC-0031", "SC-0017", "SC-0044", "SC-0048", "SC-0034", "SC-0050"]
+    },
     "require_owner_approval_count": 5,
     "platforms": ["youtube", "facebook", "instagram", "tiktok"],
     "post_time_utc_default": "17:00"

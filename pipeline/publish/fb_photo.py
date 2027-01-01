@@ -1,8 +1,8 @@
-"""Facebook Page photo posts ("story cards") made from videos that are already owner-approved.
+"""Facebook Page photo posts ("story cards") made from videos whose Reel is already live.
 
 Why: Reels reach new people; feed photos with a readable story give followers something to read,
-react to and share between Reels. Each card reuses a verified, approved script, so no new claims
-are introduced and nothing new needs approval.
+react to and share between Reels. Each card reuses a verified script that has already been published, so no new
+claims are introduced.
 
   python -m pipeline.publish.fb_photo            # pick the next script, build the card, post it
   python -m pipeline.publish.fb_photo --dry-run  # build the card only (build/fb_photo/*.jpg)
@@ -20,6 +20,7 @@ import textwrap
 from pathlib import Path
 
 from ..config import BUILD, ROOT, SCRIPTS, load_json, pipeline_config
+from ..timely import state as timely_state
 from .common import Skip, already_published, log, need
 from .run import posts_today
 
@@ -31,15 +32,21 @@ FONT_BODY = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share
 ALLOWED_SRC = ("nasa", "commons")
 
 
-def candidates() -> list[dict]:
-    """Owner-approved scripts whose Facebook Reel is live and that have no photo post yet, oldest first."""
+def candidates(pub: dict | None = None) -> list[dict]:
+    """Scripts whose Facebook Reel is live and that have no photo post yet, oldest first. Normally only owner-approved
+    ones; during the Facebook test also auto-published ones, with the everyday questions in `photo_first` leading."""
+    pub = pub if pub is not None else pipeline_config()["publishing"]
+    test = pub.get("facebook_test", {})
+    on = bool(test.get("on"))
     out = []
     for p in sorted(SCRIPTS.glob("SC-*.json")):
         s = load_json(p)
-        if s.get("owner_approved") and (s.get("published") or {}).get("facebook") and not s.get("test") \
-                and not already_published(s["id"], PLATFORM):
+        allowed = s.get("owner_approved") or (on and pub.get("auto_publish"))
+        if allowed and (s.get("published") or {}).get("facebook") and not s.get("test") \
+                and timely_state(s) not in ("early", "dropped") and not already_published(s["id"], PLATFORM):
             out.append(s)
-    return out
+    first = test.get("photo_first", []) if on else []
+    return sorted(out, key=lambda s: first.index(s["id"]) if s["id"] in first else len(first))  # stable: rest stay oldest first
 
 
 def pick_shot(script: dict) -> dict | None:
@@ -107,8 +114,23 @@ def card(script: dict, image_path: str, out: Path) -> Path:
     return out
 
 
+LOWER_MID_SENTENCE = {"Why", "How", "What", "Where", "These", "This", "They", "Fresh", "One", "Nearly"}
+
+
+def close_loop(lines: list[str]) -> list[str]:
+    """Shorts end mid-sentence so the replay runs into line 1. In text that reads as a cut-off post, so finish the
+    last sentence with line 1."""
+    if len(lines) < 2 or lines[-1][-1] in ".!?":
+        return lines
+    first = lines[0]
+    if lines[-1][-1] != ":" and first.split()[0] in LOWER_MID_SENTENCE:
+        first = first[0].lower() + first[1:]
+    return lines[:-1] + [f"{lines[-1]} {first}"]
+
+
 def caption(script: dict, asset: dict, cfg: dict) -> str:
-    story = "\n".join(s.get("narration", "").strip() for s in script.get("scenes", []) if s.get("narration", "").strip())
+    lines = [s["narration"].strip() for s in script.get("scenes", []) if s.get("narration", "").strip()]
+    story = "\n".join(close_loop(lines))
     fb = script.get("platform_copy", {}).get("facebook", {}).get("caption", "")
     tags = " ".join(dict.fromkeys(re.findall(r"#\w+", fb)))
     reel = (script.get("published") or {}).get("facebook")

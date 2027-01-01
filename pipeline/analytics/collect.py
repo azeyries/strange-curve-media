@@ -87,7 +87,7 @@ def facebook(rows):
 
 
 def facebook_photo(rows):
-    """Feed photo posts: reactions, comments, shares (fields that need no extra insights permission)."""
+    """Feed photo posts: reactions, comments, shares, plus views and people reached (views need read_insights)."""
     (tok,) = need("META_PAGE_TOKEN")
     out = {}
     for r in rows:
@@ -97,6 +97,12 @@ def facebook_photo(rows):
             out[r["post_id"]] = {"reactions": d.get("reactions", {}).get("summary", {}).get("total_count", 0),
                                  "comments": d.get("comments", {}).get("summary", {}).get("total_count", 0),
                                  "shares": d.get("shares", {}).get("count", 0)}
+            for key, metric in (("views", "post_media_view"), ("viewers", "post_total_media_view_unique")):
+                try:  # a missing number is left out, never stored as 0
+                    _, _, v = http("GET", f"{G}/{r['post_id']}/insights?metric={metric}&access_token={tok}")
+                    out[r["post_id"]][key] = v["data"][0]["values"][0]["value"]
+                except Exception as e:
+                    out[r["post_id"]][f"{key}_error"] = str(e)[:120]
         except Exception as e:
             out[r["post_id"]] = {"error": str(e)[:200]}
     return out
