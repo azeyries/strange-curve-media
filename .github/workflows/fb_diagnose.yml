@@ -2,9 +2,6 @@ name: fb-diagnose
 # Read-only check of the Facebook Page and its Reels. Posts nothing.
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-roq5w6]
-    paths: [scripts/fb_diagnose.py]
 permissions:
   contents: read
 jobs:

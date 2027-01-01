@@ -102,6 +102,22 @@ def daily_cap(platform: str, pub: dict, today: str | None = None) -> int:
     return base
 
 
+def too_soon(platform: str, pub: dict, now: "dt.datetime | None" = None) -> bool:
+    """Facebook test (1 to 15 Jan 2027): hold a Reel until `min_hours_between_reels` after the last one, so one goes
+    out midday and one in the evening. Facebook only; `"on": false` in config restores the old behavior."""
+    import csv
+    import datetime as dt
+    from .common import LOG
+    t = pub.get("facebook_test", {})
+    if platform != "facebook" or not t.get("on") or not LOG.exists():
+        return False
+    with open(LOG, newline="", encoding="utf-8") as f:
+        last = max((r["published_at"] for r in csv.DictReader(f) if r["platform"] == platform and r["status"] == "published"),
+                   default="")
+    now = now or dt.datetime.now(dt.timezone.utc)
+    return bool(last) and now - dt.datetime.fromisoformat(last) < dt.timedelta(hours=t["min_hours_between_reels"])
+
+
 def gates(script: dict, report: dict, cfg: dict) -> list[str]:
     problems = []
     if not report["qc"]["passed"]:
@@ -161,6 +177,10 @@ def main(argv=None):
         cap = daily_cap(plat, cfg["publishing"])
         if posts_today(plat) >= cap and script.get("format") != "long":
             print(f"[publish] {plat}: daily cap of {cap} reached, leaving it for the next run (avoids spam-like bursts)")
+            continue
+        if too_soon(plat, cfg["publishing"]):
+            print(f"[publish] {plat}: last Reel was under {cfg['publishing']['facebook_test']['min_hours_between_reels']} "
+                  "hours ago, leaving it for the next run")
             continue
         if a.dry_run:
             print(f"[publish] {plat}: dry run OK")
