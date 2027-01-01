@@ -248,9 +248,9 @@ def main():
     photos = snaps[-1].get("platforms", {}).get("facebook_photo", {})
     if isinstance(photos, dict) and photos and "skipped" not in photos:
         vid = {r["post_id"]: r["video_id"] for r in snaps[-1].get("post_index", [])}
-        L += ["", "## Facebook photo posts (engagement, not used for weights)", ""] + [
+        L += ["", "## Facebook photo posts (not used for weights)", ""] + [
             (f"- {vid.get(k, k)}: not readable ({m['error'][:80]})" if "error" in m else
-             f"- {vid.get(k, k)}: {m.get('reactions', 0)} reactions, {m.get('comments', 0)} comments, {m.get('shares', 0)} shares")
+             f"- {vid.get(k, k)}: {m.get('views', '?')} views by {m.get('viewers', '?')} people, {m.get('reactions', 0)} reactions, {m.get('comments', 0)} comments, {m.get('shares', 0)} shares")
             for k, m in photos.items() if isinstance(m, dict)]
     unread = sorted({(plat, pid) for plat, data in snaps[-1].get("platforms", {}).items() if isinstance(data, dict)
                      for pid, m in data.items() if isinstance(m, dict) and "error" in m})
