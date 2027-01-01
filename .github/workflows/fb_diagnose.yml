@@ -1,0 +1,23 @@
+name: fb-diagnose
+# Read-only check of the Facebook Page and its Reels. Posts nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-roq5w6]
+    paths: [scripts/fb_diagnose.py]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Diagnose
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python scripts/fb_diagnose.py
