@@ -1,7 +1,7 @@
 {
   "id": "SC-0043",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "money",
   "topic_key": "gym-membership-paying-not-to-go-dellavigna-malmendier-2006",
   "title": "Why do we pay for a gym we skip?",
@@ -279,5 +279,9 @@
       "caption": "People predict nine gym visits a month. The records said about four. Source: DellaVigna & Malmendier, American Economic Review, 2006. Research, not financial advice. #gym #newyearsresolution #money"
     }
   },
-  "produced_at": "2026-12-29T01:00:58+00:00"
+  "produced_at": "2026-12-29T01:00:58+00:00",
+  "published": {
+    "youtube": "_QECjjjZCZE",
+    "facebook": "1215484737490155"
+  }
 }

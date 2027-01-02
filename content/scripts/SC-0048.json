@@ -1,7 +1,7 @@
 {
   "id": "SC-0048",
   "style": "v2",
-  "status": "approved",
+  "status": "qc_failed",
   "pillar": "science",
   "topic_key": "21-day-habit-myth-maltz-plastic-surgery-lally-66-days-ucl-2010",
   "title": "The 21-day habit rule came from plastic surgery",
@@ -297,5 +297,6 @@
     "facebook": {
       "caption": "Three weeks into a resolution and it still feels hard? The 21-day rule was never about habits. Source: Lally et al. (2010), University College London. #habits #newyearsresolution #psychology"
     }
-  }
+  },
+  "produced_at": "2027-01-01T21:47:04+00:00"
 }

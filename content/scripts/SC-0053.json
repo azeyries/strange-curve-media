@@ -1,0 +1,273 @@
+{
+  "id": "SC-0053",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "mysteries",
+  "topic_key": "stonehenge-altar-stone-scotland-2024-glacier-dogger-bank-2026",
+  "title": "How did this stone reach Stonehenge?",
+  "hook": "How did this stone reach Stonehenge?",
+  "experiment": "hook_form:question",
+  "topic_source": "own",
+  "voice": {
+    "id": "am_michael",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "stone",
+    "six",
+    "wrong",
+    "Wales",
+    "crystals",
+    "Scotland",
+    "400",
+    "boats",
+    "proof",
+    "ice",
+    "short",
+    "hundreds"
+  ],
+  "say": {
+    "Did they use": "verb"
+  },
+  "proofread": {
+    "text": "3cb6aa6eff50ea29",
+    "at": "2027-01-02T03:00:39+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "How did this stone reach Stonehenge?",
+      "headline": "THE *ALTAR* *STONE*",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Stonehenge-Altar-Stone P1110732.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.5,
+          "label": "The Altar Stone, partly buried"
+        }
+      ]
+    },
+    {
+      "narration": "It weighs more than six tons, and for a century, experts had its home wrong.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Looking into Stonehenge horseshoe.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Stonehenge trilithons.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45
+        }
+      ]
+    },
+    {
+      "narration": "They thought it came from Wales. Then, in 2024, scientists dated tiny crystals from the stone.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Pen y Fan.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.25,
+          "label": "Wales",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Lichen in a hole of a stone of Stonehenge, the prehistoric monument in Wiltshire, England.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Surface of another Stonehenge stone",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But the crystals matched northeast Scotland, more than 400 miles away.",
+      "stat": {
+        "value": 400,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "+ mi",
+        "label": "from Scotland to Stonehenge",
+        "at_word": "400"
+      },
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001537",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Scotland from space",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Around Duncansby Head, Caithness (250397) (9465028412).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.6,
+          "label": "Northeast Scotland",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Did people drag it all that way? Did they use boats? There's no proof.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Stonehenge (9816864014).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55
+        },
+        {
+          "src": "commons",
+          "file": "File:Christian Benjamin Olsen - Skibe ved Doggerbanke.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55,
+          "label": "Painting of the North Sea",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "A 2026 study suggests a strange helper: ice. Glaciers may have carried it partway, long before Stonehenge existed.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "PIA24983",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.4,
+          "label": "A glacier in Greenland today",
+          "illustrative": true
+        },
+        {
+          "src": "nasa",
+          "nasa_id": "GSFC_20171208_Archive_e001909",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "A glacier in Greenland today",
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But that ice stopped short. People still had to move it hundreds of miles, and nobody knows for sure:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:A wide view of Stonehenge from the SE.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5
+        },
+        {
+          "src": "commons",
+          "file": "File:Stonehenge Inside Facing NE April 2005.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.55
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The six-tonne (about 6.6 US tons) Altar Stone came from northeast Scotland, at least 750 km (466 miles) away; it had been thought Welsh for the past century; mineral grains dated",
+      "citation": "Curtin University via ScienceDaily (14 August 2024), on Clarke et al., Nature 632 (2024)",
+      "url": "https://sciencedaily.com/releases/2024/08/240814124502.htm"
+    },
+    {
+      "claim": "Original paper: A Scottish provenance for the Altar Stone of Stonehenge",
+      "citation": "Clarke et al., Nature (2024), doi:10.1038/s41586-024-07652-1",
+      "url": "https://www.nature.com/articles/s41586-024-07652-1"
+    },
+    {
+      "claim": "Glaciers may have carried the stone as far as Dogger Bank in the North Sea, but no glacial pathway reached Stonehenge, so people had to move it hundreds of kilometres; about 700 km in total; still widely debated",
+      "citation": "Sheffield Hallam University (2026), on From Highlands to Henge, Journal of Quaternary Science, doi:10.1002/jqs.70080",
+      "url": "https://www.shu.ac.uk/news/all-articles/latest-news/stonehenge-glacial-transport"
+    },
+    {
+      "claim": "Over 434 miles; a separate January 2026 study in Communications Earth & Environment argued glaciers likely did not carry the stone from Scotland to England",
+      "citation": "Discover Magazine (4 June 2026)",
+      "url": "https://www.discovermagazine.com/neolithic-humans-not-glaciers-likely-transported-stonehenge-s-altar-stone-over-400-miles-49206"
+    }
+  ],
+  "created_by": "daily editor, 2027-01-01 run",
+  "notes": "Evergreen. The glacier leg is a hypothesis and worded as one. Glacier photos are modern Greenland, labeled. Distance given as 'more than 400 miles' because sources say 700 km and 750 km. The Altar Stone photo shows the real stone, partly buried.",
+  "platform_copy": {
+    "youtube": {
+      "title": "How did this stone reach Stonehenge? #shorts",
+      "description": "The Altar Stone lies at the heart of Stonehenge and weighs about six metric tons. For a century it was thought to be Welsh. In 2024, researchers dated mineral grains from it and matched them to rock in northeast Scotland, more than 400 miles away. A 2026 study modeled ancient ice sheets and found glaciers may have carried it partway, possibly as far as Dogger Bank, now under the North Sea. No ice route reached Stonehenge, so people still had to move it hundreds of miles. How they did it is unknown, and researchers still debate whether ice played any part. The Altar Stone and Stonehenge photos are real; the landscapes, painting and glaciers are illustrative.\n\nSources:\n- Clarke et al., Nature (2024): https://www.nature.com/articles/s41586-024-07652-1\n- Curtin University via ScienceDaily: https://sciencedaily.com/releases/2024/08/240814124502.htm\n- Sheffield Hallam University (2026): https://www.shu.ac.uk/news/all-articles/latest-news/stonehenge-glacial-transport\n- Discover Magazine (2026): https://www.discovermagazine.com/neolithic-humans-not-glaciers-likely-transported-stonehenge-s-altar-stone-over-400-miles-49206",
+      "tags": [
+        "stonehenge",
+        "altar stone",
+        "archaeology",
+        "ancient history",
+        "mystery",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "Stonehenge's Altar Stone came from Scotland, more than 400 miles away. How would you have moved it? Sources: Nature 2024, Sheffield Hallam University 2026. #stonehenge #mystery #archaeology #history #didyouknow"
+    },
+    "instagram": {
+      "caption": "How did this stone reach Stonehenge?\n\nIt weighs about six metric tons, and it came from Scotland.\n\nSources: Clarke et al., Nature, 2024; Sheffield Hallam University, 2026.\n\n#stonehenge #mystery #archaeology #history #strangecurve"
+    },
+    "facebook": {
+      "caption": "Stonehenge's Altar Stone came from Scotland, more than 400 miles away. How would you have moved it? Sources: Nature, 2024; Sheffield Hallam University, 2026. #stonehenge #mystery #archaeology"
+    }
+  }
+}
