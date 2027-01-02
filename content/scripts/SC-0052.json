@@ -1,0 +1,269 @@
+{
+  "id": "SC-0052",
+  "style": "v2",
+  "status": "approved",
+  "pillar": "science",
+  "topic_key": "why-ice-is-slippery-pressure-melting-fails-amorphization-muser-prl-2025",
+  "title": "Nobody fully agrees why ice is slippery",
+  "hook": "Nobody fully agrees why ice is slippery.",
+  "experiment": "hook_form:statement",
+  "topic_source": "own",
+  "timely": {
+    "from": "2027-01-21",
+    "by": "2027-01-31",
+    "after": "keep"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "emphasis": [
+    "Nobody",
+    "hockey",
+    "pressure",
+    "26",
+    "16",
+    "friction",
+    "2025",
+    "crystals",
+    "liquid",
+    "melting",
+    "slip"
+  ],
+  "say": {
+    "classic estimate": "noun",
+    "Sliding tears": "rip"
+  },
+  "proofread": {
+    "text": "c29c9955beef9a1e",
+    "at": "2027-01-02T03:00:38+00:00"
+  },
+  "scenes": [
+    {
+      "narration": "Nobody fully agrees why ice is slippery.",
+      "headline": "WHY IS ICE *SLIPPERY*?",
+      "headline_hold": 2.0,
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Imperial Willingdon black ice.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.35,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "And the answer you may have learned can't explain a hockey game.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:LAM9449 (39923099402).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.58,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "It says your weight presses down, and that pressure melts the surface.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Velká Deštná, rozcestí u Srubu.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Ice (1577621223).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "But by one classic estimate, a skate can only melt ice warmer than about 26 degrees. Hockey ice is closer to 16.",
+      "stat": {
+        "value": 16,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "°F",
+        "label": "good hockey ice",
+        "at_word": "16"
+      },
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Old Skates (20707743416).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.58,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Katzensee Seegfrörni 2012 Eis.JPG",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.45,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Heat from friction? Physicists argue about that, too.",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Nallikari Oulu 20170128.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "In 2025, a simulation pointed to something stranger. Sliding tears up the ice's crystals, leaving a layer that acts like liquid, without melting.",
+      "reveal": true,
+      "shots": [
+        {
+          "src": "nasa",
+          "nasa_id": "iss072e097623",
+          "proc": {
+            "kind": "field"
+          },
+          "move": "punch",
+          "focusX": 0.55,
+          "label": "Ice crystals in polarized light",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Thin Wafers of Water Ice in Microgravity (iss072e097465).jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "label": "Ice crystals in polarized light",
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Large ice crystals in a frozen puddle 1.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    },
+    {
+      "narration": "Other physicists aren't sure that's the whole story. So the next time you slip, remember:",
+      "shots": [
+        {
+          "src": "commons",
+          "file": "File:Ice hockey skate 01.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        },
+        {
+          "src": "commons",
+          "file": "File:Large ice crystals in a frozen puddle 3.jpg",
+          "min_side": 900,
+          "proc": {
+            "kind": "field"
+          },
+          "move": "zoom_in",
+          "focusX": 0.5,
+          "illustrative": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Sliding liquefies ice surfaces 'without melting thermodynamically', by displacement-driven amorphization; molecular dynamics simulations; pressure melting and frictional heating questioned as the main cause",
+      "citation": "Atila, Sukhomlinov & Müser, Cold Self-Lubrication of Sliding Ice, Physical Review Letters 135, 066204 (2025)",
+      "url": "https://scidok.sulb.uni-saarland.de/bitstream/20.500.11880/41011/1/1plj-7p4z.pdf"
+    },
+    {
+      "claim": "Joly calculated 466 atmospheres under a skate and a melting point of -3.5 °C (25.7 °F), which cannot explain skating on colder ice; the best temperature for hockey ice is -9 °C (15.8 °F)",
+      "citation": "Rosenberg, Why Is Ice Slippery?, Physics Today (December 2005)",
+      "url": "https://physicstoday.aip.org/features/why-is-ice-slippery"
+    },
+    {
+      "claim": "Pressure, friction and premelting explanations are all disputed; some physicists think several act together; consensus 'has yet to be reached'",
+      "citation": "Quanta Magazine, Why Is Ice Slippery? A New Hypothesis Slides Into the Chat (8 December 2025)",
+      "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/"
+    },
+    {
+      "claim": "University summary of the 2025 study, which challenges the explanation James Thomson gave almost 200 years ago",
+      "citation": "Saarland University (29 August 2025)",
+      "url": "https://www.uni-saarland.de/en/news/why-we-slip-on-ice-physicists-challenge-centuries-old-assumptions-39295.html"
+    }
+  ],
+  "created_by": "daily editor, 2027-01-01 run",
+  "notes": "Timely: icy sidewalks in late January. The 2025 result is a computer simulation and is called one. 26 and 16 are Fahrenheit (-3.5 and -9 °C); the on-screen number carries the unit. No safety or medical advice.",
+  "platform_copy": {
+    "youtube": {
+      "title": "Nobody fully agrees why ice is slippery #shorts",
+      "description": "The common answer is that your weight melts the surface of the ice. But a classic calculation found that the pressure under a skate only melts ice warmer than about 26°F (-3.5°C), and good hockey ice is kept near 16°F (-9°C). Heat from friction and a naturally wet surface layer have been proposed too. In 2025, physicists at Saarland University in Germany ran computer simulations in which sliding broke up the ice's crystal structure and left a disordered, liquid-like layer without ordinary melting. Other physicists think several effects work together, and the debate is still open. Photos are illustrative.\n\nSources:\n- Atila, Sukhomlinov & Müser, Physical Review Letters (2025): https://journals.aps.org/prl/abstract/10.1103/1plj-7p4z\n- Physics Today: https://physicstoday.aip.org/features/why-is-ice-slippery\n- Quanta Magazine: https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+      "tags": [
+        "ice",
+        "why is ice slippery",
+        "physics",
+        "winter",
+        "ice skating",
+        "strange curve"
+      ]
+    },
+    "tiktok": {
+      "caption": "The answer you may have learned about slippery ice can't explain a hockey game. Sources: Physical Review Letters 2025, Physics Today, Quanta Magazine. #ice #physics #winter #science #didyouknow"
+    },
+    "instagram": {
+      "caption": "Nobody fully agrees why ice is slippery.\n\nPressure can't explain hockey, and physicists still argue about the rest.\n\nSources: Physical Review Letters, 2025; Physics Today; Quanta Magazine.\n\n#ice #physics #winter #science #strangecurve"
+    },
+    "facebook": {
+      "caption": "Slipped on any ice this winter? Physicists still argue about why it happens. Sources: Physical Review Letters, 2025; Physics Today; Quanta Magazine. #ice #winter #physics"
+    }
+  }
+}

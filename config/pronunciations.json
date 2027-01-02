@@ -32,6 +32,7 @@
   "Raghubir": "ɹəɡˌuːbˈɪɹ",
   "Sagan": "sˈeɪɡən",
   "Siberia": "saɪbˈɪɹiə",
+  "simulation": "sˌɪmjəlˈeɪʃən",
   "Simester": "sˈɪmɛstɚ",
   "Srivastava": "ʃɹiːvˈɑːstəvə",
   "tulip": "tˈuːlɪp",
@@ -75,6 +76,7 @@
   "olympic",
   "opioid",
   "oxidizes",
+  "partway",
   "perfectly",
   "quadrillion",
   "radiocarbon",
@@ -95,6 +97,8 @@
   "vermeer's"
  ],
  "sources": {
+  "simulation": "https://www.merriam-webster.com/dictionary/simulation",
+  "partway": "https://www.merriam-webster.com/dictionary/partway",
   "doorknob": "https://www.merriam-webster.com/dictionary/doorknob",
   "reused": "https://www.merriam-webster.com/dictionary/reuse",
   "Quadrantids": "https://www.merriam-webster.com/dictionary/quadrantid",

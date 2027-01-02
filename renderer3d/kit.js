@@ -166,5 +166,5 @@ export async function start(module, tm, meta) {
   await Promise.all(["900 96px Montserrat", "700 30px Oswald", "600 44px Oswald", "500 23px 'JetBrains Mono'"].map((f) => document.fonts.load(f)));
 }
 export function frame(t, q = 0.94) {
-  camera(story.shots, t); story.world(t); R.render(scene, cam); g.drawImage(glc, 0, 0); shade(); story.overlay(t); brand(); captions(t); return out.toDataURL("image/jpeg", q);
+  camera(story.shots, t); story.world(t); story.render ? story.render(t) : R.render(scene, cam); g.drawImage(glc, 0, 0); shade(); story.overlay(t); brand(); captions(t); return out.toDataURL("image/jpeg", q);
 }
