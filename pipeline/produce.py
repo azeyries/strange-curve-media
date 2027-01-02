@@ -23,6 +23,21 @@ STYLE = ("cinematic documentary photograph, dramatic lighting, shallow depth of 
 STYLE_LONG = STYLE.replace("vertical composition", "wide 16:9 composition")
 
 
+MAX_TRIES = 2  # a render that fails its checks is tried once more by itself, then waits for the daily editor
+
+
+def can_render(script: dict) -> bool:
+    """In the queue: approved, or failed its checks fewer than MAX_TRIES times."""
+    return script.get("status") == "approved" or (script.get("status") == "qc_failed" and script.get("qc_fails", 1) < MAX_TRIES)
+
+
+def mark(script: dict, passed: bool) -> None:
+    script["status"] = "produced" if passed else "qc_failed"
+    fails = script.pop("qc_fails", 0)
+    if not passed:
+        script["qc_fails"] = fails + 1
+
+
 def pick_next(long: bool = False) -> Path | None:
     cfg = pipeline_config()
     rot = cfg["editorial"]["rotation"]
@@ -30,7 +45,7 @@ def pick_next(long: bool = False) -> Path | None:
     produced = sorted([d for d in done if d.get("status") in ("produced", "published")], key=lambda d: d.get("produced_at", ""))
     last = produced[-1]["pillar"] if produced else rot[-1]
     order = rot[rot.index(last) + 1:] + rot[: rot.index(last) + 1]
-    ready = [d for d in done if d.get("status") == "approved" and not d.get("test") and is_long(d) == long
+    ready = [d for d in done if can_render(d) and not d.get("test") and is_long(d) == long
              and timely.state(d) != "dropped"]
     for d in list(ready):  # one unchecked word must not stall the whole queue: render the next script instead
         unsure = pronounce.problems(d)
@@ -94,6 +109,7 @@ def produce(script_path: Path, out_root: Path = BUILD) -> dict:
         audio.mix_v2(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], reveal_at, seed=seed)
     else:
         audio.mix(work / "voice.wav", work / "mix.wav", timing["duration"], script["pillar"], cuts, stats, seed=seed)
+    audio.fit_encoded_peak(work / "mix.wav", pipeline_config()["audio"]["true_peak_max"])
     final = work / f"{sid}.mp4"
     if is3d:
         render3d.render(script, b, work, work / "mix.wav", final)
@@ -143,7 +159,7 @@ def main(argv=None):
     rep = produce(path)
     if a.mark:
         s = load_json(path)
-        s["status"] = "produced" if rep["qc"]["passed"] else "qc_failed"
+        mark(s, rep["qc"]["passed"])
         s["produced_at"] = rep["produced_at"]
         s["voice"] = rep["voice"]  # what was actually used; the stats and the rotation read this
         save_json(path, s)

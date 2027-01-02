@@ -2,6 +2,7 @@
 so there is no copyright or Content ID risk from music."""
 from __future__ import annotations
 
+import re
 import subprocess
 from pathlib import Path
 
@@ -131,6 +132,35 @@ def _place(bus, clip, at):
         return
     e = min(len(bus), s + len(clip))
     bus[s:e] += clip[: e - s]
+
+
+AAC = ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]  # the final encode; both renderers use it
+
+
+def true_peak(path: Path) -> float:
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-map", "0:a", "-af", "ebur128=peak=true",
+                          "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
+    return float(re.findall(r"Peak:\s+(-?[\d.]+|-inf) dBFS", err)[-1])
+
+
+def fit_encoded_peak(mix_wav: Path, limit: float) -> float:
+    """Loudness processing holds the mix at -1.5 dBTP, but AAC encoding can push single moments higher (SC-0048: one
+    spike to -0.8 at 8.8 s). Encode exactly as the final video will be, measure, and turn the whole mix down by
+    the overshoot (usually nothing, otherwise a few tenths of a dB). Returns the encoded peak."""
+    trial, quiet = mix_wav.with_suffix(".trial.m4a"), mix_wav.with_suffix(".quiet.wav")
+    try:
+        for attempt in range(4):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mix_wav), *AAC, str(trial)], check=True)
+            peak = true_peak(trial)
+            if peak <= limit - 0.1 or attempt == 3:
+                return peak
+            cut = peak - (limit - 0.3)
+            print(f"[audio] encoded peak {peak} dBTP is over the limit; turning the mix down {cut:.1f} dB")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mix_wav), "-af", f"volume={-cut:.2f}dB", str(quiet)], check=True)
+            quiet.replace(mix_wav)
+    finally:
+        trial.unlink(missing_ok=True)
+        quiet.unlink(missing_ok=True)
 
 
 def _load_voice(voice_wav: Path) -> np.ndarray:
