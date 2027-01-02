@@ -150,13 +150,12 @@ export { sub, med, jel, sq, fish };
 
 // ---------- the story ----------
 export function tell({ at, s, E }) {
-  const K = { mon: at(0, "help"), subs: at(1, "submarines"), noisy: at(1, "noisy"), bright: at(1, "bright"), away: at(1, "away"), fish: at(2, "fish"), one: at(2, "one"), dan: at(2, "danger"), still: at(2, "monster"), y: at(3, "2012"), cam: at(3, "silent"), red: at(3, "red"), ring: at(4, "ring"), jf: at(4, "jellyfish"), glow: at(4, "glow"), bur: at(4, "burglar"), call: at(4, "call"), came: at(5, "came"), giant: at(5, "giant"), eyes: at(5, "eyes"), din: at(5, "dinner"), sm: at(6, "submarine"), m: at(6, "630"), jw: at(7, "jellyfish"), what: at(7, "whatever"), atk: at(7, "attacking") };
-  const MP = V(mid(20), 15, 20), LP = MP.clone().add(LURE), BZ = -42, BP = V(mid(BZ), 13, BZ), JP = V(mid(-10), 16, -10), GZ = -58, GP = V(mid(GZ) - 2.6, 13.5, GZ), EYE = V(0, 0, 0);
+  const K = { mon: at(0, "monster"), subs: at(1, "submarines"), noisy: at(1, "noisy"), bright: at(1, "bright"), away: at(1, "away"), fish: at(2, "fish"), one: at(2, "one"), dan: at(2, "danger"), still: at(2, "monster"), y: at(3, "2012"), cam: at(3, "silent"), red: at(3, "red"), ring: at(4, "16"), jf: at(4, "jellyfish"), glow: at(4, "glow"), bur: at(4, "burglar"), call: at(4, "call"), came: at(5, "came"), giant: at(5, "giant"), eyes: at(5, "eyes"), jw: at(6, "jellyfish"), what: at(6, "whatever"), atk: at(6, "attacking") };
+  const MP = V(mid(20), 15, 20), LP = MP.clone().add(LURE), BZ = -42, BP = V(mid(BZ), 13, BZ), JP = V(mid(-10), 16, -10);
   // submarine path
-  subAt = (t) => t < s[2] ? { p: V(BP.x, BP.y + 0.12 * Math.sin(t * 0.9), BP.z + 2.2 * S(t, K.bright, s[2])), yaw: 0, pitch: 0.05 * S(t, K.bright, K.bright + 0.8) } : t < s[5] ? { p: V(mid(-22 + (t - s[2]) * 2.3), 12 + 0.15 * Math.sin(t), -22 + (t - s[2]) * 2.3), yaw: 0.08 * Math.sin(t * 0.7), pitch: 0.06 } : { p: GP.clone().add(V(0.5 * S(t, s[6], s[7]), 0.1 * Math.sin(t * 1.1), 0)), yaw: 1.12, pitch: 0.02 };
+  subAt = (t) => t < s[2] ? { p: V(BP.x, BP.y + 0.12 * Math.sin(t * 0.9), BP.z + 2.2 * S(t, K.bright, s[2])), yaw: 0, pitch: 0.05 * S(t, K.bright, K.bright + 0.8) } : { p: V(mid(-22 + (t - s[2]) * 2.3), 12 + 0.15 * Math.sin(t), -22 + (t - s[2]) * 2.3), yaw: 0.08 * Math.sin(t * 0.7), pitch: 0.06 };
   F0 = s[2] - 4.5; const turn = K.one - 0.1; goalAt = (t) => { const a = subAt(Math.max(t, s[2])).p, u = S(t, turn, turn + 0.5), v = S(t, turn + 1.1, turn + 1.7), w = (t - s[2]) * 1.5; return V(a.x + 0.8 * Math.sin(w) * (1 - u) - 5 * u + 10 * v, a.y + 1.2 + 1.6 * Math.cos(w * 0.8) * (1 - u) + 3.2 * u - 2.5 * v, a.z + 11.5 + 2 * Math.cos(w) * (1 - u) + 1.5 * u); };
   const loop = (t) => (t < s[1] ? t : t - E), L0 = [[0.62, 0.06, 0.55], [-0.06, -0.22, 2.35]], cp = (o, p) => [o.x + p[0], o.y + p[1], o.z + p[2]];
-  const gd = V(Math.sin(1.12), 0, Math.cos(1.12)), gs = V(gd.z, 0, -gd.x), off = (f, r, y) => { const p = GP.clone().addScaledVector(gd, f).addScaledVector(gs, r); return [p.x, p.y + y, p.z]; }, gm = V(...off(8.4, 0.7, 1.3));
   const sb = (t, p) => cp(subAt(t).p, p);
   const shots = [
     [[0, cp(MP, L0[0]), cp(MP, L0[1]), 46], [s[1], cp(MP, [0.34, 0.1, 0.72]), cp(MP, [-0.02, -0.2, 2.6]), 46]],
@@ -170,19 +169,18 @@ export function tell({ at, s, E }) {
     [[K.call - 0.1, cp(JP, [-2, -0.4, 8.5]), cp(JP, [0, -0.6, 0]), 46], [s[5], cp(JP, [-1.6, -0.2, 7.4]), cp(JP, [0, -0.5, 0]), 46]],
     [[s[5], cp(MP, [-0.3, 0.2, 0.8]), cp(MP, [0, -0.2, 4]), 56], [K.giant, cp(MP, [-0.35, 0.2, 0.9]), cp(MP, [0, -0.28, 4]), 58], [K.eyes - 0.1, cp(MP, [-0.9, 0.4, 1.0]), cp(MP, [0, -0.35, 4.6]), 60]],
     [[K.eyes - 0.1, cp(MP, [-1.9, 0.42, 5.75]), cp(MP, [0, -0.04, 5.45]), 42], [s[6], cp(MP, [-1.25, 0.16, 5.6]), cp(MP, [0, -0.02, 5.5]), 36]],
-    [[s[6], off(-7.4, -2.8, 3.7), off(6, 0.2, 0.9), 54], [s[7], off(-5.8, -0.8, 3.0), off(6.5, 0.4, 0.9), 52]],
-    [[s[7], cp(MP, [-4.9, 1.2, 0.2]), cp(MP, [0, -0.6, 3.3]), 56], [K.what - 0.1, cp(MP, [-3.5, 0.7, 0.7]), cp(MP, [0.1, -0.5, 2.9]), 58]],
+    [[s[6], cp(MP, [-4.9, 1.2, 0.2]), cp(MP, [0, -0.6, 3.3]), 56], [K.what - 0.1, cp(MP, [-3.5, 0.7, 0.7]), cp(MP, [0.1, -0.5, 2.9]), 58]],
     [[K.what - 0.1, cp(MP, [1.0, 0.0, 0.1]), cp(MP, [-0.2, -0.25, 2.2]), 46], [E, cp(MP, L0[0]), cp(MP, L0[1]), 46]],
   ];
   const q3 = new THREE.Quaternion(), eu = new THREE.Euler(0, 0, 0, "YXZ"), white3 = C("#cfeaff"), blue3 = C("#1f8dff"), red3 = C("#ff1c10"), a = V(), b = V();
   function world(t) {
-    const A = t < s[1], B = t >= s[1] && t < s[2], F = t >= s[2] && t < s[3], D = t >= s[3] && t < s[4], J1 = t >= s[4] && t < K.jf - 0.08, J2 = t >= K.jf - 0.08 && t < s[5], J3 = J2 && t >= K.call - 0.1, Q = t >= s[5] && t < s[6], G = t >= s[6] && t < s[7], X = t >= s[7];
-    show(sub, B || F || G); show(fish, F); show(med, A || D || J1 || Q || X); show(jel, J2); show(foe, J2); const F2 = F && t >= K.still - 0.1; show(sq, A || F2 || J3 || Q || G || X);
+    const A = t < s[1], B = t >= s[1] && t < s[2], F = t >= s[2] && t < s[3], D = t >= s[3] && t < s[4], J1 = t >= s[4] && t < K.jf - 0.08, J2 = t >= K.jf - 0.08 && t < s[5], J3 = J2 && t >= K.call - 0.1, Q = t >= s[5] && t < s[6], X = t >= s[6];
+    show(sub, B || F); show(fish, F); show(med, A || D || J1 || Q || X); show(jel, J2); show(foe, J2); const F2 = F && t >= K.still - 0.1; show(sq, A || F2 || J3 || Q || X);
     // submarine
     let head = 0; if (sub.visible) { const P = subAt(t); aim(sub, P.p, V(Math.sin(P.yaw), -Math.sin(P.pitch), Math.cos(P.yaw))); parts.forEach((p) => { const u = B ? ramp(t, s[1] + p.d * 1.5, s[1] + p.d * 1.5 + 1.15) : 1, k = Math.pow(1 - u, 3); p.o.position.copy(p.v).multiplyScalar(k * 1.1); p.o.rotation.set(0, 0, p.r * k * 2.5); }); props.forEach((p, i) => { const r = B ? Math.max(0, t - K.subs) : t; p.rotation.z = (i % 2 ? 1 : -1) * r * r * (B ? 6 : 0) + (B ? 0 : t * 23); });
       head = B ? (t < K.bright ? 0 : t < K.bright + 0.08 ? 0.7 : t < K.bright + 0.16 ? 0.1 : 1) : 1; }
     const col = C("#eaf6ff").multiplyScalar(0.12 + 5 * head); lampOn.forEach((l) => l.material.color.copy(col));
-    eu.set(0, 0, 0); heads.forEach((l, i) => { a.copy(LAMP[i]); b.set((i ? 1 : -1) * (F ? 0.1 : G ? 0.03 : 0.2), G ? 0 : F ? -0.01 : -0.1, 1).normalize(); if (sub.visible) { sub.localToWorld(a); q3.copy(sub.quaternion); b.applyQuaternion(q3); } l.position.copy(a); l.target.position.copy(a).addScaledVector(b, 10); l.target.updateMatrixWorld(); l.intensity = head * (G ? 170 : F ? 260 : 1700); l.shadow.autoUpdate = head > 0; water.beam(i, a, b, white3, head * (G ? 0.07 : F2 ? 0.05 : F ? 0.075 : 0.13), HA, 36); });
+    eu.set(0, 0, 0); heads.forEach((l, i) => { a.copy(LAMP[i]); b.set((i ? 1 : -1) * (F ? 0.1 : 0.2), F ? -0.01 : -0.1, 1).normalize(); if (sub.visible) { sub.localToWorld(a); q3.copy(sub.quaternion); b.applyQuaternion(q3); } l.position.copy(a); l.target.position.copy(a).addScaledVector(b, 10); l.target.updateMatrixWorld(); l.intensity = head * (F ? 260 : 1700); l.shadow.autoUpdate = head > 0; water.beam(i, a, b, white3, head * (F2 ? 0.05 : F ? 0.075 : 0.13), HA, 36); });
     cabin.intensity = sub.visible ? 1.6 : 0; if (sub.visible) cabin.position.copy(sub.localToWorld(V(0, 0.85, 0.6)));
     if (F) fishTo(t);
     // the silent camera
@@ -190,14 +188,13 @@ export function tell({ at, s, E }) {
     reds.forEach((m) => m.material.color.setRGB(0.1 + 4.5 * red, 0.02 + 0.25 * red, 0.02 + 0.12 * red)); a.set(0, 0.42, 0.55); med.localToWorld(a); b.set(0, -0.06, 1).applyQuaternion(med.quaternion); redL.position.copy(a); redL.target.position.copy(a).addScaledVector(b, 5); redL.target.updateMatrixWorld(); redL.intensity = med.visible ? red * (D ? 30 : 9) : 0; water.beam(2, a, b, red3, med.visible ? red * (D ? 0.14 : 0.012) : 0, 0.5, 14);
     const tl = loop(t); leds.forEach((l) => l.m.material.color.setRGB(0.15, 0.95, 3.2).multiplyScalar(blue * pin(l.a, A || X ? tl : t) * 2.2 + 0.01));
     fake.getWorldPosition(a); const beat = 0.8 + 0.2 * Math.sin((A || X ? tl : t) * 7.5); if (J2) { const k = S(t, K.jf, K.jf + 0.5); aim(jel, JP, V(0, 0, 1)); jel.rotation.set(0.32 + 0.08 * Math.sin(t), t * 0.1, 0.16); jel.updateMatrixWorld(true); jelly(t, k); a.copy(JP); blue = k; const c = t * 5.2, lunge = 0.5 + 0.5 * Math.sin(c), A = 0.75 + 0.45 * Math.sin(t * 0.9), R = 1.35 + 0.55 * lunge, f = V(-Math.cos(A), -0.12, -Math.sin(A)); aim(foe, JP.clone().add(V(Math.cos(A) * R, 0.16 + 0.1 * lunge, Math.sin(A) * R)), f, 0.1 * Math.sin(t * 9)); foe.scale.setScalar(1.15); foe.userData.tail.rotation.y = -Math.PI / 2 + 0.5 * Math.sin(t * 17); }
-    blueP.position.copy(a); blueP.intensity = blue * beat * (J3 ? 26 : J2 ? 3 : A || X ? 2.6 : Q ? 3.4 : 1); water.glow(0, a, blue3, blue * beat * (J3 ? 0.1 : J2 ? 0.03 : J1 ? 0.002 : 0.005)); hemi.intensity = B ? 2.4 + 2.2 * S(t, K.bright, K.bright + 0.3) : F ? 3 : D ? 7.5 : J3 ? 3.6 : X ? 4 : Q ? 2.4 : G ? 2 : 1.4; rim.intensity = B ? 2.2 - 1.2 * S(t, K.bright, K.bright + 0.3) : D ? 2.4 : J1 ? 0.7 : Q ? 2 : G ? 0.7 : 1.1; water.glow(1, a, blue3, 0);
+    blueP.position.copy(a); blueP.intensity = blue * beat * (J3 ? 26 : J2 ? 3 : A || X ? 2.6 : Q ? 3.4 : 1); water.glow(0, a, blue3, blue * beat * (J3 ? 0.1 : J2 ? 0.03 : J1 ? 0.002 : 0.005)); hemi.intensity = B ? 2.4 + 2.2 * S(t, K.bright, K.bright + 0.3) : F ? 3 : D ? 7.5 : J3 ? 3.6 : X ? 4 : Q ? 2.4 : 1.4; rim.intensity = B ? 2.2 - 1.2 * S(t, K.bright, K.bright + 0.3) : D ? 2.4 : J1 ? 0.7 : Q ? 2 : 1.1; water.glow(1, a, blue3, 0);
     // the monster
     if (A) { const u = S(t, 0.5, s[1]); aim(sq, MP.clone().add(V(-0.75 + 0.1 * Math.sin(t), 0.02, lerp(6.0, 4.9, u))), V(0.02, 0, -1), 0.3); squid(t, { flare: lerp(0.35, 0.62, u), curl: 0.55, lit: 1, strike: 0.15 }); }
     if (F2) { const c = subAt(t).p, u = ramp(t, K.still - 0.1, s[3]); aim(sq, V(c.x + lerp(-6, -3.5, u), c.y + 3.6, c.z - 7), V(1, 0.1, 0.1), 0.1); squid(t, { flare: 0.15, curl: 0.2, lit: 0.5 }); }
     if (J3) { const u = ramp(t, K.call - 0.1, s[5]); aim(sq, JP.clone().add(V(lerp(5.2, 1.4, u), 1.5, -3.6)), V(-1, -0.12, 0.25), 0.2); squid(t, { flare: 0.18, curl: 0.2, lit: 0.8 }); }
     if (Q) { const u = S(t, s[5], K.giant + 0.9); aim(sq, MP.clone().add(V(0, 0.02, lerp(8.5, 5.3, u))), V(0, 0, -1), lerp(0.9, 0, u)); squid(t, { flare: lerp(0.02, 0.95, S(t, K.came - 0.1, K.giant + 0.8)) - 0.5 * S(t, K.eyes - 0.15, K.eyes), curl: lerp(0, 0.75, S(t, K.came, K.giant + 1)), lit: lerp(0.2, 1, S(t, K.came, K.giant)), wave: 1.1, strike: 0.1 }); }
-    if (G) { const p = gm.clone().add(V(0, 0.15 * Math.sin(t) + 0.4 - 0.5 * S(t, s[6], s[7]), 0)).addScaledVector(gd, -0.8 * S(t, s[6], s[7])); aim(sq, p, gd.clone().multiplyScalar(-0.75).addScaledVector(gs, -0.5).add(V(0, -0.42, 0)), 0.2); squid(t, { flare: 0.45, curl: 0.6, lit: 0.8, strike: 0.05 }); }
-    if (X) { const u = S(t, s[7], K.what + 0.2), v = S(t, E - 1.0, E); const z = lerp(lerp(6.7, 4.6, u), 6.0, v); aim(sq, MP.clone().add(V(-0.75 * v + 0.1 * Math.sin(tl) * v, 0, z)), V(0.02 * v, 0, -1), 0.3 * v); squid(tl, { flare: lerp(lerp(0.15, 0.8, u), 0.35, v), curl: 0.55, lit: 1, strike: lerp(0.9 * S(t, K.jw, K.atk), 0.15, v) }); }
+    if (X) { const u = S(t, s[6], K.what + 0.2), v = S(t, E - 1.0, E); const z = lerp(lerp(6.7, 4.6, u), 6.0, v); aim(sq, MP.clone().add(V(-0.75 * v + 0.1 * Math.sin(tl) * v, 0, z)), V(0.02 * v, 0, -1), 0.3 * v); squid(tl, { flare: lerp(lerp(0.15, 0.8, u), 0.35, v), curl: 0.55, lit: 1, strike: lerp(0.9 * S(t, K.jw, K.atk), 0.15, v) }); }
     water.exposure = J1 ? 1.15 : J2 ? 1.2 : 1.5;
   }
   const end = E - 1.1;
@@ -208,7 +205,6 @@ export function tell({ at, s, E }) {
     big("2012", "OFF JAPAN", 470, win(t, K.y - 0.1, K.cam - 0.3)); tag("SILENT CAMERA", W / 2, 400, win(t, K.cam - 0.1, K.red - 0.1), { size: 72 }); tag("RED LIGHT: MOST CAN'T SEE IT", W / 2, 400, win(t, K.red, s[4]), { size: 60, bg: RED });
     tag("16 BLUE LIGHTS", W / 2, 400, win(t, K.ring, K.jf - 0.15), { size: 72, bg: "#7fd0ff" }); tag("REAL JELLYFISH", W / 2, 400, win(t, K.jf, K.glow - 0.05), { size: 72 }); tag("BURGLAR ALARM", W / 2, 400, win(t, K.bur - 0.1, K.call - 0.15), { size: 76, bg: "#7fd0ff" });
     big("GIANT SQUID", "FIRST FILMED IN THE DEEP, 2012", 440, win(t, K.giant, K.eyes - 0.15), 170); tag("UP TO 10 INCHES WIDE", W / 2, 400, win(t, K.eyes + 0.5, s[6]), { size: 66, bg: "acc" });
-    tag("ONE WEEK LATER", W / 2, 400, win(t, s[6], K.m - 0.15), { size: 70 }); big("630 METERS", "ABOUT 2,070 FEET DOWN", 440, win(t, K.m - 0.05, s[7]), 180);
     tag("THE ALARM CALLS A BIGGER HUNTER", W / 2, 400, win(t, K.what, end + 0.3), { size: 54, bg: "#7fd0ff" });
   }
   return { shots, world, overlay, render: (t) => water.render(t) };

@@ -7,7 +7,7 @@
   "pillar": "science",
   "topic_key": "giant-squid-electronic-jellyfish",
   "title": "How 16 blue lights lured a giant squid",
-  "hook": "What comes for you when you fake a jellyfish's cry for help?",
+  "hook": "Can a fake jellyfish summon a real monster?",
   "experiment": "look:3d",
   "topic_source": "own",
   "voice": {
@@ -19,12 +19,13 @@
   "emphasis": [
     "fake",
     "jellyfish",
-    "help",
+    "summon",
     "monster",
     "noisy",
     "bright",
     "lights",
     "one",
+    "hidden",
     "2012",
     "silent",
     "red",
@@ -35,38 +36,34 @@
     "giant",
     "squid",
     "eyes",
-    "630",
     "attacking"
   ],
   "proofread": {
-    "text": "824b285e9ff111aa",
-    "at": "2027-01-01T11:34:54+00:00"
+    "text": "b2022056c5f6bf14",
+    "at": "2027-01-02T04:29:10+00:00"
   },
   "scenes": [
     {
-      "narration": "What comes for you when you fake a jellyfish's cry for help?"
+      "narration": "Can a fake jellyfish summon a real monster?"
     },
     {
-      "narration": "For decades, nobody could film this monster alive in the deep. Submarines are noisy, and their bright lights can scare animals away."
+      "narration": "For decades, nobody filmed it in the deep. Submarines are noisy, and bright lights can scare animals away."
     },
     {
-      "narration": "Thousands of fish can turn as one to dodge danger. The monster just stayed out of sight."
+      "narration": "Thousands of fish turn as one to dodge danger. The monster stayed hidden."
     },
     {
-      "narration": "So in 2012, off Japan, scientists lowered a silent camera, with a red light most deep animals can't see."
+      "narration": "In 2012, off Japan, scientists lowered a silent camera with a red light most deep animals can't see."
     },
     {
-      "narration": "Beside it, a ring of 16 blue lights copied a jellyfish under attack. That glow is a burglar alarm. It can call in something bigger."
+      "narration": "Beside it, 16 blue lights copied a jellyfish under attack. That glow, a burglar alarm, can call in something bigger."
     },
     {
-      "narration": "And something came. A giant squid, with eyes that can grow as big as dinner plates.",
+      "narration": "Something came. A giant squid, with eyes up to dinner-plate size.",
       "reveal": true
     },
     {
-      "narration": "About a week later, a submarine met one too, 630 meters down."
-    },
-    {
-      "narration": "The squid may not have wanted the jellyfish at all. Just whatever was attacking it."
+      "narration": "It may not have wanted the jellyfish. Just whatever was attacking it."
     }
   ],
   "sources": [
@@ -86,14 +83,9 @@
       "url": "https://origin.oceanexplorer.noaa.gov/explorations/15biolum/background/medusa/medusa.html"
     },
     {
-      "claim": "Off Japan's Ogasawara archipelago, July 2012; the jellyfish alarm may attract larger predators that eat the attacker; the submersible encounter came about a week after the first camera footage",
+      "claim": "Off Japan's Ogasawara archipelago, July 2012; the jellyfish alarm may attract larger predators that eat the attacker",
       "citation": "Nature News, 2013",
       "url": "https://www.nature.com/articles/nature.2013.12202"
-    },
-    {
-      "claim": "Submersible filmed a giant squid at around 630 metres",
-      "citation": "AFP via Phys.org, January 2013",
-      "url": "https://phys.org/news276754904.html"
     },
     {
       "claim": "Giant squid eyes can reach about 10 inches, the size of a dinner plate",
@@ -114,7 +106,7 @@
   "platform_copy": {
     "youtube": {
       "title": "How 16 blue lights lured a giant squid #shorts",
-      "description": "In 2012, off Japan, scientists lowered a silent camera with a ring of 16 blue lights that copied a jellyfish under attack. It recorded the first video of a giant squid in the deep sea. About a week later, a submarine met one too.\n\nThe 3D model is simplified. The canyon, fish and distances are illustrative.\n\nSources:\n- NOAA Ocean Exploration, Journey into Midnight: https://oceanexplorer.noaa.gov/?p=5860\n- TED, Edith Widder: How we found the giant squid: https://www.ted.com/talks/edith_widder_how_we_found_the_giant_squid\n- NOAA Ocean Exploration, the Medusa camera: https://origin.oceanexplorer.noaa.gov/explorations/15biolum/background/medusa/medusa.html\n- Nature News, 2013: https://www.nature.com/articles/nature.2013.12202\n- AFP via Phys.org, 2013: https://phys.org/news276754904.html\n- Smithsonian Ocean, giant squid eyes: https://ocean.si.edu/ocean-life/invertebrates/largest-eye-world-giant-squid\n- WHOI Oceanus, Edie Widder: https://www.whoi.edu/oceanus/feature/edie-widder-a-light-in-the-darkness\n- WHOI, fish schools: https://www.whoi.edu/ocean-learning-hub/ocean-facts/how-do-fish-swim-in-schools",
+      "description": "In 2012, off Japan, scientists lowered a silent camera with a ring of 16 blue lights that copied a jellyfish under attack. It recorded the first video of a giant squid in the deep sea.\n\nThe 3D model is simplified. The canyon, fish and distances are illustrative.\n\nSources:\n- NOAA Ocean Exploration, Journey into Midnight: https://oceanexplorer.noaa.gov/?p=5860\n- TED, Edith Widder: How we found the giant squid: https://www.ted.com/talks/edith_widder_how_we_found_the_giant_squid\n- NOAA Ocean Exploration, the Medusa camera: https://origin.oceanexplorer.noaa.gov/explorations/15biolum/background/medusa/medusa.html\n- Nature News, 2013: https://www.nature.com/articles/nature.2013.12202\n- Smithsonian Ocean, giant squid eyes: https://ocean.si.edu/ocean-life/invertebrates/largest-eye-world-giant-squid\n- WHOI Oceanus, Edie Widder: https://www.whoi.edu/oceanus/feature/edie-widder-a-light-in-the-darkness\n- WHOI, fish schools: https://www.whoi.edu/ocean-learning-hub/ocean-facts/how-do-fish-swim-in-schools",
       "tags": [
         "giant squid",
         "deep sea",
@@ -129,7 +121,7 @@
       "caption": "A ring of 16 blue lights copied a jellyfish under attack. Then a giant squid showed up. #giantsquid #deepsea #ocean #science #jellyfish"
     },
     "instagram": {
-      "caption": "What comes for you when you fake a jellyfish's cry for help?\n\nIn 2012, a ring of 16 blue lights copied a jellyfish under attack. Then a giant squid showed up. Sources: NOAA, Nature, WHOI.\n\n#giantsquid #deepsea #ocean #science #jellyfish #strangecurve"
+      "caption": "Can a fake jellyfish summon a real monster?\n\nIn 2012, a ring of 16 blue lights copied a jellyfish under attack. Then a giant squid showed up. Sources: NOAA, Nature, WHOI.\n\n#giantsquid #deepsea #ocean #science #jellyfish #strangecurve"
     },
     "facebook": {
       "caption": "In 2012, a ring of 16 blue lights copied a jellyfish under attack. Then a giant squid showed up. Sources: NOAA, Nature, WHOI. #giantsquid #deepsea #ocean #science #jellyfish"
