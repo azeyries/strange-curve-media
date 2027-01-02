@@ -3,7 +3,7 @@
   "style": "3d",
   "renderer": "3d",
   "scene3d": "deepsea",
-  "status": "produced",
+  "status": "published",
   "pillar": "science",
   "topic_key": "giant-squid-electronic-jellyfish",
   "title": "How 16 blue lights lured a giant squid",
@@ -130,5 +130,8 @@
   "created_by": "Deep-sea 3D Short (1 Jan 2027)",
   "notes": "Submarine is a generic three-person sphere submersible. Canyon, fish size and distances are illustrative.",
   "cover_text": "IT ANSWERED",
-  "produced_at": "2027-01-02T10:36:10+00:00"
+  "produced_at": "2027-01-02T10:36:10+00:00",
+  "published": {
+    "youtube": "3tQFTjobISY"
+  }
 }

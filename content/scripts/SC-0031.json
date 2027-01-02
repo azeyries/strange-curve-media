@@ -1,7 +1,7 @@
 {
   "id": "SC-0031",
   "style": "v2",
-  "status": "produced",
+  "status": "published",
   "pillar": "money",
   "topic_key": "endowed-progress-car-wash-loyalty-card-nunes-dreze-2006",
   "title": "Why did more people finish the longer loyalty card?",
@@ -266,5 +266,8 @@
       "caption": "A car wash tested two loyalty cards that took the same eight washes to fill. 34% of one kind got finished, and only 19% of the other. Source: Nunes & Drèze, Journal of Consumer Research, 2006. Research, not financial advice. #psychology #money #behavior"
     }
   },
-  "produced_at": "2026-12-27T21:42:32+00:00"
+  "produced_at": "2026-12-27T21:42:32+00:00",
+  "published": {
+    "youtube": "v8CSLVqDxt0"
+  }
 }
