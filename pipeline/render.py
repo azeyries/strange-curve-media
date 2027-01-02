@@ -5,6 +5,7 @@ import os
 import subprocess
 from pathlib import Path
 
+from .audio import AAC
 from .config import RENDERER
 
 
@@ -29,7 +30,7 @@ def render(project: Path, mix_wav: Path, out_mp4: Path, timeout=1800, size=(1080
         "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-r", "30",
         "-vf", f"scale={size[0]}:{size[1]}:flags=lanczos,setsar=1",
-        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+        *AAC,
         "-movflags", "+faststart", "-shortest", str(out_mp4)], check=True)
     return out_mp4
 

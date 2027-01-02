@@ -11,6 +11,11 @@ Each run:
    run `python -m pipeline.proofread SC-XXXX`, reread it with fresh eyes, fix and `--sign` again if needed (text burned
    into the video needs a re-render), and sign anything `python -m pipeline.proofread --unsigned` lists. Do this even
    when the queue is full.
+1b. Stuck renders: look for scripts with `"status": "qc_failed"`. With `qc_fails` missing or 1, leave it: the next render
+   run retries it by itself. With `qc_fails` 2 or more, nothing retries it: read its newest "Review SC-XXXX" issue for
+   the failed check. If the script caused it (wording, an image, length), fix it, proofread and sign it again, and set
+   `"status": "approved"` and delete `qc_fails`. If not, leave it and report the script id and failed check to the owner in
+   this run's reply, and in `logs/editor_errors.md`. Do this even when the queue is full.
 2. Count scripts with status `approved` that are not yet produced (the queue). Target queue =
    `daily.min_queue_days` (3) x videos_per_day. If the queue is already at or above target, stop:
    commit nothing. Exception: if no unposted script has a `timely` window that is open or opens in the next 7 days,

@@ -6,6 +6,7 @@ import os
 import subprocess
 from pathlib import Path
 
+from .audio import AAC
 from .config import ROOT, save_json
 
 DIR = ROOT / "renderer3d"
@@ -36,5 +37,5 @@ def render(script: dict, brand: dict, work: Path, mix_wav: Path, out_mp4: Path, 
         "ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(parts), "-i", str(mix_wav),
         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M",
         "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
-        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-shortest", str(out_mp4)], check=True)
+        *AAC, "-movflags", "+faststart", "-shortest", str(out_mp4)], check=True)
     return out_mp4
